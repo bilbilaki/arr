@@ -1,0 +1,14 @@
+swagger_parser:
+  schema_path: assets/openapi-readarr.json
+  output_directory: lib/src/generated/readarr
+  language: dart
+  json_serializer: json_serializable
+  default_content_type: "application/json"
+  client_postfix: Client
+  root_client: true
+  root_client_name: ReadarrRestClient
+  mark_files_as_generated: true
+  infer_required_from_nullable: true
+  unknown_enum_value: true
+  export_file: true
+  generate_urls_constants: false

@@ -1,0 +1,12 @@
+targets:
+  $default:
+    builders:
+      freezed:
+        generate_for:
+          - lib/src/generated/**
+      json_serializable:
+        generate_for:
+          - lib/src/generated/**
+        options:
+          checked: true
+          any_map: true

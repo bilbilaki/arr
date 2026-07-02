@@ -1,0 +1,71 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'blocklist_resource.dart';
+
+// **************************************************************************
+// JsonSerializableGenerator
+// **************************************************************************
+
+BlocklistResource _$BlocklistResourceFromJson(Map json) => $checkedCreate(
+  'BlocklistResource',
+  json,
+  ($checkedConvert) {
+    final val = BlocklistResource(
+      id: $checkedConvert('id', (v) => (v as num).toInt()),
+      artistId: $checkedConvert('artistId', (v) => (v as num).toInt()),
+      quality: $checkedConvert(
+        'quality',
+        (v) => QualityModel.fromJson(Map<String, Object?>.from(v as Map)),
+      ),
+      date: $checkedConvert('date', (v) => DateTime.parse(v as String)),
+      protocol: $checkedConvert(
+        'protocol',
+        (v) => DownloadProtocol.fromJson(v as String),
+      ),
+      artist: $checkedConvert(
+        'artist',
+        (v) => ArtistResource.fromJson(Map<String, Object?>.from(v as Map)),
+      ),
+      albumIds: $checkedConvert(
+        'albumIds',
+        (v) => (v as List<dynamic>?)?.map((e) => (e as num).toInt()).toList(),
+      ),
+      sourceTitle: $checkedConvert('sourceTitle', (v) => v as String?),
+      customFormats: $checkedConvert(
+        'customFormats',
+        (v) => (v as List<dynamic>?)
+            ?.map(
+              (e) => CustomFormatResource.fromJson(
+                Map<String, Object?>.from(e as Map),
+              ),
+            )
+            .toList(),
+      ),
+      indexer: $checkedConvert('indexer', (v) => v as String?),
+      message: $checkedConvert('message', (v) => v as String?),
+    );
+    return val;
+  },
+);
+
+Map<String, dynamic> _$BlocklistResourceToJson(BlocklistResource instance) =>
+    <String, dynamic>{
+      'id': instance.id,
+      'artistId': instance.artistId,
+      'albumIds': instance.albumIds,
+      'sourceTitle': instance.sourceTitle,
+      'quality': instance.quality,
+      'customFormats': instance.customFormats,
+      'date': instance.date.toIso8601String(),
+      'protocol': _$DownloadProtocolEnumMap[instance.protocol]!,
+      'indexer': instance.indexer,
+      'message': instance.message,
+      'artist': instance.artist,
+    };
+
+const _$DownloadProtocolEnumMap = {
+  DownloadProtocol.unknown: 'unknown',
+  DownloadProtocol.usenet: 'usenet',
+  DownloadProtocol.torrent: 'torrent',
+  DownloadProtocol.$unknown: r'$unknown',
+};

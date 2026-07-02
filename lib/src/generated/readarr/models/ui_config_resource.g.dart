@@ -1,0 +1,50 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'ui_config_resource.dart';
+
+// **************************************************************************
+// JsonSerializableGenerator
+// **************************************************************************
+
+UiConfigResource _$UiConfigResourceFromJson(Map json) => $checkedCreate(
+  'UiConfigResource',
+  json,
+  ($checkedConvert) {
+    final val = UiConfigResource(
+      id: $checkedConvert('id', (v) => (v as num).toInt()),
+      firstDayOfWeek: $checkedConvert(
+        'firstDayOfWeek',
+        (v) => (v as num).toInt(),
+      ),
+      showRelativeDates: $checkedConvert('showRelativeDates', (v) => v as bool),
+      enableColorImpairedMode: $checkedConvert(
+        'enableColorImpairedMode',
+        (v) => v as bool,
+      ),
+      uiLanguage: $checkedConvert('uiLanguage', (v) => (v as num).toInt()),
+      calendarWeekColumnHeader: $checkedConvert(
+        'calendarWeekColumnHeader',
+        (v) => v as String?,
+      ),
+      shortDateFormat: $checkedConvert('shortDateFormat', (v) => v as String?),
+      longDateFormat: $checkedConvert('longDateFormat', (v) => v as String?),
+      timeFormat: $checkedConvert('timeFormat', (v) => v as String?),
+      theme: $checkedConvert('theme', (v) => v as String?),
+    );
+    return val;
+  },
+);
+
+Map<String, dynamic> _$UiConfigResourceToJson(UiConfigResource instance) =>
+    <String, dynamic>{
+      'id': instance.id,
+      'firstDayOfWeek': instance.firstDayOfWeek,
+      'calendarWeekColumnHeader': instance.calendarWeekColumnHeader,
+      'shortDateFormat': instance.shortDateFormat,
+      'longDateFormat': instance.longDateFormat,
+      'timeFormat': instance.timeFormat,
+      'showRelativeDates': instance.showRelativeDates,
+      'enableColorImpairedMode': instance.enableColorImpairedMode,
+      'uiLanguage': instance.uiLanguage,
+      'theme': instance.theme,
+    };

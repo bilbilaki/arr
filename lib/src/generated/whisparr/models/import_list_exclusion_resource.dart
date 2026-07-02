@@ -1,0 +1,24 @@
+// coverage:ignore-file
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, unused_import, invalid_annotation_target, unnecessary_import
+
+import 'package:json_annotation/json_annotation.dart';
+
+part 'import_list_exclusion_resource.g.dart';
+
+@JsonSerializable()
+class ImportListExclusionResource {
+  const ImportListExclusionResource({
+    required this.id,
+    required this.tvdbId,
+    this.title,
+  });
+  
+  factory ImportListExclusionResource.fromJson(Map<String, Object?> json) => _$ImportListExclusionResourceFromJson(json);
+  
+  final int id;
+  final int tvdbId;
+  final String? title;
+
+  Map<String, Object?> toJson() => _$ImportListExclusionResourceToJson(this);
+}
