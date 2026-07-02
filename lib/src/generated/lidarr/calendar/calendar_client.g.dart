@@ -20,7 +20,7 @@ class _CalendarClient implements CalendarClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<AlbumResource>> getApiV1Calendar({
+  Future<List<AlbumResource>> getCalendar({
     bool? unmonitored = false,
     bool? includeArtist = false,
     String? tags = '',
@@ -62,7 +62,7 @@ class _CalendarClient implements CalendarClient {
   }
 
   @override
-  Future<AlbumResource> getApiV1CalendarId({required int id}) async {
+  Future<AlbumResource> getCalendarId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

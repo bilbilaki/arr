@@ -20,7 +20,7 @@ class _MediaManagementConfigClient implements MediaManagementConfigClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<MediaManagementConfigResource> getApiV1ConfigMediamanagementId({
+  Future<MediaManagementConfigResource> getConfigMediamanagementId({
     required int id,
   }) async {
     final _extra = <String, dynamic>{};
@@ -49,7 +49,7 @@ class _MediaManagementConfigClient implements MediaManagementConfigClient {
   }
 
   @override
-  Future<MediaManagementConfigResource> putApiV1ConfigMediamanagementId({
+  Future<MediaManagementConfigResource> putConfigMediamanagementId({
     required String id,
     MediaManagementConfigResource? body,
   }) async {
@@ -81,7 +81,7 @@ class _MediaManagementConfigClient implements MediaManagementConfigClient {
   }
 
   @override
-  Future<MediaManagementConfigResource> getApiV1ConfigMediamanagement() async {
+  Future<MediaManagementConfigResource> getConfigMediamanagement() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

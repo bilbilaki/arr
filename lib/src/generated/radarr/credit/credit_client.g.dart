@@ -20,7 +20,7 @@ class _CreditClient implements CreditClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> getApiV3Credit({int? movieId, int? movieMetadataId}) async {
+  Future<void> getCredit({int? movieId, int? movieMetadataId}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{
       r'movieId': movieId,
@@ -43,7 +43,7 @@ class _CreditClient implements CreditClient {
   }
 
   @override
-  Future<CreditResource> getApiV3CreditId({required int id}) async {
+  Future<CreditResource> getCreditId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

@@ -20,7 +20,7 @@ class _TagDetailsClient implements TagDetailsClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<TagDetailsResource> getApiV1TagDetailId({required int id}) async {
+  Future<TagDetailsResource> getTagDetailId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -47,7 +47,7 @@ class _TagDetailsClient implements TagDetailsClient {
   }
 
   @override
-  Future<List<TagDetailsResource>> getApiV1TagDetail() async {
+  Future<List<TagDetailsResource>> getTagDetail() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

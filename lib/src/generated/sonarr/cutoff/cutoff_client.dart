@@ -16,7 +16,7 @@ abstract class CutoffClient {
   factory CutoffClient(Dio dio, {String? baseUrl}) = _CutoffClient;
 
   @GET('/api/v3/wanted/cutoff')
-  Future<EpisodeResourcePagingResource> getApiV3WantedCutoff({
+  Future<EpisodeResourcePagingResource> getWantedCutoff({
     @Query('sortKey') String? sortKey,
     @Query('sortDirection') SortDirection? sortDirection,
     @Query('page') int? page = 1,
@@ -28,7 +28,7 @@ abstract class CutoffClient {
   });
 
   @GET('/api/v3/wanted/cutoff/{id}')
-  Future<EpisodeResource> getApiV3WantedCutoffId({
+  Future<EpisodeResource> getWantedCutoffId({
     @Path('id') required int id,
   });
 }

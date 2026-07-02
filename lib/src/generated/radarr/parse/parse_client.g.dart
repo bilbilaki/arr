@@ -20,7 +20,7 @@ class _ParseClient implements ParseClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<ParseResource> getApiV3Parse({String? title}) async {
+  Future<ParseResource> getParse({String? title}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'title': title};
     queryParameters.removeWhere((k, v) => v == null);

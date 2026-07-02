@@ -20,7 +20,7 @@ class _ImportListExclusionClient implements ImportListExclusionClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<ImportListExclusionResource> getApiV1ImportlistexclusionId({
+  Future<ImportListExclusionResource> getImportlistexclusionId({
     required int id,
   }) async {
     final _extra = <String, dynamic>{};
@@ -49,7 +49,7 @@ class _ImportListExclusionClient implements ImportListExclusionClient {
   }
 
   @override
-  Future<ImportListExclusionResource> putApiV1ImportlistexclusionId({
+  Future<ImportListExclusionResource> putImportlistexclusionId({
     required String id,
     ImportListExclusionResource? body,
   }) async {
@@ -81,7 +81,7 @@ class _ImportListExclusionClient implements ImportListExclusionClient {
   }
 
   @override
-  Future<void> deleteApiV1ImportlistexclusionId({required int id}) async {
+  Future<void> deleteImportlistexclusionId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -101,7 +101,7 @@ class _ImportListExclusionClient implements ImportListExclusionClient {
 
   @override
   Future<List<ImportListExclusionResource>>
-  getApiV1Importlistexclusion() async {
+  getImportlistexclusion() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -133,7 +133,7 @@ class _ImportListExclusionClient implements ImportListExclusionClient {
   }
 
   @override
-  Future<ImportListExclusionResource> postApiV1Importlistexclusion({
+  Future<ImportListExclusionResource> postImportlistexclusion({
     ImportListExclusionResource? body,
   }) async {
     final _extra = <String, dynamic>{};

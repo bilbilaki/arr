@@ -20,7 +20,7 @@ class _IndexerConfigClient implements IndexerConfigClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<IndexerConfigResource> getApiV3ConfigIndexer() async {
+  Future<IndexerConfigResource> getConfigIndexer() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -47,7 +47,7 @@ class _IndexerConfigClient implements IndexerConfigClient {
   }
 
   @override
-  Future<IndexerConfigResource> putApiV3ConfigIndexerId({
+  Future<IndexerConfigResource> putConfigIndexerId({
     required String id,
     IndexerConfigResource? body,
   }) async {
@@ -79,7 +79,7 @@ class _IndexerConfigClient implements IndexerConfigClient {
   }
 
   @override
-  Future<IndexerConfigResource> getApiV3ConfigIndexerId({
+  Future<IndexerConfigResource> getConfigIndexerId({
     required int id,
   }) async {
     final _extra = <String, dynamic>{};

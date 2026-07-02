@@ -20,7 +20,7 @@ class _ImportListClient implements ImportListClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<ImportListResource>> getApiV1Importlist() async {
+  Future<List<ImportListResource>> getImportlist() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -52,7 +52,7 @@ class _ImportListClient implements ImportListClient {
   }
 
   @override
-  Future<ImportListResource> postApiV1Importlist({
+  Future<ImportListResource> postImportlist({
     ImportListResource? body,
     bool? forceSave = false,
   }) async {
@@ -84,7 +84,7 @@ class _ImportListClient implements ImportListClient {
   }
 
   @override
-  Future<ImportListResource> putApiV1ImportlistId({
+  Future<ImportListResource> putImportlistId({
     required String id,
     ImportListResource? body,
     bool? forceSave = false,
@@ -117,7 +117,7 @@ class _ImportListClient implements ImportListClient {
   }
 
   @override
-  Future<void> deleteApiV1ImportlistId({required int id}) async {
+  Future<void> deleteImportlistId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -136,7 +136,7 @@ class _ImportListClient implements ImportListClient {
   }
 
   @override
-  Future<ImportListResource> getApiV1ImportlistId({required int id}) async {
+  Future<ImportListResource> getImportlistId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -163,7 +163,7 @@ class _ImportListClient implements ImportListClient {
   }
 
   @override
-  Future<ImportListResource> putApiV1ImportlistBulk({
+  Future<ImportListResource> putImportlistBulk({
     ImportListBulkResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -194,7 +194,7 @@ class _ImportListClient implements ImportListClient {
   }
 
   @override
-  Future<void> deleteApiV1ImportlistBulk({ImportListBulkResource? body}) async {
+  Future<void> deleteImportlistBulk({ImportListBulkResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -215,7 +215,7 @@ class _ImportListClient implements ImportListClient {
   }
 
   @override
-  Future<List<ImportListResource>> getApiV1ImportlistSchema() async {
+  Future<List<ImportListResource>> getImportlistSchema() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -247,7 +247,7 @@ class _ImportListClient implements ImportListClient {
   }
 
   @override
-  Future<void> postApiV1ImportlistTest({
+  Future<void> postImportlistTest({
     ImportListResource? body,
     bool? forceTest = false,
   }) async {
@@ -271,7 +271,7 @@ class _ImportListClient implements ImportListClient {
   }
 
   @override
-  Future<void> postApiV1ImportlistTestall() async {
+  Future<void> postImportlistTestall() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -290,7 +290,7 @@ class _ImportListClient implements ImportListClient {
   }
 
   @override
-  Future<void> postApiV1ImportlistActionName({
+  Future<void> postImportlistActionName({
     required String name,
     ImportListResource? body,
   }) async {

@@ -15,7 +15,7 @@ abstract class AlbumClient {
   factory AlbumClient(Dio dio, {String? baseUrl}) = _AlbumClient;
 
   @GET('/api/v1/album')
-  Future<List<AlbumResource>> getApiV1Album({
+  Future<List<AlbumResource>> getAlbum({
     @Query('includeAllArtistAlbums') bool? includeAllArtistAlbums = false,
     @Query('artistId') int? artistId,
     @Query('albumIds') List<int>? albumIds,
@@ -23,30 +23,30 @@ abstract class AlbumClient {
   });
 
   @POST('/api/v1/album')
-  Future<AlbumResource> postApiV1Album({
+  Future<AlbumResource> postAlbum({
     @Body() AlbumResource? body,
   });
 
   @PUT('/api/v1/album/{id}')
-  Future<AlbumResource> putApiV1AlbumId({
+  Future<AlbumResource> putAlbumId({
     @Path('id') required String id,
     @Body() AlbumResource? body,
   });
 
   @DELETE('/api/v1/album/{id}')
-  Future<void> deleteApiV1AlbumId({
+  Future<void> deleteAlbumId({
     @Path('id') required int id,
     @Query('deleteFiles') bool? deleteFiles = false,
     @Query('addImportListExclusion') bool? addImportListExclusion = false,
   });
 
   @GET('/api/v1/album/{id}')
-  Future<AlbumResource> getApiV1AlbumId({
+  Future<AlbumResource> getAlbumId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v1/album/monitor')
-  Future<void> putApiV1AlbumMonitor({
+  Future<void> putAlbumMonitor({
     @Body() AlbumsMonitoredResource? body,
   });
 }

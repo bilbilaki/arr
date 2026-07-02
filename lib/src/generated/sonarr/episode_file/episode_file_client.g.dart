@@ -20,7 +20,7 @@ class _EpisodeFileClient implements EpisodeFileClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<EpisodeFileResource>> getApiV3Episodefile({
+  Future<List<EpisodeFileResource>> getEpisodefile({
     int? seriesId,
     List<int>? episodeFileIds,
   }) async {
@@ -59,7 +59,7 @@ class _EpisodeFileClient implements EpisodeFileClient {
   }
 
   @override
-  Future<EpisodeFileResource> putApiV3EpisodefileId({
+  Future<EpisodeFileResource> putEpisodefileId({
     required String id,
     EpisodeFileResource? body,
   }) async {
@@ -91,7 +91,7 @@ class _EpisodeFileClient implements EpisodeFileClient {
   }
 
   @override
-  Future<void> deleteApiV3EpisodefileId({required int id}) async {
+  Future<void> deleteEpisodefileId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -110,7 +110,7 @@ class _EpisodeFileClient implements EpisodeFileClient {
   }
 
   @override
-  Future<EpisodeFileResource> getApiV3EpisodefileId({required int id}) async {
+  Future<EpisodeFileResource> getEpisodefileId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -137,7 +137,7 @@ class _EpisodeFileClient implements EpisodeFileClient {
   }
 
   @override
-  Future<void> putApiV3EpisodefileEditor({
+  Future<void> putEpisodefileEditor({
     EpisodeFileListResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -160,7 +160,7 @@ class _EpisodeFileClient implements EpisodeFileClient {
   }
 
   @override
-  Future<void> deleteApiV3EpisodefileBulk({
+  Future<void> deleteEpisodefileBulk({
     EpisodeFileListResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -183,7 +183,7 @@ class _EpisodeFileClient implements EpisodeFileClient {
   }
 
   @override
-  Future<void> putApiV3EpisodefileBulk({
+  Future<void> putEpisodefileBulk({
     List<EpisodeFileResource>? body,
   }) async {
     final _extra = <String, dynamic>{};

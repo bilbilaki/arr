@@ -20,7 +20,7 @@ class _SeriesEditorClient implements SeriesEditorClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> putApiV3SeriesEditor({SeriesEditorResource? body}) async {
+  Future<void> putSeriesEditor({SeriesEditorResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -41,7 +41,7 @@ class _SeriesEditorClient implements SeriesEditorClient {
   }
 
   @override
-  Future<void> deleteApiV3SeriesEditor({SeriesEditorResource? body}) async {
+  Future<void> deleteSeriesEditor({SeriesEditorResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

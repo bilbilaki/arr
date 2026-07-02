@@ -20,7 +20,7 @@ class _QualityDefinitionClient implements QualityDefinitionClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<QualityDefinitionResource> putApiV3QualitydefinitionId({
+  Future<QualityDefinitionResource> putQualitydefinitionId({
     required String id,
     QualityDefinitionResource? body,
   }) async {
@@ -52,7 +52,7 @@ class _QualityDefinitionClient implements QualityDefinitionClient {
   }
 
   @override
-  Future<QualityDefinitionResource> getApiV3QualitydefinitionId({
+  Future<QualityDefinitionResource> getQualitydefinitionId({
     required int id,
   }) async {
     final _extra = <String, dynamic>{};
@@ -81,7 +81,7 @@ class _QualityDefinitionClient implements QualityDefinitionClient {
   }
 
   @override
-  Future<List<QualityDefinitionResource>> getApiV3Qualitydefinition() async {
+  Future<List<QualityDefinitionResource>> getQualitydefinition() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -113,7 +113,7 @@ class _QualityDefinitionClient implements QualityDefinitionClient {
   }
 
   @override
-  Future<void> putApiV3QualitydefinitionUpdate({
+  Future<void> putQualitydefinitionUpdate({
     List<QualityDefinitionResource>? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -136,7 +136,7 @@ class _QualityDefinitionClient implements QualityDefinitionClient {
 
   @override
   Future<QualityDefinitionLimitsResource>
-  getApiV3QualitydefinitionLimits() async {
+  getQualitydefinitionLimits() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

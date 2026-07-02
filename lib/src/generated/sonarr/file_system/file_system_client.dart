@@ -12,19 +12,19 @@ abstract class FileSystemClient {
   factory FileSystemClient(Dio dio, {String? baseUrl}) = _FileSystemClient;
 
   @GET('/api/v3/filesystem')
-  Future<void> getApiV3Filesystem({
+  Future<void> getFilesystem({
     @Query('includeFiles') bool? includeFiles = false,
     @Query('allowFoldersWithoutTrailingSlashes') bool? allowFoldersWithoutTrailingSlashes = false,
     @Query('path') String? path,
   });
 
   @GET('/api/v3/filesystem/type')
-  Future<void> getApiV3FilesystemType({
+  Future<void> getFilesystemType({
     @Query('path') String? path,
   });
 
   @GET('/api/v3/filesystem/mediafiles')
-  Future<void> getApiV3FilesystemMediafiles({
+  Future<void> getFilesystemMediafiles({
     @Query('path') String? path,
   });
 }

@@ -20,7 +20,7 @@ class _ArtistEditorClient implements ArtistEditorClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> putApiV1ArtistEditor({ArtistEditorResource? body}) async {
+  Future<void> putArtistEditor({ArtistEditorResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -41,7 +41,7 @@ class _ArtistEditorClient implements ArtistEditorClient {
   }
 
   @override
-  Future<void> deleteApiV1ArtistEditor({ArtistEditorResource? body}) async {
+  Future<void> deleteArtistEditor({ArtistEditorResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

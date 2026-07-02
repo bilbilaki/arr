@@ -14,45 +14,45 @@ abstract class MetadataClient {
   factory MetadataClient(Dio dio, {String? baseUrl}) = _MetadataClient;
 
   @GET('/api/v1/metadata')
-  Future<List<MetadataResource>> getApiV1Metadata();
+  Future<List<MetadataResource>> getMetadata();
 
   @POST('/api/v1/metadata')
-  Future<MetadataResource> postApiV1Metadata({
+  Future<MetadataResource> postMetadata({
     @Body() MetadataResource? body,
     @Query('forceSave') bool? forceSave = false,
   });
 
   @PUT('/api/v1/metadata/{id}')
-  Future<MetadataResource> putApiV1MetadataId({
+  Future<MetadataResource> putMetadataId({
     @Path('id') required String id,
     @Body() MetadataResource? body,
     @Query('forceSave') bool? forceSave = false,
   });
 
   @DELETE('/api/v1/metadata/{id}')
-  Future<void> deleteApiV1MetadataId({
+  Future<void> deleteMetadataId({
     @Path('id') required int id,
   });
 
   @GET('/api/v1/metadata/{id}')
-  Future<MetadataResource> getApiV1MetadataId({
+  Future<MetadataResource> getMetadataId({
     @Path('id') required int id,
   });
 
   @GET('/api/v1/metadata/schema')
-  Future<List<MetadataResource>> getApiV1MetadataSchema();
+  Future<List<MetadataResource>> getMetadataSchema();
 
   @POST('/api/v1/metadata/test')
-  Future<void> postApiV1MetadataTest({
+  Future<void> postMetadataTest({
     @Body() MetadataResource? body,
     @Query('forceTest') bool? forceTest = false,
   });
 
   @POST('/api/v1/metadata/testall')
-  Future<void> postApiV1MetadataTestall();
+  Future<void> postMetadataTestall();
 
   @POST('/api/v1/metadata/action/{name}')
-  Future<void> postApiV1MetadataActionName({
+  Future<void> postMetadataActionName({
     @Path('name') required String name,
     @Body() MetadataResource? body,
   });

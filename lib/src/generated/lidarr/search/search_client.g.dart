@@ -20,7 +20,7 @@ class _SearchClient implements SearchClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<SearchResource>> getApiV1Search({String? term}) async {
+  Future<List<SearchResource>> getSearch({String? term}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'term': term};
     queryParameters.removeWhere((k, v) => v == null);

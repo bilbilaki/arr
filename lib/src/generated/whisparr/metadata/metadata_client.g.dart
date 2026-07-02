@@ -20,7 +20,7 @@ class _MetadataClient implements MetadataClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<MetadataResource>> getApiV3Metadata() async {
+  Future<List<MetadataResource>> getMetadata() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -51,7 +51,7 @@ class _MetadataClient implements MetadataClient {
   }
 
   @override
-  Future<MetadataResource> postApiV3Metadata({
+  Future<MetadataResource> postMetadata({
     MetadataResource? body,
     bool? forceSave = false,
   }) async {
@@ -83,7 +83,7 @@ class _MetadataClient implements MetadataClient {
   }
 
   @override
-  Future<MetadataResource> putApiV3MetadataId({
+  Future<MetadataResource> putMetadataId({
     required String id,
     MetadataResource? body,
     bool? forceSave = false,
@@ -116,7 +116,7 @@ class _MetadataClient implements MetadataClient {
   }
 
   @override
-  Future<void> deleteApiV3MetadataId({required int id}) async {
+  Future<void> deleteMetadataId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -135,7 +135,7 @@ class _MetadataClient implements MetadataClient {
   }
 
   @override
-  Future<MetadataResource> getApiV3MetadataId({required int id}) async {
+  Future<MetadataResource> getMetadataId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -162,7 +162,7 @@ class _MetadataClient implements MetadataClient {
   }
 
   @override
-  Future<List<MetadataResource>> getApiV3MetadataSchema() async {
+  Future<List<MetadataResource>> getMetadataSchema() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -193,7 +193,7 @@ class _MetadataClient implements MetadataClient {
   }
 
   @override
-  Future<void> postApiV3MetadataTest({MetadataResource? body}) async {
+  Future<void> postMetadataTest({MetadataResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -214,7 +214,7 @@ class _MetadataClient implements MetadataClient {
   }
 
   @override
-  Future<void> postApiV3MetadataTestall() async {
+  Future<void> postMetadataTestall() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -233,7 +233,7 @@ class _MetadataClient implements MetadataClient {
   }
 
   @override
-  Future<void> postApiV3MetadataActionName({
+  Future<void> postMetadataActionName({
     required String name,
     MetadataResource? body,
   }) async {

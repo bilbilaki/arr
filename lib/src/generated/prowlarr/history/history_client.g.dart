@@ -20,7 +20,7 @@ class _HistoryClient implements HistoryClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<HistoryResourcePagingResource> getApiV1History({
+  Future<HistoryResourcePagingResource> getHistory({
     String? sortKey,
     SortDirection? sortDirection,
     List<int>? eventType,
@@ -66,7 +66,7 @@ class _HistoryClient implements HistoryClient {
   }
 
   @override
-  Future<List<HistoryResource>> getApiV1HistorySince({
+  Future<List<HistoryResource>> getHistorySince({
     DateTime? date,
     HistoryEventType? eventType,
   }) async {
@@ -104,7 +104,7 @@ class _HistoryClient implements HistoryClient {
   }
 
   @override
-  Future<List<HistoryResource>> getApiV1HistoryIndexer({
+  Future<List<HistoryResource>> getHistoryIndexer({
     int? indexerId,
     HistoryEventType? eventType,
     int? limit,

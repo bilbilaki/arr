@@ -20,7 +20,7 @@ class _MissingClient implements MissingClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<EpisodeResourcePagingResource> getApiV3WantedMissing({
+  Future<EpisodeResourcePagingResource> getWantedMissing({
     String? sortKey,
     SortDirection? sortDirection,
     int? page = 1,
@@ -64,7 +64,7 @@ class _MissingClient implements MissingClient {
   }
 
   @override
-  Future<EpisodeResource> getApiV3WantedMissingId({required int id}) async {
+  Future<EpisodeResource> getWantedMissingId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

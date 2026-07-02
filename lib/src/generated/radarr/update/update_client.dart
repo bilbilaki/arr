@@ -14,5 +14,5 @@ abstract class UpdateClient {
   factory UpdateClient(Dio dio, {String? baseUrl}) = _UpdateClient;
 
   @GET('/api/v3/update')
-  Future<List<UpdateResource>> getApiV3Update();
+  Future<List<UpdateResource>> getUpdate();
 }

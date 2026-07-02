@@ -20,7 +20,7 @@ class _MediaCoverClient implements MediaCoverClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> getApiV3MediacoverSeriesIdFilename({
+  Future<void> getMediacoverSeriesIdFilename({
     required int seriesId,
     required String filename,
   }) async {

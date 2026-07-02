@@ -14,17 +14,17 @@ abstract class MovieLookupClient {
   factory MovieLookupClient(Dio dio, {String? baseUrl}) = _MovieLookupClient;
 
   @GET('/api/v3/movie/lookup/tmdb')
-  Future<MovieResource> getApiV3MovieLookupTmdb({
+  Future<MovieResource> getMovieLookupTmdb({
     @Query('tmdbId') int? tmdbId,
   });
 
   @GET('/api/v3/movie/lookup/imdb')
-  Future<MovieResource> getApiV3MovieLookupImdb({
+  Future<MovieResource> getMovieLookupImdb({
     @Query('imdbId') String? imdbId,
   });
 
   @GET('/api/v3/movie/lookup')
-  Future<List<MovieResource>> getApiV3MovieLookup({
+  Future<List<MovieResource>> getMovieLookup({
     @Query('term') String? term,
   });
 }

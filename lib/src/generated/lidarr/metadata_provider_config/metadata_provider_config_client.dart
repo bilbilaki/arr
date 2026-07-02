@@ -14,16 +14,16 @@ abstract class MetadataProviderConfigClient {
   factory MetadataProviderConfigClient(Dio dio, {String? baseUrl}) = _MetadataProviderConfigClient;
 
   @GET('/api/v1/config/metadataprovider/{id}')
-  Future<MetadataProviderConfigResource> getApiV1ConfigMetadataproviderId({
+  Future<MetadataProviderConfigResource> getConfigMetadataproviderId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v1/config/metadataprovider/{id}')
-  Future<MetadataProviderConfigResource> putApiV1ConfigMetadataproviderId({
+  Future<MetadataProviderConfigResource> putConfigMetadataproviderId({
     @Path('id') required String id,
     @Body() MetadataProviderConfigResource? body,
   });
 
   @GET('/api/v1/config/metadataprovider')
-  Future<MetadataProviderConfigResource> getApiV1ConfigMetadataprovider();
+  Future<MetadataProviderConfigResource> getConfigMetadataprovider();
 }

@@ -14,5 +14,5 @@ abstract class IndexerFlagClient {
   factory IndexerFlagClient(Dio dio, {String? baseUrl}) = _IndexerFlagClient;
 
   @GET('/api/v1/indexerflag')
-  Future<List<IndexerFlagResource>> getApiV1Indexerflag();
+  Future<List<IndexerFlagResource>> getIndexerflag();
 }

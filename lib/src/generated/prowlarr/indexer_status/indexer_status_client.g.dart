@@ -20,7 +20,7 @@ class _IndexerStatusClient implements IndexerStatusClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<IndexerStatusResource>> getApiV1Indexerstatus() async {
+  Future<List<IndexerStatusResource>> getIndexerstatus() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

@@ -20,7 +20,7 @@ class _ImportListMoviesClient implements ImportListMoviesClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> getApiV3ImportlistMovie({
+  Future<void> getImportlistMovie({
     bool? includeRecommendations = false,
     bool? includeTrending = false,
     bool? includePopular = false,
@@ -48,7 +48,7 @@ class _ImportListMoviesClient implements ImportListMoviesClient {
   }
 
   @override
-  Future<void> postApiV3ImportlistMovie({List<MovieResource>? body}) async {
+  Future<void> postImportlistMovie({List<MovieResource>? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

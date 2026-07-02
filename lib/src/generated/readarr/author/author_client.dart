@@ -14,29 +14,29 @@ abstract class AuthorClient {
   factory AuthorClient(Dio dio, {String? baseUrl}) = _AuthorClient;
 
   @GET('/api/v1/author')
-  Future<List<AuthorResource>> getApiV1Author();
+  Future<List<AuthorResource>> getAuthor();
 
   @POST('/api/v1/author')
-  Future<AuthorResource> postApiV1Author({
+  Future<AuthorResource> postAuthor({
     @Body() AuthorResource? body,
   });
 
   @PUT('/api/v1/author/{id}')
-  Future<AuthorResource> putApiV1AuthorId({
+  Future<AuthorResource> putAuthorId({
     @Path('id') required String id,
     @Body() AuthorResource? body,
     @Query('moveFiles') bool? moveFiles = false,
   });
 
   @DELETE('/api/v1/author/{id}')
-  Future<void> deleteApiV1AuthorId({
+  Future<void> deleteAuthorId({
     @Path('id') required int id,
     @Query('deleteFiles') bool? deleteFiles = false,
     @Query('addImportListExclusion') bool? addImportListExclusion = false,
   });
 
   @GET('/api/v1/author/{id}')
-  Future<AuthorResource> getApiV1AuthorId({
+  Future<AuthorResource> getAuthorId({
     @Path('id') required int id,
   });
 }

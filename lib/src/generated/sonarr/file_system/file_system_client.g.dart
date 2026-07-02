@@ -20,7 +20,7 @@ class _FileSystemClient implements FileSystemClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> getApiV3Filesystem({
+  Future<void> getFilesystem({
     bool? includeFiles = false,
     bool? allowFoldersWithoutTrailingSlashes = false,
     String? path,
@@ -48,7 +48,7 @@ class _FileSystemClient implements FileSystemClient {
   }
 
   @override
-  Future<void> getApiV3FilesystemType({String? path}) async {
+  Future<void> getFilesystemType({String? path}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'path': path};
     queryParameters.removeWhere((k, v) => v == null);
@@ -68,7 +68,7 @@ class _FileSystemClient implements FileSystemClient {
   }
 
   @override
-  Future<void> getApiV3FilesystemMediafiles({String? path}) async {
+  Future<void> getFilesystemMediafiles({String? path}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'path': path};
     queryParameters.removeWhere((k, v) => v == null);

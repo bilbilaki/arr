@@ -14,7 +14,7 @@ abstract class RenameTrackClient {
   factory RenameTrackClient(Dio dio, {String? baseUrl}) = _RenameTrackClient;
 
   @GET('/api/v1/rename')
-  Future<List<RenameTrackResource>> getApiV1Rename({
+  Future<List<RenameTrackResource>> getRename({
     @Query('artistId') int? artistId,
     @Query('albumId') int? albumId,
   });

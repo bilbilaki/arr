@@ -20,7 +20,7 @@ class _ManualImportClient implements ManualImportClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<ManualImportResource>> getApiV3Manualimport({
+  Future<List<ManualImportResource>> getManualimport({
     bool? filterExistingFiles = true,
     String? folder,
     String? downloadId,
@@ -63,7 +63,7 @@ class _ManualImportClient implements ManualImportClient {
   }
 
   @override
-  Future<void> postApiV3Manualimport({
+  Future<void> postManualimport({
     List<ManualImportReprocessResource>? body,
   }) async {
     final _extra = <String, dynamic>{};

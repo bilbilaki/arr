@@ -20,7 +20,7 @@ class _ArtistClient implements ArtistClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<ArtistResource> getApiV1ArtistId({required int id}) async {
+  Future<ArtistResource> getArtistId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -47,7 +47,7 @@ class _ArtistClient implements ArtistClient {
   }
 
   @override
-  Future<ArtistResource> putApiV1ArtistId({
+  Future<ArtistResource> putArtistId({
     required String id,
     ArtistResource? body,
     bool? moveFiles = false,
@@ -80,7 +80,7 @@ class _ArtistClient implements ArtistClient {
   }
 
   @override
-  Future<void> deleteApiV1ArtistId({
+  Future<void> deleteArtistId({
     required int id,
     bool? deleteFiles = false,
     bool? addImportListExclusion = false,
@@ -107,7 +107,7 @@ class _ArtistClient implements ArtistClient {
   }
 
   @override
-  Future<List<ArtistResource>> getApiV1Artist({String? mbId}) async {
+  Future<List<ArtistResource>> getArtist({String? mbId}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'mbId': mbId};
     queryParameters.removeWhere((k, v) => v == null);
@@ -139,7 +139,7 @@ class _ArtistClient implements ArtistClient {
   }
 
   @override
-  Future<ArtistResource> postApiV1Artist({ArtistResource? body}) async {
+  Future<ArtistResource> postArtist({ArtistResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

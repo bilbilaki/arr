@@ -20,7 +20,7 @@ class _ReleaseProfileClient implements ReleaseProfileClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<ReleaseProfileResource>> getApiV1Releaseprofile() async {
+  Future<List<ReleaseProfileResource>> getReleaseprofile() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -52,7 +52,7 @@ class _ReleaseProfileClient implements ReleaseProfileClient {
   }
 
   @override
-  Future<ReleaseProfileResource> postApiV1Releaseprofile({
+  Future<ReleaseProfileResource> postReleaseprofile({
     ReleaseProfileResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -83,7 +83,7 @@ class _ReleaseProfileClient implements ReleaseProfileClient {
   }
 
   @override
-  Future<ReleaseProfileResource> putApiV1ReleaseprofileId({
+  Future<ReleaseProfileResource> putReleaseprofileId({
     required String id,
     ReleaseProfileResource? body,
   }) async {
@@ -115,7 +115,7 @@ class _ReleaseProfileClient implements ReleaseProfileClient {
   }
 
   @override
-  Future<void> deleteApiV1ReleaseprofileId({required int id}) async {
+  Future<void> deleteReleaseprofileId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -134,7 +134,7 @@ class _ReleaseProfileClient implements ReleaseProfileClient {
   }
 
   @override
-  Future<ReleaseProfileResource> getApiV1ReleaseprofileId({
+  Future<ReleaseProfileResource> getReleaseprofileId({
     required int id,
   }) async {
     final _extra = <String, dynamic>{};

@@ -14,7 +14,7 @@ abstract class ReleasePushClient {
   factory ReleasePushClient(Dio dio, {String? baseUrl}) = _ReleasePushClient;
 
   @POST('/api/v1/release/push')
-  Future<ReleaseResource> postApiV1ReleasePush({
+  Future<ReleaseResource> postReleasePush({
     @Body() ReleaseResource? body,
   });
 }

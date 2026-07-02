@@ -14,29 +14,29 @@ abstract class AppProfileClient {
   factory AppProfileClient(Dio dio, {String? baseUrl}) = _AppProfileClient;
 
   @POST('/api/v1/appprofile')
-  Future<AppProfileResource> postApiV1Appprofile({
+  Future<AppProfileResource> postAppprofile({
     @Body() AppProfileResource? body,
   });
 
   @GET('/api/v1/appprofile')
-  Future<List<AppProfileResource>> getApiV1Appprofile();
+  Future<List<AppProfileResource>> getAppprofile();
 
   @DELETE('/api/v1/appprofile/{id}')
-  Future<void> deleteApiV1AppprofileId({
+  Future<void> deleteAppprofileId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v1/appprofile/{id}')
-  Future<AppProfileResource> putApiV1AppprofileId({
+  Future<AppProfileResource> putAppprofileId({
     @Path('id') required String id,
     @Body() AppProfileResource? body,
   });
 
   @GET('/api/v1/appprofile/{id}')
-  Future<AppProfileResource> getApiV1AppprofileId({
+  Future<AppProfileResource> getAppprofileId({
     @Path('id') required int id,
   });
 
   @GET('/api/v1/appprofile/schema')
-  Future<AppProfileResource> getApiV1AppprofileSchema();
+  Future<AppProfileResource> getAppprofileSchema();
 }

@@ -12,7 +12,7 @@ abstract class SeriesFolderClient {
   factory SeriesFolderClient(Dio dio, {String? baseUrl}) = _SeriesFolderClient;
 
   @GET('/api/v3/series/{id}/folder')
-  Future<void> getApiV3SeriesIdFolder({
+  Future<void> getSeriesIdFolder({
     @Path('id') required int id,
   });
 }

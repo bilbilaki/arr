@@ -20,7 +20,7 @@ class _LocalizationClient implements LocalizationClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<LocalizationResource> getApiV3Localization() async {
+  Future<LocalizationResource> getLocalization() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -47,7 +47,7 @@ class _LocalizationClient implements LocalizationClient {
   }
 
   @override
-  Future<LocalizationLanguageResource> getApiV3LocalizationLanguage() async {
+  Future<LocalizationLanguageResource> getLocalizationLanguage() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -74,7 +74,7 @@ class _LocalizationClient implements LocalizationClient {
   }
 
   @override
-  Future<LocalizationResource> getApiV3LocalizationId({required int id}) async {
+  Future<LocalizationResource> getLocalizationId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

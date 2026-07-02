@@ -14,5 +14,5 @@ abstract class IndexerDefaultCategoriesClient {
   factory IndexerDefaultCategoriesClient(Dio dio, {String? baseUrl}) = _IndexerDefaultCategoriesClient;
 
   @GET('/api/v1/indexer/categories')
-  Future<List<IndexerCategory>> getApiV1IndexerCategories();
+  Future<List<IndexerCategory>> getIndexerCategories();
 }

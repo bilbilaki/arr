@@ -18,15 +18,15 @@ abstract class ImportListExclusionClient {
 
   @Deprecated('This method is marked as deprecated')
   @GET('/api/v3/exclusions')
-  Future<List<ImportListExclusionResource>> getApiV3Exclusions();
+  Future<List<ImportListExclusionResource>> getExclusions();
 
   @POST('/api/v3/exclusions')
-  Future<ImportListExclusionResource> postApiV3Exclusions({
+  Future<ImportListExclusionResource> postExclusions({
     @Body() ImportListExclusionResource? body,
   });
 
   @GET('/api/v3/exclusions/paged')
-  Future<ImportListExclusionResourcePagingResource> getApiV3ExclusionsPaged({
+  Future<ImportListExclusionResourcePagingResource> getExclusionsPaged({
     @Query('sortKey') String? sortKey,
     @Query('sortDirection') SortDirection? sortDirection,
     @Query('page') int? page = 1,
@@ -34,28 +34,28 @@ abstract class ImportListExclusionClient {
   });
 
   @PUT('/api/v3/exclusions/{id}')
-  Future<ImportListExclusionResource> putApiV3ExclusionsId({
+  Future<ImportListExclusionResource> putExclusionsId({
     @Path('id') required String id,
     @Body() ImportListExclusionResource? body,
   });
 
   @DELETE('/api/v3/exclusions/{id}')
-  Future<void> deleteApiV3ExclusionsId({
+  Future<void> deleteExclusionsId({
     @Path('id') required int id,
   });
 
   @GET('/api/v3/exclusions/{id}')
-  Future<ImportListExclusionResource> getApiV3ExclusionsId({
+  Future<ImportListExclusionResource> getExclusionsId({
     @Path('id') required int id,
   });
 
   @POST('/api/v3/exclusions/bulk')
-  Future<void> postApiV3ExclusionsBulk({
+  Future<void> postExclusionsBulk({
     @Body() List<ImportListExclusionResource>? body,
   });
 
   @DELETE('/api/v3/exclusions/bulk')
-  Future<void> deleteApiV3ExclusionsBulk({
+  Future<void> deleteExclusionsBulk({
     @Body() ImportListExclusionBulkResource? body,
   });
 }

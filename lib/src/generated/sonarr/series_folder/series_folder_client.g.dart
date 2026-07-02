@@ -20,7 +20,7 @@ class _SeriesFolderClient implements SeriesFolderClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> getApiV3SeriesIdFolder({required int id}) async {
+  Future<void> getSeriesIdFolder({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

@@ -20,7 +20,7 @@ class _BlocklistClient implements BlocklistClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<BlocklistResourcePagingResource> getApiV3Blocklist({
+  Future<BlocklistResourcePagingResource> getBlocklist({
     String? sortKey,
     SortDirection? sortDirection,
     List<int>? seriesIds,
@@ -62,7 +62,7 @@ class _BlocklistClient implements BlocklistClient {
   }
 
   @override
-  Future<void> deleteApiV3BlocklistId({required int id}) async {
+  Future<void> deleteBlocklistId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -81,7 +81,7 @@ class _BlocklistClient implements BlocklistClient {
   }
 
   @override
-  Future<void> deleteApiV3BlocklistBulk({BlocklistBulkResource? body}) async {
+  Future<void> deleteBlocklistBulk({BlocklistBulkResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

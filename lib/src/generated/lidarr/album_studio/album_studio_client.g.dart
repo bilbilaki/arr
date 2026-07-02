@@ -20,7 +20,7 @@ class _AlbumStudioClient implements AlbumStudioClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> postApiV1Albumstudio({AlbumStudioResource? body}) async {
+  Future<void> postAlbumstudio({AlbumStudioResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

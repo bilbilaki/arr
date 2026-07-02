@@ -14,21 +14,21 @@ abstract class QualityDefinitionClient {
   factory QualityDefinitionClient(Dio dio, {String? baseUrl}) = _QualityDefinitionClient;
 
   @PUT('/api/v1/qualitydefinition/{id}')
-  Future<QualityDefinitionResource> putApiV1QualitydefinitionId({
+  Future<QualityDefinitionResource> putQualitydefinitionId({
     @Path('id') required String id,
     @Body() QualityDefinitionResource? body,
   });
 
   @GET('/api/v1/qualitydefinition/{id}')
-  Future<QualityDefinitionResource> getApiV1QualitydefinitionId({
+  Future<QualityDefinitionResource> getQualitydefinitionId({
     @Path('id') required int id,
   });
 
   @GET('/api/v1/qualitydefinition')
-  Future<List<QualityDefinitionResource>> getApiV1Qualitydefinition();
+  Future<List<QualityDefinitionResource>> getQualitydefinition();
 
   @PUT('/api/v1/qualitydefinition/update')
-  Future<void> putApiV1QualitydefinitionUpdate({
+  Future<void> putQualitydefinitionUpdate({
     @Body() List<QualityDefinitionResource>? body,
   });
 }

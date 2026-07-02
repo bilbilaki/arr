@@ -15,12 +15,12 @@ abstract class ManualImportClient {
   factory ManualImportClient(Dio dio, {String? baseUrl}) = _ManualImportClient;
 
   @POST('/api/v1/manualimport')
-  Future<void> postApiV1Manualimport({
+  Future<void> postManualimport({
     @Body() List<ManualImportUpdateResource>? body,
   });
 
   @GET('/api/v1/manualimport')
-  Future<List<ManualImportResource>> getApiV1Manualimport({
+  Future<List<ManualImportResource>> getManualimport({
     @Query('filterExistingFiles') bool? filterExistingFiles = true,
     @Query('replaceExistingFiles') bool? replaceExistingFiles = true,
     @Query('folder') String? folder,

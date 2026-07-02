@@ -20,7 +20,7 @@ class _IndexerFlagClient implements IndexerFlagClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<IndexerFlagResource>> getApiV1Indexerflag() async {
+  Future<List<IndexerFlagResource>> getIndexerflag() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

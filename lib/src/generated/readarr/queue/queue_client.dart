@@ -16,7 +16,7 @@ abstract class QueueClient {
   factory QueueClient(Dio dio, {String? baseUrl}) = _QueueClient;
 
   @DELETE('/api/v1/queue/{id}')
-  Future<void> deleteApiV1QueueId({
+  Future<void> deleteQueueId({
     @Path('id') required int id,
     @Query('removeFromClient') bool? removeFromClient = true,
     @Query('blocklist') bool? blocklist = false,
@@ -25,7 +25,7 @@ abstract class QueueClient {
   });
 
   @DELETE('/api/v1/queue/bulk')
-  Future<void> deleteApiV1QueueBulk({
+  Future<void> deleteQueueBulk({
     @Body() QueueBulkResource? body,
     @Query('removeFromClient') bool? removeFromClient = true,
     @Query('blocklist') bool? blocklist = false,
@@ -34,7 +34,7 @@ abstract class QueueClient {
   });
 
   @GET('/api/v1/queue')
-  Future<QueueResourcePagingResource> getApiV1Queue({
+  Future<QueueResourcePagingResource> getQueue({
     @Query('sortKey') String? sortKey,
     @Query('sortDirection') SortDirection? sortDirection,
     @Query('page') int? page = 1,

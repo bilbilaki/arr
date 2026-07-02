@@ -20,7 +20,7 @@ class _MovieFileClient implements MovieFileClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<MovieFileResource>> getApiV3Moviefile({
+  Future<List<MovieFileResource>> getMoviefile({
     List<int>? movieId,
     List<int>? movieFileIds,
   }) async {
@@ -59,7 +59,7 @@ class _MovieFileClient implements MovieFileClient {
   }
 
   @override
-  Future<MovieFileResource> putApiV3MoviefileId({
+  Future<MovieFileResource> putMoviefileId({
     required String id,
     MovieFileResource? body,
   }) async {
@@ -91,7 +91,7 @@ class _MovieFileClient implements MovieFileClient {
   }
 
   @override
-  Future<void> deleteApiV3MoviefileId({required int id}) async {
+  Future<void> deleteMoviefileId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -110,7 +110,7 @@ class _MovieFileClient implements MovieFileClient {
   }
 
   @override
-  Future<MovieFileResource> getApiV3MoviefileId({required int id}) async {
+  Future<MovieFileResource> getMoviefileId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -137,7 +137,7 @@ class _MovieFileClient implements MovieFileClient {
   }
 
   @override
-  Future<void> putApiV3MoviefileEditor({MovieFileListResource? body}) async {
+  Future<void> putMoviefileEditor({MovieFileListResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -158,7 +158,7 @@ class _MovieFileClient implements MovieFileClient {
   }
 
   @override
-  Future<void> deleteApiV3MoviefileBulk({MovieFileListResource? body}) async {
+  Future<void> deleteMoviefileBulk({MovieFileListResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -179,7 +179,7 @@ class _MovieFileClient implements MovieFileClient {
   }
 
   @override
-  Future<void> putApiV3MoviefileBulk({List<MovieFileResource>? body}) async {
+  Future<void> putMoviefileBulk({List<MovieFileResource>? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

@@ -14,7 +14,7 @@ abstract class MovieImportClient {
   factory MovieImportClient(Dio dio, {String? baseUrl}) = _MovieImportClient;
 
   @POST('/api/v3/movie/import')
-  Future<List<MovieResource>> postApiV3MovieImport({
+  Future<List<MovieResource>> postMovieImport({
     @Body() List<MovieResource>? body,
   });
 }

@@ -12,7 +12,7 @@ abstract class BookLookupClient {
   factory BookLookupClient(Dio dio, {String? baseUrl}) = _BookLookupClient;
 
   @GET('/api/v1/book/lookup')
-  Future<void> getApiV1BookLookup({
+  Future<void> getBookLookup({
     @Query('term') String? term,
   });
 }

@@ -14,7 +14,7 @@ abstract class SeasonPassClient {
   factory SeasonPassClient(Dio dio, {String? baseUrl}) = _SeasonPassClient;
 
   @POST('/api/v3/seasonpass')
-  Future<void> postApiV3Seasonpass({
+  Future<void> postSeasonpass({
     @Body() SeasonPassResource? body,
   });
 }

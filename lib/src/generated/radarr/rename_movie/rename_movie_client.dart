@@ -14,7 +14,7 @@ abstract class RenameMovieClient {
   factory RenameMovieClient(Dio dio, {String? baseUrl}) = _RenameMovieClient;
 
   @GET('/api/v3/rename')
-  Future<List<RenameMovieResource>> getApiV3Rename({
+  Future<List<RenameMovieResource>> getRename({
     @Query('movieId') List<int>? movieId,
   });
 }

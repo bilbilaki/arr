@@ -21,7 +21,7 @@ class _MetadataProviderConfigClient implements MetadataProviderConfigClient {
 
   @override
   Future<MetadataProviderConfigResource>
-  getApiV1ConfigMetadataprovider() async {
+  getConfigMetadataprovider() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -48,7 +48,7 @@ class _MetadataProviderConfigClient implements MetadataProviderConfigClient {
   }
 
   @override
-  Future<MetadataProviderConfigResource> putApiV1ConfigMetadataproviderId({
+  Future<MetadataProviderConfigResource> putConfigMetadataproviderId({
     required String id,
     MetadataProviderConfigResource? body,
   }) async {
@@ -80,7 +80,7 @@ class _MetadataProviderConfigClient implements MetadataProviderConfigClient {
   }
 
   @override
-  Future<MetadataProviderConfigResource> getApiV1ConfigMetadataproviderId({
+  Future<MetadataProviderConfigResource> getConfigMetadataproviderId({
     required int id,
   }) async {
     final _extra = <String, dynamic>{};

@@ -14,16 +14,16 @@ abstract class IndexerConfigClient {
   factory IndexerConfigClient(Dio dio, {String? baseUrl}) = _IndexerConfigClient;
 
   @GET('/api/v3/config/indexer')
-  Future<IndexerConfigResource> getApiV3ConfigIndexer();
+  Future<IndexerConfigResource> getConfigIndexer();
 
   @PUT('/api/v3/config/indexer/{id}')
-  Future<IndexerConfigResource> putApiV3ConfigIndexerId({
+  Future<IndexerConfigResource> putConfigIndexerId({
     @Path('id') required String id,
     @Body() IndexerConfigResource? body,
   });
 
   @GET('/api/v3/config/indexer/{id}')
-  Future<IndexerConfigResource> getApiV3ConfigIndexerId({
+  Future<IndexerConfigResource> getConfigIndexerId({
     @Path('id') required int id,
   });
 }

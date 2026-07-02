@@ -14,26 +14,26 @@ abstract class ReleaseProfileClient {
   factory ReleaseProfileClient(Dio dio, {String? baseUrl}) = _ReleaseProfileClient;
 
   @POST('/api/v3/releaseprofile')
-  Future<ReleaseProfileResource> postApiV3Releaseprofile({
+  Future<ReleaseProfileResource> postReleaseprofile({
     @Body() ReleaseProfileResource? body,
   });
 
   @GET('/api/v3/releaseprofile')
-  Future<List<ReleaseProfileResource>> getApiV3Releaseprofile();
+  Future<List<ReleaseProfileResource>> getReleaseprofile();
 
   @DELETE('/api/v3/releaseprofile/{id}')
-  Future<void> deleteApiV3ReleaseprofileId({
+  Future<void> deleteReleaseprofileId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v3/releaseprofile/{id}')
-  Future<ReleaseProfileResource> putApiV3ReleaseprofileId({
+  Future<ReleaseProfileResource> putReleaseprofileId({
     @Path('id') required String id,
     @Body() ReleaseProfileResource? body,
   });
 
   @GET('/api/v3/releaseprofile/{id}')
-  Future<ReleaseProfileResource> getApiV3ReleaseprofileId({
+  Future<ReleaseProfileResource> getReleaseprofileId({
     @Path('id') required int id,
   });
 }

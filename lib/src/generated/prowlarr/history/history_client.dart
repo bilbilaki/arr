@@ -17,7 +17,7 @@ abstract class HistoryClient {
   factory HistoryClient(Dio dio, {String? baseUrl}) = _HistoryClient;
 
   @GET('/api/v1/history')
-  Future<HistoryResourcePagingResource> getApiV1History({
+  Future<HistoryResourcePagingResource> getHistory({
     @Query('sortKey') String? sortKey,
     @Query('sortDirection') SortDirection? sortDirection,
     @Query('eventType') List<int>? eventType,
@@ -29,13 +29,13 @@ abstract class HistoryClient {
   });
 
   @GET('/api/v1/history/since')
-  Future<List<HistoryResource>> getApiV1HistorySince({
+  Future<List<HistoryResource>> getHistorySince({
     @Query('date') DateTime? date,
     @Query('eventType') HistoryEventType? eventType,
   });
 
   @GET('/api/v1/history/indexer')
-  Future<List<HistoryResource>> getApiV1HistoryIndexer({
+  Future<List<HistoryResource>> getHistoryIndexer({
     @Query('indexerId') int? indexerId,
     @Query('eventType') HistoryEventType? eventType,
     @Query('limit') int? limit,

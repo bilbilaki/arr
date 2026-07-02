@@ -14,33 +14,33 @@ abstract class MovieClient {
   factory MovieClient(Dio dio, {String? baseUrl}) = _MovieClient;
 
   @GET('/api/v3/movie')
-  Future<List<MovieResource>> getApiV3Movie({
+  Future<List<MovieResource>> getMovie({
     @Query('excludeLocalCovers') bool? excludeLocalCovers = false,
     @Query('tmdbId') int? tmdbId,
     @Query('languageId') int? languageId,
   });
 
   @POST('/api/v3/movie')
-  Future<MovieResource> postApiV3Movie({
+  Future<MovieResource> postMovie({
     @Body() MovieResource? body,
   });
 
   @PUT('/api/v3/movie/{id}')
-  Future<MovieResource> putApiV3MovieId({
+  Future<MovieResource> putMovieId({
     @Path('id') required String id,
     @Body() MovieResource? body,
     @Query('moveFiles') bool? moveFiles = false,
   });
 
   @DELETE('/api/v3/movie/{id}')
-  Future<void> deleteApiV3MovieId({
+  Future<void> deleteMovieId({
     @Path('id') required int id,
     @Query('deleteFiles') bool? deleteFiles = false,
     @Query('addImportExclusion') bool? addImportExclusion = false,
   });
 
   @GET('/api/v3/movie/{id}')
-  Future<MovieResource> getApiV3MovieId({
+  Future<MovieResource> getMovieId({
     @Path('id') required int id,
   });
 }

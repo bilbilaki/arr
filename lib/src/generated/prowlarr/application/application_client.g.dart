@@ -20,7 +20,7 @@ class _ApplicationClient implements ApplicationClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<ApplicationResource> getApiV1ApplicationsId({required int id}) async {
+  Future<ApplicationResource> getApplicationsId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -47,7 +47,7 @@ class _ApplicationClient implements ApplicationClient {
   }
 
   @override
-  Future<ApplicationResource> putApiV1ApplicationsId({
+  Future<ApplicationResource> putApplicationsId({
     required String id,
     ApplicationResource? body,
     bool? forceSave = false,
@@ -80,7 +80,7 @@ class _ApplicationClient implements ApplicationClient {
   }
 
   @override
-  Future<void> deleteApiV1ApplicationsId({required int id}) async {
+  Future<void> deleteApplicationsId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -99,7 +99,7 @@ class _ApplicationClient implements ApplicationClient {
   }
 
   @override
-  Future<List<ApplicationResource>> getApiV1Applications() async {
+  Future<List<ApplicationResource>> getApplications() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -131,7 +131,7 @@ class _ApplicationClient implements ApplicationClient {
   }
 
   @override
-  Future<ApplicationResource> postApiV1Applications({
+  Future<ApplicationResource> postApplications({
     ApplicationResource? body,
     bool? forceSave = false,
   }) async {
@@ -163,7 +163,7 @@ class _ApplicationClient implements ApplicationClient {
   }
 
   @override
-  Future<ApplicationResource> putApiV1ApplicationsBulk({
+  Future<ApplicationResource> putApplicationsBulk({
     ApplicationBulkResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -194,7 +194,7 @@ class _ApplicationClient implements ApplicationClient {
   }
 
   @override
-  Future<void> deleteApiV1ApplicationsBulk({
+  Future<void> deleteApplicationsBulk({
     ApplicationBulkResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -217,7 +217,7 @@ class _ApplicationClient implements ApplicationClient {
   }
 
   @override
-  Future<List<ApplicationResource>> getApiV1ApplicationsSchema() async {
+  Future<List<ApplicationResource>> getApplicationsSchema() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -249,7 +249,7 @@ class _ApplicationClient implements ApplicationClient {
   }
 
   @override
-  Future<void> postApiV1ApplicationsTest({
+  Future<void> postApplicationsTest({
     ApplicationResource? body,
     bool? forceTest = false,
   }) async {
@@ -273,7 +273,7 @@ class _ApplicationClient implements ApplicationClient {
   }
 
   @override
-  Future<void> postApiV1ApplicationsTestall() async {
+  Future<void> postApplicationsTestall() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -292,7 +292,7 @@ class _ApplicationClient implements ApplicationClient {
   }
 
   @override
-  Future<void> postApiV1ApplicationsActionName({
+  Future<void> postApplicationsActionName({
     required String name,
     ApplicationResource? body,
   }) async {

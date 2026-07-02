@@ -20,7 +20,7 @@ class _AutoTaggingClient implements AutoTaggingClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<AutoTaggingResource> getApiV1AutotaggingId({required int id}) async {
+  Future<AutoTaggingResource> getAutotaggingId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -47,7 +47,7 @@ class _AutoTaggingClient implements AutoTaggingClient {
   }
 
   @override
-  Future<AutoTaggingResource> putApiV1AutotaggingId({
+  Future<AutoTaggingResource> putAutotaggingId({
     required String id,
     AutoTaggingResource? body,
   }) async {
@@ -79,7 +79,7 @@ class _AutoTaggingClient implements AutoTaggingClient {
   }
 
   @override
-  Future<void> deleteApiV1AutotaggingId({required int id}) async {
+  Future<void> deleteAutotaggingId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -98,7 +98,7 @@ class _AutoTaggingClient implements AutoTaggingClient {
   }
 
   @override
-  Future<AutoTaggingResource> postApiV1Autotagging({
+  Future<AutoTaggingResource> postAutotagging({
     AutoTaggingResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -129,7 +129,7 @@ class _AutoTaggingClient implements AutoTaggingClient {
   }
 
   @override
-  Future<List<AutoTaggingResource>> getApiV1Autotagging() async {
+  Future<List<AutoTaggingResource>> getAutotagging() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -161,7 +161,7 @@ class _AutoTaggingClient implements AutoTaggingClient {
   }
 
   @override
-  Future<void> getApiV1AutotaggingSchema() async {
+  Future<void> getAutotaggingSchema() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

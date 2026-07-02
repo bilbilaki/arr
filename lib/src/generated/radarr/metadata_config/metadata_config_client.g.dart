@@ -20,7 +20,7 @@ class _MetadataConfigClient implements MetadataConfigClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<MetadataConfigResource> getApiV3ConfigMetadata() async {
+  Future<MetadataConfigResource> getConfigMetadata() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -47,7 +47,7 @@ class _MetadataConfigClient implements MetadataConfigClient {
   }
 
   @override
-  Future<MetadataConfigResource> putApiV3ConfigMetadataId({
+  Future<MetadataConfigResource> putConfigMetadataId({
     required String id,
     MetadataConfigResource? body,
   }) async {
@@ -79,7 +79,7 @@ class _MetadataConfigClient implements MetadataConfigClient {
   }
 
   @override
-  Future<MetadataConfigResource> getApiV3ConfigMetadataId({
+  Future<MetadataConfigResource> getConfigMetadataId({
     required int id,
   }) async {
     final _extra = <String, dynamic>{};

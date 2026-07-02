@@ -14,10 +14,10 @@ abstract class LogFileClient {
   factory LogFileClient(Dio dio, {String? baseUrl}) = _LogFileClient;
 
   @GET('/api/v3/log/file')
-  Future<List<LogFileResource>> getApiV3LogFile();
+  Future<List<LogFileResource>> getLogFile();
 
   @GET('/api/v3/log/file/{filename}')
-  Future<void> getApiV3LogFileFilename({
+  Future<void> getLogFileFilename({
     @Path('filename') required String filename,
   });
 }

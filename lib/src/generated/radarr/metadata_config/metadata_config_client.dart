@@ -14,16 +14,16 @@ abstract class MetadataConfigClient {
   factory MetadataConfigClient(Dio dio, {String? baseUrl}) = _MetadataConfigClient;
 
   @GET('/api/v3/config/metadata')
-  Future<MetadataConfigResource> getApiV3ConfigMetadata();
+  Future<MetadataConfigResource> getConfigMetadata();
 
   @PUT('/api/v3/config/metadata/{id}')
-  Future<MetadataConfigResource> putApiV3ConfigMetadataId({
+  Future<MetadataConfigResource> putConfigMetadataId({
     @Path('id') required String id,
     @Body() MetadataConfigResource? body,
   });
 
   @GET('/api/v3/config/metadata/{id}')
-  Future<MetadataConfigResource> getApiV3ConfigMetadataId({
+  Future<MetadataConfigResource> getConfigMetadataId({
     @Path('id') required int id,
   });
 }

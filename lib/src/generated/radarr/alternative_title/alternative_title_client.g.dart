@@ -20,7 +20,7 @@ class _AlternativeTitleClient implements AlternativeTitleClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<AlternativeTitleResource>> getApiV3Alttitle({
+  Future<List<AlternativeTitleResource>> getAlttitle({
     int? movieId,
     int? movieMetadataId,
   }) async {
@@ -59,7 +59,7 @@ class _AlternativeTitleClient implements AlternativeTitleClient {
   }
 
   @override
-  Future<AlternativeTitleResource> getApiV3AlttitleId({required int id}) async {
+  Future<AlternativeTitleResource> getAlttitleId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

@@ -20,7 +20,7 @@ class _LanguageProfileSchemaClient implements LanguageProfileSchemaClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<LanguageProfileResource> getApiV3LanguageprofileSchema() async {
+  Future<LanguageProfileResource> getLanguageprofileSchema() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

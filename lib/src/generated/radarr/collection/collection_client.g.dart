@@ -20,7 +20,7 @@ class _CollectionClient implements CollectionClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<CollectionResource>> getApiV3Collection({int? tmdbId}) async {
+  Future<List<CollectionResource>> getCollection({int? tmdbId}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'tmdbId': tmdbId};
     queryParameters.removeWhere((k, v) => v == null);
@@ -53,7 +53,7 @@ class _CollectionClient implements CollectionClient {
   }
 
   @override
-  Future<void> putApiV3Collection({CollectionUpdateResource? body}) async {
+  Future<void> putCollection({CollectionUpdateResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -74,7 +74,7 @@ class _CollectionClient implements CollectionClient {
   }
 
   @override
-  Future<CollectionResource> putApiV3CollectionId({
+  Future<CollectionResource> putCollectionId({
     required String id,
     CollectionResource? body,
   }) async {
@@ -106,7 +106,7 @@ class _CollectionClient implements CollectionClient {
   }
 
   @override
-  Future<CollectionResource> getApiV3CollectionId({required int id}) async {
+  Future<CollectionResource> getCollectionId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

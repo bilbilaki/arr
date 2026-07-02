@@ -20,7 +20,7 @@ class _QueueStatusClient implements QueueStatusClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<QueueStatusResource> getApiV3QueueStatus() async {
+  Future<QueueStatusResource> getQueueStatus() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

@@ -14,14 +14,14 @@ abstract class ImportListMoviesClient {
   factory ImportListMoviesClient(Dio dio, {String? baseUrl}) = _ImportListMoviesClient;
 
   @GET('/api/v3/importlist/movie')
-  Future<void> getApiV3ImportlistMovie({
+  Future<void> getImportlistMovie({
     @Query('includeRecommendations') bool? includeRecommendations = false,
     @Query('includeTrending') bool? includeTrending = false,
     @Query('includePopular') bool? includePopular = false,
   });
 
   @POST('/api/v3/importlist/movie')
-  Future<void> postApiV3ImportlistMovie({
+  Future<void> postImportlistMovie({
     @Body() List<MovieResource>? body,
   });
 }

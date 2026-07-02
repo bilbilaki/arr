@@ -20,7 +20,7 @@ class _RenameEpisodeClient implements RenameEpisodeClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<RenameEpisodeResource>> getApiV3Rename({
+  Future<List<RenameEpisodeResource>> getRename({
     int? seriesId,
     int? seasonNumber,
   }) async {

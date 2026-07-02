@@ -20,7 +20,7 @@ class _RetagBookClient implements RetagBookClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<RetagBookResource>> getApiV1Retag({
+  Future<List<RetagBookResource>> getRetag({
     int? authorId,
     int? bookId,
   }) async {

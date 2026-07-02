@@ -20,7 +20,7 @@ class _SystemClient implements SystemClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<SystemResource> getApiV3SystemStatus() async {
+  Future<SystemResource> getSystemStatus() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -47,7 +47,7 @@ class _SystemClient implements SystemClient {
   }
 
   @override
-  Future<void> getApiV3SystemRoutes() async {
+  Future<void> getSystemRoutes() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -66,7 +66,7 @@ class _SystemClient implements SystemClient {
   }
 
   @override
-  Future<void> getApiV3SystemRoutesDuplicate() async {
+  Future<void> getSystemRoutesDuplicate() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -85,7 +85,7 @@ class _SystemClient implements SystemClient {
   }
 
   @override
-  Future<void> postApiV3SystemShutdown() async {
+  Future<void> postSystemShutdown() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -104,7 +104,7 @@ class _SystemClient implements SystemClient {
   }
 
   @override
-  Future<void> postApiV3SystemRestart() async {
+  Future<void> postSystemRestart() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

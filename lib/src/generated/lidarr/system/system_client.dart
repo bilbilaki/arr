@@ -14,17 +14,17 @@ abstract class SystemClient {
   factory SystemClient(Dio dio, {String? baseUrl}) = _SystemClient;
 
   @GET('/api/v1/system/status')
-  Future<SystemResource> getApiV1SystemStatus();
+  Future<SystemResource> getSystemStatus();
 
   @GET('/api/v1/system/routes')
-  Future<void> getApiV1SystemRoutes();
+  Future<void> getSystemRoutes();
 
   @GET('/api/v1/system/routes/duplicate')
-  Future<void> getApiV1SystemRoutesDuplicate();
+  Future<void> getSystemRoutesDuplicate();
 
   @POST('/api/v1/system/shutdown')
-  Future<void> postApiV1SystemShutdown();
+  Future<void> postSystemShutdown();
 
   @POST('/api/v1/system/restart')
-  Future<void> postApiV1SystemRestart();
+  Future<void> postSystemRestart();
 }

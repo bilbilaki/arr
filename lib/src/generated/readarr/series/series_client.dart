@@ -14,7 +14,7 @@ abstract class SeriesClient {
   factory SeriesClient(Dio dio, {String? baseUrl}) = _SeriesClient;
 
   @GET('/api/v1/series')
-  Future<List<SeriesResource>> getApiV1Series({
+  Future<List<SeriesResource>> getSeries({
     @Query('authorId') int? authorId,
   });
 }

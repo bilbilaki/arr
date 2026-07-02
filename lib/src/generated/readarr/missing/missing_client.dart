@@ -16,7 +16,7 @@ abstract class MissingClient {
   factory MissingClient(Dio dio, {String? baseUrl}) = _MissingClient;
 
   @GET('/api/v1/wanted/missing')
-  Future<BookResourcePagingResource> getApiV1WantedMissing({
+  Future<BookResourcePagingResource> getWantedMissing({
     @Query('sortKey') String? sortKey,
     @Query('sortDirection') SortDirection? sortDirection,
     @Query('page') int? page = 1,
@@ -26,7 +26,7 @@ abstract class MissingClient {
   });
 
   @GET('/api/v1/wanted/missing/{id}')
-  Future<BookResource> getApiV1WantedMissingId({
+  Future<BookResource> getWantedMissingId({
     @Path('id') required int id,
   });
 }

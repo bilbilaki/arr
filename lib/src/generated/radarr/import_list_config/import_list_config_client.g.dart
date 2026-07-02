@@ -20,7 +20,7 @@ class _ImportListConfigClient implements ImportListConfigClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<ImportListConfigResource> getApiV3ConfigImportlist() async {
+  Future<ImportListConfigResource> getConfigImportlist() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -47,7 +47,7 @@ class _ImportListConfigClient implements ImportListConfigClient {
   }
 
   @override
-  Future<ImportListConfigResource> putApiV3ConfigImportlistId({
+  Future<ImportListConfigResource> putConfigImportlistId({
     required String id,
     ImportListConfigResource? body,
   }) async {
@@ -79,7 +79,7 @@ class _ImportListConfigClient implements ImportListConfigClient {
   }
 
   @override
-  Future<ImportListConfigResource> getApiV3ConfigImportlistId({
+  Future<ImportListConfigResource> getConfigImportlistId({
     required int id,
   }) async {
     final _extra = <String, dynamic>{};

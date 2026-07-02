@@ -20,7 +20,7 @@ class _AppProfileClient implements AppProfileClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<AppProfileResource> postApiV1Appprofile({
+  Future<AppProfileResource> postAppprofile({
     AppProfileResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -51,7 +51,7 @@ class _AppProfileClient implements AppProfileClient {
   }
 
   @override
-  Future<List<AppProfileResource>> getApiV1Appprofile() async {
+  Future<List<AppProfileResource>> getAppprofile() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -83,7 +83,7 @@ class _AppProfileClient implements AppProfileClient {
   }
 
   @override
-  Future<void> deleteApiV1AppprofileId({required int id}) async {
+  Future<void> deleteAppprofileId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -102,7 +102,7 @@ class _AppProfileClient implements AppProfileClient {
   }
 
   @override
-  Future<AppProfileResource> putApiV1AppprofileId({
+  Future<AppProfileResource> putAppprofileId({
     required String id,
     AppProfileResource? body,
   }) async {
@@ -134,7 +134,7 @@ class _AppProfileClient implements AppProfileClient {
   }
 
   @override
-  Future<AppProfileResource> getApiV1AppprofileId({required int id}) async {
+  Future<AppProfileResource> getAppprofileId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -161,7 +161,7 @@ class _AppProfileClient implements AppProfileClient {
   }
 
   @override
-  Future<AppProfileResource> getApiV1AppprofileSchema() async {
+  Future<AppProfileResource> getAppprofileSchema() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

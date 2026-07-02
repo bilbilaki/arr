@@ -14,10 +14,10 @@ abstract class TaskClient {
   factory TaskClient(Dio dio, {String? baseUrl}) = _TaskClient;
 
   @GET('/api/v3/system/task')
-  Future<List<TaskResource>> getApiV3SystemTask();
+  Future<List<TaskResource>> getSystemTask();
 
   @GET('/api/v3/system/task/{id}')
-  Future<TaskResource> getApiV3SystemTaskId({
+  Future<TaskResource> getSystemTaskId({
     @Path('id') required int id,
   });
 }

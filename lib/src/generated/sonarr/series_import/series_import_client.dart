@@ -14,7 +14,7 @@ abstract class SeriesImportClient {
   factory SeriesImportClient(Dio dio, {String? baseUrl}) = _SeriesImportClient;
 
   @POST('/api/v3/series/import')
-  Future<void> postApiV3SeriesImport({
+  Future<void> postSeriesImport({
     @Body() List<SeriesResource>? body,
   });
 }

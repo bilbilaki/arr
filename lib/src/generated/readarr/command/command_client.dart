@@ -14,20 +14,20 @@ abstract class CommandClient {
   factory CommandClient(Dio dio, {String? baseUrl}) = _CommandClient;
 
   @POST('/api/v1/command')
-  Future<CommandResource> postApiV1Command({
+  Future<CommandResource> postCommand({
     @Body() CommandResource? body,
   });
 
   @GET('/api/v1/command')
-  Future<List<CommandResource>> getApiV1Command();
+  Future<List<CommandResource>> getCommand();
 
   @DELETE('/api/v1/command/{id}')
-  Future<void> deleteApiV1CommandId({
+  Future<void> deleteCommandId({
     @Path('id') required int id,
   });
 
   @GET('/api/v1/command/{id}')
-  Future<CommandResource> getApiV1CommandId({
+  Future<CommandResource> getCommandId({
     @Path('id') required int id,
   });
 }

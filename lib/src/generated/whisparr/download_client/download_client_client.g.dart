@@ -20,7 +20,7 @@ class _DownloadClientClient implements DownloadClientClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<DownloadClientResource>> getApiV3Downloadclient() async {
+  Future<List<DownloadClientResource>> getDownloadclient() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -52,7 +52,7 @@ class _DownloadClientClient implements DownloadClientClient {
   }
 
   @override
-  Future<DownloadClientResource> postApiV3Downloadclient({
+  Future<DownloadClientResource> postDownloadclient({
     DownloadClientResource? body,
     bool? forceSave = false,
   }) async {
@@ -84,7 +84,7 @@ class _DownloadClientClient implements DownloadClientClient {
   }
 
   @override
-  Future<DownloadClientResource> putApiV3DownloadclientId({
+  Future<DownloadClientResource> putDownloadclientId({
     required String id,
     DownloadClientResource? body,
     bool? forceSave = false,
@@ -117,7 +117,7 @@ class _DownloadClientClient implements DownloadClientClient {
   }
 
   @override
-  Future<void> deleteApiV3DownloadclientId({required int id}) async {
+  Future<void> deleteDownloadclientId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -136,7 +136,7 @@ class _DownloadClientClient implements DownloadClientClient {
   }
 
   @override
-  Future<DownloadClientResource> getApiV3DownloadclientId({
+  Future<DownloadClientResource> getDownloadclientId({
     required int id,
   }) async {
     final _extra = <String, dynamic>{};
@@ -165,7 +165,7 @@ class _DownloadClientClient implements DownloadClientClient {
   }
 
   @override
-  Future<DownloadClientResource> putApiV3DownloadclientBulk({
+  Future<DownloadClientResource> putDownloadclientBulk({
     DownloadClientBulkResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -196,7 +196,7 @@ class _DownloadClientClient implements DownloadClientClient {
   }
 
   @override
-  Future<void> deleteApiV3DownloadclientBulk({
+  Future<void> deleteDownloadclientBulk({
     DownloadClientBulkResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -219,7 +219,7 @@ class _DownloadClientClient implements DownloadClientClient {
   }
 
   @override
-  Future<List<DownloadClientResource>> getApiV3DownloadclientSchema() async {
+  Future<List<DownloadClientResource>> getDownloadclientSchema() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -251,7 +251,7 @@ class _DownloadClientClient implements DownloadClientClient {
   }
 
   @override
-  Future<void> postApiV3DownloadclientTest({
+  Future<void> postDownloadclientTest({
     DownloadClientResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -274,7 +274,7 @@ class _DownloadClientClient implements DownloadClientClient {
   }
 
   @override
-  Future<void> postApiV3DownloadclientTestall() async {
+  Future<void> postDownloadclientTestall() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -293,7 +293,7 @@ class _DownloadClientClient implements DownloadClientClient {
   }
 
   @override
-  Future<void> postApiV3DownloadclientActionName({
+  Future<void> postDownloadclientActionName({
     required String name,
     DownloadClientResource? body,
   }) async {

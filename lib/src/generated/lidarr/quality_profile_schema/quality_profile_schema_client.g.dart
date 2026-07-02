@@ -20,7 +20,7 @@ class _QualityProfileSchemaClient implements QualityProfileSchemaClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<QualityProfileResource> getApiV1QualityprofileSchema() async {
+  Future<QualityProfileResource> getQualityprofileSchema() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

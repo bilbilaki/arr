@@ -20,7 +20,7 @@ class _RenameMovieClient implements RenameMovieClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<RenameMovieResource>> getApiV3Rename({List<int>? movieId}) async {
+  Future<List<RenameMovieResource>> getRename({List<int>? movieId}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'movieId': movieId};
     queryParameters.removeWhere((k, v) => v == null);

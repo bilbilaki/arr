@@ -20,7 +20,7 @@ class _EpisodeClient implements EpisodeClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<EpisodeResource>> getApiV3Episode({
+  Future<List<EpisodeResource>> getEpisode({
     bool? includeSeries = false,
     bool? includeEpisodeFile = false,
     bool? includeImages = false,
@@ -68,7 +68,7 @@ class _EpisodeClient implements EpisodeClient {
   }
 
   @override
-  Future<EpisodeResource> putApiV3EpisodeId({
+  Future<EpisodeResource> putEpisodeId({
     required int id,
     EpisodeResource? body,
   }) async {
@@ -100,7 +100,7 @@ class _EpisodeClient implements EpisodeClient {
   }
 
   @override
-  Future<EpisodeResource> getApiV3EpisodeId({required int id}) async {
+  Future<EpisodeResource> getEpisodeId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -127,7 +127,7 @@ class _EpisodeClient implements EpisodeClient {
   }
 
   @override
-  Future<void> putApiV3EpisodeMonitor({
+  Future<void> putEpisodeMonitor({
     EpisodesMonitoredResource? body,
     bool? includeImages = false,
   }) async {

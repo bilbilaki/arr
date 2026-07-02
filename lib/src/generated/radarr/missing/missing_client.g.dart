@@ -20,7 +20,7 @@ class _MissingClient implements MissingClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<MovieResourcePagingResource> getApiV3WantedMissing({
+  Future<MovieResourcePagingResource> getWantedMissing({
     String? sortKey,
     SortDirection? sortDirection,
     int? page = 1,

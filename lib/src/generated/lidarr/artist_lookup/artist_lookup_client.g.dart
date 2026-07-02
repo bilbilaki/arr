@@ -20,7 +20,7 @@ class _ArtistLookupClient implements ArtistLookupClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<ArtistResource>> getApiV1ArtistLookup({String? term}) async {
+  Future<List<ArtistResource>> getArtistLookup({String? term}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'term': term};
     queryParameters.removeWhere((k, v) => v == null);

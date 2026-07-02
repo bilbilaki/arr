@@ -14,16 +14,16 @@ abstract class DevelopmentConfigClient {
   factory DevelopmentConfigClient(Dio dio, {String? baseUrl}) = _DevelopmentConfigClient;
 
   @PUT('/api/v1/config/development/{id}')
-  Future<DevelopmentConfigResource> putApiV1ConfigDevelopmentId({
+  Future<DevelopmentConfigResource> putConfigDevelopmentId({
     @Path('id') required String id,
     @Body() DevelopmentConfigResource? body,
   });
 
   @GET('/api/v1/config/development/{id}')
-  Future<DevelopmentConfigResource> getApiV1ConfigDevelopmentId({
+  Future<DevelopmentConfigResource> getConfigDevelopmentId({
     @Path('id') required int id,
   });
 
   @GET('/api/v1/config/development')
-  Future<DevelopmentConfigResource> getApiV1ConfigDevelopment();
+  Future<DevelopmentConfigResource> getConfigDevelopment();
 }

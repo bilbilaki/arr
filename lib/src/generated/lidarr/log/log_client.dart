@@ -15,7 +15,7 @@ abstract class LogClient {
   factory LogClient(Dio dio, {String? baseUrl}) = _LogClient;
 
   @GET('/api/v1/log')
-  Future<LogResourcePagingResource> getApiV1Log({
+  Future<LogResourcePagingResource> getLog({
     @Query('sortKey') String? sortKey,
     @Query('sortDirection') SortDirection? sortDirection,
     @Query('level') String? level,

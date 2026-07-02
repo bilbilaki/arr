@@ -20,7 +20,7 @@ class _CustomFormatClient implements CustomFormatClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<CustomFormatResource> getApiV1CustomformatId({required int id}) async {
+  Future<CustomFormatResource> getCustomformatId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -47,7 +47,7 @@ class _CustomFormatClient implements CustomFormatClient {
   }
 
   @override
-  Future<CustomFormatResource> putApiV1CustomformatId({
+  Future<CustomFormatResource> putCustomformatId({
     required String id,
     CustomFormatResource? body,
   }) async {
@@ -79,7 +79,7 @@ class _CustomFormatClient implements CustomFormatClient {
   }
 
   @override
-  Future<void> deleteApiV1CustomformatId({required int id}) async {
+  Future<void> deleteCustomformatId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -98,7 +98,7 @@ class _CustomFormatClient implements CustomFormatClient {
   }
 
   @override
-  Future<List<CustomFormatResource>> getApiV1Customformat() async {
+  Future<List<CustomFormatResource>> getCustomformat() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -130,7 +130,7 @@ class _CustomFormatClient implements CustomFormatClient {
   }
 
   @override
-  Future<CustomFormatResource> postApiV1Customformat({
+  Future<CustomFormatResource> postCustomformat({
     CustomFormatResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -161,7 +161,7 @@ class _CustomFormatClient implements CustomFormatClient {
   }
 
   @override
-  Future<CustomFormatResource> putApiV1CustomformatBulk({
+  Future<CustomFormatResource> putCustomformatBulk({
     CustomFormatBulkResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -192,7 +192,7 @@ class _CustomFormatClient implements CustomFormatClient {
   }
 
   @override
-  Future<void> deleteApiV1CustomformatBulk({
+  Future<void> deleteCustomformatBulk({
     CustomFormatBulkResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -215,7 +215,7 @@ class _CustomFormatClient implements CustomFormatClient {
   }
 
   @override
-  Future<void> getApiV1CustomformatSchema() async {
+  Future<void> getCustomformatSchema() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

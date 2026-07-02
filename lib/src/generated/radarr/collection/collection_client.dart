@@ -15,23 +15,23 @@ abstract class CollectionClient {
   factory CollectionClient(Dio dio, {String? baseUrl}) = _CollectionClient;
 
   @GET('/api/v3/collection')
-  Future<List<CollectionResource>> getApiV3Collection({
+  Future<List<CollectionResource>> getCollection({
     @Query('tmdbId') int? tmdbId,
   });
 
   @PUT('/api/v3/collection')
-  Future<void> putApiV3Collection({
+  Future<void> putCollection({
     @Body() CollectionUpdateResource? body,
   });
 
   @PUT('/api/v3/collection/{id}')
-  Future<CollectionResource> putApiV3CollectionId({
+  Future<CollectionResource> putCollectionId({
     @Path('id') required String id,
     @Body() CollectionResource? body,
   });
 
   @GET('/api/v3/collection/{id}')
-  Future<CollectionResource> getApiV3CollectionId({
+  Future<CollectionResource> getCollectionId({
     @Path('id') required int id,
   });
 }

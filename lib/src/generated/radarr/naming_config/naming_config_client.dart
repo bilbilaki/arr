@@ -15,21 +15,21 @@ abstract class NamingConfigClient {
   factory NamingConfigClient(Dio dio, {String? baseUrl}) = _NamingConfigClient;
 
   @GET('/api/v3/config/naming')
-  Future<NamingConfigResource> getApiV3ConfigNaming();
+  Future<NamingConfigResource> getConfigNaming();
 
   @PUT('/api/v3/config/naming/{id}')
-  Future<NamingConfigResource> putApiV3ConfigNamingId({
+  Future<NamingConfigResource> putConfigNamingId({
     @Path('id') required String id,
     @Body() NamingConfigResource? body,
   });
 
   @GET('/api/v3/config/naming/{id}')
-  Future<NamingConfigResource> getApiV3ConfigNamingId({
+  Future<NamingConfigResource> getConfigNamingId({
     @Path('id') required int id,
   });
 
   @GET('/api/v3/config/naming/examples')
-  Future<void> getApiV3ConfigNamingExamples({
+  Future<void> getConfigNamingExamples({
     @Query('renameMovies') bool? renameMovies,
     @Query('replaceIllegalCharacters') bool? replaceIllegalCharacters,
     @Query('colonReplacementFormat') ColonReplacementFormat? colonReplacementFormat,

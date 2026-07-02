@@ -20,7 +20,7 @@ class _SeriesClient implements SeriesClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<SeriesResource>> getApiV3Series({
+  Future<List<SeriesResource>> getSeries({
     bool? includeSeasonImages = false,
     int? tvdbId,
   }) async {
@@ -58,7 +58,7 @@ class _SeriesClient implements SeriesClient {
   }
 
   @override
-  Future<SeriesResource> postApiV3Series({SeriesResource? body}) async {
+  Future<SeriesResource> postSeries({SeriesResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -87,7 +87,7 @@ class _SeriesClient implements SeriesClient {
   }
 
   @override
-  Future<SeriesResource> getApiV3SeriesId({
+  Future<SeriesResource> getSeriesId({
     required int id,
     bool? includeSeasonImages = false,
   }) async {
@@ -120,7 +120,7 @@ class _SeriesClient implements SeriesClient {
   }
 
   @override
-  Future<SeriesResource> putApiV3SeriesId({
+  Future<SeriesResource> putSeriesId({
     required String id,
     SeriesResource? body,
     bool? moveFiles = false,
@@ -153,7 +153,7 @@ class _SeriesClient implements SeriesClient {
   }
 
   @override
-  Future<void> deleteApiV3SeriesId({
+  Future<void> deleteSeriesId({
     required int id,
     bool? deleteFiles = false,
     bool? addImportListExclusion = false,

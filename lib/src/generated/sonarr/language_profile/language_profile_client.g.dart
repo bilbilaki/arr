@@ -20,7 +20,7 @@ class _LanguageProfileClient implements LanguageProfileClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<LanguageProfileResource> postApiV3Languageprofile({
+  Future<LanguageProfileResource> postLanguageprofile({
     LanguageProfileResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -51,7 +51,7 @@ class _LanguageProfileClient implements LanguageProfileClient {
   }
 
   @override
-  Future<List<LanguageProfileResource>> getApiV3Languageprofile() async {
+  Future<List<LanguageProfileResource>> getLanguageprofile() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -83,7 +83,7 @@ class _LanguageProfileClient implements LanguageProfileClient {
   }
 
   @override
-  Future<void> deleteApiV3LanguageprofileId({required int id}) async {
+  Future<void> deleteLanguageprofileId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -102,7 +102,7 @@ class _LanguageProfileClient implements LanguageProfileClient {
   }
 
   @override
-  Future<LanguageProfileResource> putApiV3LanguageprofileId({
+  Future<LanguageProfileResource> putLanguageprofileId({
     required String id,
     LanguageProfileResource? body,
   }) async {
@@ -134,7 +134,7 @@ class _LanguageProfileClient implements LanguageProfileClient {
   }
 
   @override
-  Future<LanguageProfileResource> getApiV3LanguageprofileId({
+  Future<LanguageProfileResource> getLanguageprofileId({
     required int id,
   }) async {
     final _extra = <String, dynamic>{};

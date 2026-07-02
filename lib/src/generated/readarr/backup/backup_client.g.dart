@@ -20,7 +20,7 @@ class _BackupClient implements BackupClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<BackupResource>> getApiV1SystemBackup() async {
+  Future<List<BackupResource>> getSystemBackup() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -51,7 +51,7 @@ class _BackupClient implements BackupClient {
   }
 
   @override
-  Future<void> deleteApiV1SystemBackupId({required int id}) async {
+  Future<void> deleteSystemBackupId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -70,7 +70,7 @@ class _BackupClient implements BackupClient {
   }
 
   @override
-  Future<void> postApiV1SystemBackupRestoreId({required int id}) async {
+  Future<void> postSystemBackupRestoreId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -89,7 +89,7 @@ class _BackupClient implements BackupClient {
   }
 
   @override
-  Future<void> postApiV1SystemBackupRestoreUpload() async {
+  Future<void> postSystemBackupRestoreUpload() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

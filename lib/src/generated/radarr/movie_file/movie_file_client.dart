@@ -15,40 +15,40 @@ abstract class MovieFileClient {
   factory MovieFileClient(Dio dio, {String? baseUrl}) = _MovieFileClient;
 
   @GET('/api/v3/moviefile')
-  Future<List<MovieFileResource>> getApiV3Moviefile({
+  Future<List<MovieFileResource>> getMoviefile({
     @Query('movieId') List<int>? movieId,
     @Query('movieFileIds') List<int>? movieFileIds,
   });
 
   @PUT('/api/v3/moviefile/{id}')
-  Future<MovieFileResource> putApiV3MoviefileId({
+  Future<MovieFileResource> putMoviefileId({
     @Path('id') required String id,
     @Body() MovieFileResource? body,
   });
 
   @DELETE('/api/v3/moviefile/{id}')
-  Future<void> deleteApiV3MoviefileId({
+  Future<void> deleteMoviefileId({
     @Path('id') required int id,
   });
 
   @GET('/api/v3/moviefile/{id}')
-  Future<MovieFileResource> getApiV3MoviefileId({
+  Future<MovieFileResource> getMoviefileId({
     @Path('id') required int id,
   });
 
   @Deprecated('This method is marked as deprecated')
   @PUT('/api/v3/moviefile/editor')
-  Future<void> putApiV3MoviefileEditor({
+  Future<void> putMoviefileEditor({
     @Body() MovieFileListResource? body,
   });
 
   @DELETE('/api/v3/moviefile/bulk')
-  Future<void> deleteApiV3MoviefileBulk({
+  Future<void> deleteMoviefileBulk({
     @Body() MovieFileListResource? body,
   });
 
   @PUT('/api/v3/moviefile/bulk')
-  Future<void> putApiV3MoviefileBulk({
+  Future<void> putMoviefileBulk({
     @Body() List<MovieFileResource>? body,
   });
 }

@@ -20,7 +20,7 @@ class _BookEditorClient implements BookEditorClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> putApiV1BookEditor({BookEditorResource? body}) async {
+  Future<void> putBookEditor({BookEditorResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -41,7 +41,7 @@ class _BookEditorClient implements BookEditorClient {
   }
 
   @override
-  Future<void> deleteApiV1BookEditor({BookEditorResource? body}) async {
+  Future<void> deleteBookEditor({BookEditorResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

@@ -14,20 +14,20 @@ abstract class RootFolderClient {
   factory RootFolderClient(Dio dio, {String? baseUrl}) = _RootFolderClient;
 
   @POST('/api/v3/rootfolder')
-  Future<RootFolderResource> postApiV3Rootfolder({
+  Future<RootFolderResource> postRootfolder({
     @Body() RootFolderResource? body,
   });
 
   @GET('/api/v3/rootfolder')
-  Future<List<RootFolderResource>> getApiV3Rootfolder();
+  Future<List<RootFolderResource>> getRootfolder();
 
   @DELETE('/api/v3/rootfolder/{id}')
-  Future<void> deleteApiV3RootfolderId({
+  Future<void> deleteRootfolderId({
     @Path('id') required int id,
   });
 
   @GET('/api/v3/rootfolder/{id}')
-  Future<RootFolderResource> getApiV3RootfolderId({
+  Future<RootFolderResource> getRootfolderId({
     @Path('id') required int id,
   });
 }

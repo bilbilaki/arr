@@ -14,16 +14,16 @@ abstract class ImportListConfigClient {
   factory ImportListConfigClient(Dio dio, {String? baseUrl}) = _ImportListConfigClient;
 
   @GET('/api/v3/config/importlist')
-  Future<ImportListConfigResource> getApiV3ConfigImportlist();
+  Future<ImportListConfigResource> getConfigImportlist();
 
   @PUT('/api/v3/config/importlist/{id}')
-  Future<ImportListConfigResource> putApiV3ConfigImportlistId({
+  Future<ImportListConfigResource> putConfigImportlistId({
     @Path('id') required String id,
     @Body() ImportListConfigResource? body,
   });
 
   @GET('/api/v3/config/importlist/{id}')
-  Future<ImportListConfigResource> getApiV3ConfigImportlistId({
+  Future<ImportListConfigResource> getConfigImportlistId({
     @Path('id') required int id,
   });
 }

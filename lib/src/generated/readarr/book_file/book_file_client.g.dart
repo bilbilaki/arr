@@ -20,7 +20,7 @@ class _BookFileClient implements BookFileClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<BookFileResource>> getApiV1Bookfile({
+  Future<List<BookFileResource>> getBookfile({
     int? authorId,
     List<int>? bookFileIds,
     List<int>? bookId,
@@ -62,7 +62,7 @@ class _BookFileClient implements BookFileClient {
   }
 
   @override
-  Future<BookFileResource> putApiV1BookfileId({
+  Future<BookFileResource> putBookfileId({
     required String id,
     BookFileResource? body,
   }) async {
@@ -94,7 +94,7 @@ class _BookFileClient implements BookFileClient {
   }
 
   @override
-  Future<void> deleteApiV1BookfileId({required int id}) async {
+  Future<void> deleteBookfileId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -113,7 +113,7 @@ class _BookFileClient implements BookFileClient {
   }
 
   @override
-  Future<BookFileResource> getApiV1BookfileId({required int id}) async {
+  Future<BookFileResource> getBookfileId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -140,7 +140,7 @@ class _BookFileClient implements BookFileClient {
   }
 
   @override
-  Future<void> putApiV1BookfileEditor({BookFileListResource? body}) async {
+  Future<void> putBookfileEditor({BookFileListResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -161,7 +161,7 @@ class _BookFileClient implements BookFileClient {
   }
 
   @override
-  Future<void> deleteApiV1BookfileBulk({BookFileListResource? body}) async {
+  Future<void> deleteBookfileBulk({BookFileListResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

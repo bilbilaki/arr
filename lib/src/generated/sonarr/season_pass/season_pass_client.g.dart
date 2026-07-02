@@ -20,7 +20,7 @@ class _SeasonPassClient implements SeasonPassClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> postApiV3Seasonpass({SeasonPassResource? body}) async {
+  Future<void> postSeasonpass({SeasonPassResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

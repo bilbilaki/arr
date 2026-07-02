@@ -20,7 +20,7 @@ class _LanguageClient implements LanguageClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<LanguageResource>> getApiV1Language() async {
+  Future<List<LanguageResource>> getLanguage() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -51,7 +51,7 @@ class _LanguageClient implements LanguageClient {
   }
 
   @override
-  Future<LanguageResource> getApiV1LanguageId({required int id}) async {
+  Future<LanguageResource> getLanguageId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

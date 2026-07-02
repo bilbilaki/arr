@@ -20,7 +20,7 @@ class _NewznabClient implements NewznabClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> getApiV1IndexerIdNewznab({
+  Future<void> getIndexerIdNewznab({
     required int id,
     String? t,
     String? q,
@@ -194,7 +194,7 @@ class _NewznabClient implements NewznabClient {
   }
 
   @override
-  Future<void> getApiV1IndexerIdDownload({
+  Future<void> getIndexerIdDownload({
     required int id,
     String? link,
     String? file,

@@ -12,7 +12,7 @@ abstract class AuthorLookupClient {
   factory AuthorLookupClient(Dio dio, {String? baseUrl}) = _AuthorLookupClient;
 
   @GET('/api/v1/author/lookup')
-  Future<void> getApiV1AuthorLookup({
+  Future<void> getAuthorLookup({
     @Query('term') String? term,
   });
 }

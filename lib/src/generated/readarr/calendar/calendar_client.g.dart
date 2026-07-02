@@ -20,7 +20,7 @@ class _CalendarClient implements CalendarClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<BookResource>> getApiV1Calendar({
+  Future<List<BookResource>> getCalendar({
     bool? unmonitored = false,
     bool? includeAuthor = false,
     DateTime? start,
@@ -60,7 +60,7 @@ class _CalendarClient implements CalendarClient {
   }
 
   @override
-  Future<BookResource> getApiV1CalendarId({required int id}) async {
+  Future<BookResource> getCalendarId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

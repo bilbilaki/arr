@@ -15,7 +15,7 @@ abstract class EpisodeClient {
   factory EpisodeClient(Dio dio, {String? baseUrl}) = _EpisodeClient;
 
   @GET('/api/v3/episode')
-  Future<List<EpisodeResource>> getApiV3Episode({
+  Future<List<EpisodeResource>> getEpisode({
     @Query('includeSeries') bool? includeSeries = false,
     @Query('includeEpisodeFile') bool? includeEpisodeFile = false,
     @Query('includeImages') bool? includeImages = false,
@@ -26,18 +26,18 @@ abstract class EpisodeClient {
   });
 
   @PUT('/api/v3/episode/{id}')
-  Future<EpisodeResource> putApiV3EpisodeId({
+  Future<EpisodeResource> putEpisodeId({
     @Path('id') required int id,
     @Body() EpisodeResource? body,
   });
 
   @GET('/api/v3/episode/{id}')
-  Future<EpisodeResource> getApiV3EpisodeId({
+  Future<EpisodeResource> getEpisodeId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v3/episode/monitor')
-  Future<void> putApiV3EpisodeMonitor({
+  Future<void> putEpisodeMonitor({
     @Body() EpisodesMonitoredResource? body,
     @Query('includeImages') bool? includeImages = false,
   });

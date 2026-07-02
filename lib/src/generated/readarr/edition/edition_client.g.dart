@@ -20,7 +20,7 @@ class _EditionClient implements EditionClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<EditionResource>> getApiV1Edition({List<int>? bookId}) async {
+  Future<List<EditionResource>> getEdition({List<int>? bookId}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'bookId': bookId};
     queryParameters.removeWhere((k, v) => v == null);

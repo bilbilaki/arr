@@ -14,7 +14,7 @@ abstract class ExtraFileClient {
   factory ExtraFileClient(Dio dio, {String? baseUrl}) = _ExtraFileClient;
 
   @GET('/api/v3/extrafile')
-  Future<List<ExtraFileResource>> getApiV3Extrafile({
+  Future<List<ExtraFileResource>> getExtrafile({
     @Query('movieId') int? movieId,
   });
 }

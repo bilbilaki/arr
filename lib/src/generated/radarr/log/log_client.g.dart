@@ -20,7 +20,7 @@ class _LogClient implements LogClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<LogResourcePagingResource> getApiV3Log({
+  Future<LogResourcePagingResource> getLog({
     String? sortKey,
     SortDirection? sortDirection,
     String? level,

@@ -14,31 +14,31 @@ abstract class DelayProfileClient {
   factory DelayProfileClient(Dio dio, {String? baseUrl}) = _DelayProfileClient;
 
   @POST('/api/v1/delayprofile')
-  Future<DelayProfileResource> postApiV1Delayprofile({
+  Future<DelayProfileResource> postDelayprofile({
     @Body() DelayProfileResource? body,
   });
 
   @GET('/api/v1/delayprofile')
-  Future<List<DelayProfileResource>> getApiV1Delayprofile();
+  Future<List<DelayProfileResource>> getDelayprofile();
 
   @DELETE('/api/v1/delayprofile/{id}')
-  Future<void> deleteApiV1DelayprofileId({
+  Future<void> deleteDelayprofileId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v1/delayprofile/{id}')
-  Future<DelayProfileResource> putApiV1DelayprofileId({
+  Future<DelayProfileResource> putDelayprofileId({
     @Path('id') required String id,
     @Body() DelayProfileResource? body,
   });
 
   @GET('/api/v1/delayprofile/{id}')
-  Future<DelayProfileResource> getApiV1DelayprofileId({
+  Future<DelayProfileResource> getDelayprofileId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v1/delayprofile/reorder/{id}')
-  Future<void> putApiV1DelayprofileReorderId({
+  Future<void> putDelayprofileReorderId({
     @Path('id') required int id,
     @Query('afterId') int? afterId,
   });

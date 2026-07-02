@@ -20,7 +20,7 @@ class _UpdateLogFileClient implements UpdateLogFileClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<LogFileResource>> getApiV1LogFileUpdate() async {
+  Future<List<LogFileResource>> getLogFileUpdate() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -51,7 +51,7 @@ class _UpdateLogFileClient implements UpdateLogFileClient {
   }
 
   @override
-  Future<void> getApiV1LogFileUpdateFilename({required String filename}) async {
+  Future<void> getLogFileUpdateFilename({required String filename}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

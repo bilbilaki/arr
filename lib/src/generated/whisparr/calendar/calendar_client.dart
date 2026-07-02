@@ -14,7 +14,7 @@ abstract class CalendarClient {
   factory CalendarClient(Dio dio, {String? baseUrl}) = _CalendarClient;
 
   @GET('/api/v3/calendar')
-  Future<List<EpisodeResource>> getApiV3Calendar({
+  Future<List<EpisodeResource>> getCalendar({
     @Query('unmonitored') bool? unmonitored = false,
     @Query('includeSeries') bool? includeSeries = false,
     @Query('includeEpisodeFile') bool? includeEpisodeFile = false,
@@ -25,7 +25,7 @@ abstract class CalendarClient {
   });
 
   @GET('/api/v3/calendar/{id}')
-  Future<EpisodeResource> getApiV3CalendarId({
+  Future<EpisodeResource> getCalendarId({
     @Path('id') required int id,
   });
 }

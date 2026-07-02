@@ -14,12 +14,12 @@ abstract class MovieEditorClient {
   factory MovieEditorClient(Dio dio, {String? baseUrl}) = _MovieEditorClient;
 
   @PUT('/api/v3/movie/editor')
-  Future<void> putApiV3MovieEditor({
+  Future<void> putMovieEditor({
     @Body() MovieEditorResource? body,
   });
 
   @DELETE('/api/v3/movie/editor')
-  Future<void> deleteApiV3MovieEditor({
+  Future<void> deleteMovieEditor({
     @Body() MovieEditorResource? body,
   });
 }

@@ -20,7 +20,7 @@ class _ExtraFileClient implements ExtraFileClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<ExtraFileResource>> getApiV3Extrafile({int? movieId}) async {
+  Future<List<ExtraFileResource>> getExtrafile({int? movieId}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'movieId': movieId};
     queryParameters.removeWhere((k, v) => v == null);

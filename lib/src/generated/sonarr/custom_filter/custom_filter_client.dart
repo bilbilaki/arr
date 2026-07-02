@@ -14,26 +14,26 @@ abstract class CustomFilterClient {
   factory CustomFilterClient(Dio dio, {String? baseUrl}) = _CustomFilterClient;
 
   @GET('/api/v3/customfilter')
-  Future<List<CustomFilterResource>> getApiV3Customfilter();
+  Future<List<CustomFilterResource>> getCustomfilter();
 
   @POST('/api/v3/customfilter')
-  Future<CustomFilterResource> postApiV3Customfilter({
+  Future<CustomFilterResource> postCustomfilter({
     @Body() CustomFilterResource? body,
   });
 
   @PUT('/api/v3/customfilter/{id}')
-  Future<CustomFilterResource> putApiV3CustomfilterId({
+  Future<CustomFilterResource> putCustomfilterId({
     @Path('id') required String id,
     @Body() CustomFilterResource? body,
   });
 
   @DELETE('/api/v3/customfilter/{id}')
-  Future<void> deleteApiV3CustomfilterId({
+  Future<void> deleteCustomfilterId({
     @Path('id') required int id,
   });
 
   @GET('/api/v3/customfilter/{id}')
-  Future<CustomFilterResource> getApiV3CustomfilterId({
+  Future<CustomFilterResource> getCustomfilterId({
     @Path('id') required int id,
   });
 }

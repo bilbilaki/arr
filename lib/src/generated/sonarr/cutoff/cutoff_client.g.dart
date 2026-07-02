@@ -20,7 +20,7 @@ class _CutoffClient implements CutoffClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<EpisodeResourcePagingResource> getApiV3WantedCutoff({
+  Future<EpisodeResourcePagingResource> getWantedCutoff({
     String? sortKey,
     SortDirection? sortDirection,
     int? page = 1,
@@ -66,7 +66,7 @@ class _CutoffClient implements CutoffClient {
   }
 
   @override
-  Future<EpisodeResource> getApiV3WantedCutoffId({required int id}) async {
+  Future<EpisodeResource> getWantedCutoffId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

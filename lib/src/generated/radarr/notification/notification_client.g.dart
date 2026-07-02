@@ -20,7 +20,7 @@ class _NotificationClient implements NotificationClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<NotificationResource>> getApiV3Notification() async {
+  Future<List<NotificationResource>> getNotification() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -52,7 +52,7 @@ class _NotificationClient implements NotificationClient {
   }
 
   @override
-  Future<NotificationResource> postApiV3Notification({
+  Future<NotificationResource> postNotification({
     NotificationResource? body,
     bool? forceSave = false,
   }) async {
@@ -84,7 +84,7 @@ class _NotificationClient implements NotificationClient {
   }
 
   @override
-  Future<NotificationResource> putApiV3NotificationId({
+  Future<NotificationResource> putNotificationId({
     required int id,
     NotificationResource? body,
     bool? forceSave = false,
@@ -117,7 +117,7 @@ class _NotificationClient implements NotificationClient {
   }
 
   @override
-  Future<void> deleteApiV3NotificationId({required int id}) async {
+  Future<void> deleteNotificationId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -136,7 +136,7 @@ class _NotificationClient implements NotificationClient {
   }
 
   @override
-  Future<NotificationResource> getApiV3NotificationId({required int id}) async {
+  Future<NotificationResource> getNotificationId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -163,7 +163,7 @@ class _NotificationClient implements NotificationClient {
   }
 
   @override
-  Future<List<NotificationResource>> getApiV3NotificationSchema() async {
+  Future<List<NotificationResource>> getNotificationSchema() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -195,7 +195,7 @@ class _NotificationClient implements NotificationClient {
   }
 
   @override
-  Future<void> postApiV3NotificationTest({
+  Future<void> postNotificationTest({
     NotificationResource? body,
     bool? forceTest = false,
   }) async {
@@ -219,7 +219,7 @@ class _NotificationClient implements NotificationClient {
   }
 
   @override
-  Future<void> postApiV3NotificationTestall() async {
+  Future<void> postNotificationTestall() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -238,7 +238,7 @@ class _NotificationClient implements NotificationClient {
   }
 
   @override
-  Future<void> postApiV3NotificationActionName({
+  Future<void> postNotificationActionName({
     required String name,
     NotificationResource? body,
   }) async {

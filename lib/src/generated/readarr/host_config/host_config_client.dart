@@ -14,16 +14,16 @@ abstract class HostConfigClient {
   factory HostConfigClient(Dio dio, {String? baseUrl}) = _HostConfigClient;
 
   @GET('/api/v1/config/host')
-  Future<HostConfigResource> getApiV1ConfigHost();
+  Future<HostConfigResource> getConfigHost();
 
   @PUT('/api/v1/config/host/{id}')
-  Future<HostConfigResource> putApiV1ConfigHostId({
+  Future<HostConfigResource> putConfigHostId({
     @Path('id') required String id,
     @Body() HostConfigResource? body,
   });
 
   @GET('/api/v1/config/host/{id}')
-  Future<HostConfigResource> getApiV1ConfigHostId({
+  Future<HostConfigResource> getConfigHostId({
     @Path('id') required int id,
   });
 }

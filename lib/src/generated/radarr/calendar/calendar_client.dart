@@ -14,7 +14,7 @@ abstract class CalendarClient {
   factory CalendarClient(Dio dio, {String? baseUrl}) = _CalendarClient;
 
   @GET('/api/v3/calendar')
-  Future<List<MovieResource>> getApiV3Calendar({
+  Future<List<MovieResource>> getCalendar({
     @Query('unmonitored') bool? unmonitored = false,
     @Query('tags') String? tags = '',
     @Query('start') DateTime? start,

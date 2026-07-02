@@ -20,7 +20,7 @@ class _QualityDefinitionClient implements QualityDefinitionClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<QualityDefinitionResource> putApiV1QualitydefinitionId({
+  Future<QualityDefinitionResource> putQualitydefinitionId({
     required String id,
     QualityDefinitionResource? body,
   }) async {
@@ -52,7 +52,7 @@ class _QualityDefinitionClient implements QualityDefinitionClient {
   }
 
   @override
-  Future<QualityDefinitionResource> getApiV1QualitydefinitionId({
+  Future<QualityDefinitionResource> getQualitydefinitionId({
     required int id,
   }) async {
     final _extra = <String, dynamic>{};
@@ -81,7 +81,7 @@ class _QualityDefinitionClient implements QualityDefinitionClient {
   }
 
   @override
-  Future<List<QualityDefinitionResource>> getApiV1Qualitydefinition() async {
+  Future<List<QualityDefinitionResource>> getQualitydefinition() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -113,7 +113,7 @@ class _QualityDefinitionClient implements QualityDefinitionClient {
   }
 
   @override
-  Future<void> putApiV1QualitydefinitionUpdate({
+  Future<void> putQualitydefinitionUpdate({
     List<QualityDefinitionResource>? body,
   }) async {
     final _extra = <String, dynamic>{};

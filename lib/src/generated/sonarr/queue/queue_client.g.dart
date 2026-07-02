@@ -20,7 +20,7 @@ class _QueueClient implements QueueClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> deleteApiV3QueueId({
+  Future<void> deleteQueueId({
     required int id,
     bool? removeFromClient = true,
     bool? blocklist = false,
@@ -51,7 +51,7 @@ class _QueueClient implements QueueClient {
   }
 
   @override
-  Future<void> deleteApiV3QueueBulk({
+  Future<void> deleteQueueBulk({
     QueueBulkResource? body,
     bool? removeFromClient = true,
     bool? blocklist = false,
@@ -83,7 +83,7 @@ class _QueueClient implements QueueClient {
   }
 
   @override
-  Future<QueueResourcePagingResource> getApiV3Queue({
+  Future<QueueResourcePagingResource> getQueue({
     String? sortKey,
     SortDirection? sortDirection,
     List<int>? seriesIds,

@@ -14,26 +14,26 @@ abstract class RemotePathMappingClient {
   factory RemotePathMappingClient(Dio dio, {String? baseUrl}) = _RemotePathMappingClient;
 
   @GET('/api/v1/remotepathmapping/{id}')
-  Future<RemotePathMappingResource> getApiV1RemotepathmappingId({
+  Future<RemotePathMappingResource> getRemotepathmappingId({
     @Path('id') required int id,
   });
 
   @DELETE('/api/v1/remotepathmapping/{id}')
-  Future<void> deleteApiV1RemotepathmappingId({
+  Future<void> deleteRemotepathmappingId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v1/remotepathmapping/{id}')
-  Future<RemotePathMappingResource> putApiV1RemotepathmappingId({
+  Future<RemotePathMappingResource> putRemotepathmappingId({
     @Path('id') required String id,
     @Body() RemotePathMappingResource? body,
   });
 
   @POST('/api/v1/remotepathmapping')
-  Future<RemotePathMappingResource> postApiV1Remotepathmapping({
+  Future<RemotePathMappingResource> postRemotepathmapping({
     @Body() RemotePathMappingResource? body,
   });
 
   @GET('/api/v1/remotepathmapping')
-  Future<List<RemotePathMappingResource>> getApiV1Remotepathmapping();
+  Future<List<RemotePathMappingResource>> getRemotepathmapping();
 }

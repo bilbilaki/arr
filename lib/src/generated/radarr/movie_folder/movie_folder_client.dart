@@ -12,7 +12,7 @@ abstract class MovieFolderClient {
   factory MovieFolderClient(Dio dio, {String? baseUrl}) = _MovieFolderClient;
 
   @GET('/api/v3/movie/{id}/folder')
-  Future<void> getApiV3MovieIdFolder({
+  Future<void> getMovieIdFolder({
     @Path('id') required int id,
   });
 }

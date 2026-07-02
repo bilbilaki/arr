@@ -20,7 +20,7 @@ class _HealthClient implements HealthClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<HealthResource>> getApiV3Health() async {
+  Future<List<HealthResource>> getHealth() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

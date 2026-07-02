@@ -14,16 +14,16 @@ abstract class DownloadClientConfigClient {
   factory DownloadClientConfigClient(Dio dio, {String? baseUrl}) = _DownloadClientConfigClient;
 
   @GET('/api/v3/config/downloadclient')
-  Future<DownloadClientConfigResource> getApiV3ConfigDownloadclient();
+  Future<DownloadClientConfigResource> getConfigDownloadclient();
 
   @PUT('/api/v3/config/downloadclient/{id}')
-  Future<DownloadClientConfigResource> putApiV3ConfigDownloadclientId({
+  Future<DownloadClientConfigResource> putConfigDownloadclientId({
     @Path('id') required String id,
     @Body() DownloadClientConfigResource? body,
   });
 
   @GET('/api/v3/config/downloadclient/{id}')
-  Future<DownloadClientConfigResource> getApiV3ConfigDownloadclientId({
+  Future<DownloadClientConfigResource> getConfigDownloadclientId({
     @Path('id') required int id,
   });
 }

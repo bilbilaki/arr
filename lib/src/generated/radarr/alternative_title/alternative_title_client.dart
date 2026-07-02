@@ -14,13 +14,13 @@ abstract class AlternativeTitleClient {
   factory AlternativeTitleClient(Dio dio, {String? baseUrl}) = _AlternativeTitleClient;
 
   @GET('/api/v3/alttitle')
-  Future<List<AlternativeTitleResource>> getApiV3Alttitle({
+  Future<List<AlternativeTitleResource>> getAlttitle({
     @Query('movieId') int? movieId,
     @Query('movieMetadataId') int? movieMetadataId,
   });
 
   @GET('/api/v3/alttitle/{id}')
-  Future<AlternativeTitleResource> getApiV3AlttitleId({
+  Future<AlternativeTitleResource> getAlttitleId({
     @Path('id') required int id,
   });
 }

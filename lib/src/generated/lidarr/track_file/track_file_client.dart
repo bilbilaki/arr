@@ -15,23 +15,23 @@ abstract class TrackFileClient {
   factory TrackFileClient(Dio dio, {String? baseUrl}) = _TrackFileClient;
 
   @GET('/api/v1/trackfile/{id}')
-  Future<TrackFileResource> getApiV1TrackfileId({
+  Future<TrackFileResource> getTrackfileId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v1/trackfile/{id}')
-  Future<TrackFileResource> putApiV1TrackfileId({
+  Future<TrackFileResource> putTrackfileId({
     @Path('id') required String id,
     @Body() TrackFileResource? body,
   });
 
   @DELETE('/api/v1/trackfile/{id}')
-  Future<void> deleteApiV1TrackfileId({
+  Future<void> deleteTrackfileId({
     @Path('id') required int id,
   });
 
   @GET('/api/v1/trackfile')
-  Future<List<TrackFileResource>> getApiV1Trackfile({
+  Future<List<TrackFileResource>> getTrackfile({
     @Query('artistId') int? artistId,
     @Query('trackFileIds') List<int>? trackFileIds,
     @Query('albumId') List<int>? albumId,
@@ -39,12 +39,12 @@ abstract class TrackFileClient {
   });
 
   @PUT('/api/v1/trackfile/editor')
-  Future<void> putApiV1TrackfileEditor({
+  Future<void> putTrackfileEditor({
     @Body() TrackFileListResource? body,
   });
 
   @DELETE('/api/v1/trackfile/bulk')
-  Future<void> deleteApiV1TrackfileBulk({
+  Future<void> deleteTrackfileBulk({
     @Body() TrackFileListResource? body,
   });
 }

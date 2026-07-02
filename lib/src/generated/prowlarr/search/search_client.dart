@@ -14,12 +14,12 @@ abstract class SearchClient {
   factory SearchClient(Dio dio, {String? baseUrl}) = _SearchClient;
 
   @POST('/api/v1/search')
-  Future<ReleaseResource> postApiV1Search({
+  Future<ReleaseResource> postSearch({
     @Body() ReleaseResource? body,
   });
 
   @GET('/api/v1/search')
-  Future<List<ReleaseResource>> getApiV1Search({
+  Future<List<ReleaseResource>> getSearch({
     @Query('query') String? query,
     @Query('type') String? type,
     @Query('indexerIds') List<int>? indexerIds,
@@ -29,7 +29,7 @@ abstract class SearchClient {
   });
 
   @POST('/api/v1/search/bulk')
-  Future<ReleaseResource> postApiV1SearchBulk({
+  Future<ReleaseResource> postSearchBulk({
     @Body() List<ReleaseResource>? body,
   });
 }

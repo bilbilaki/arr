@@ -14,26 +14,26 @@ abstract class MetadataProfileClient {
   factory MetadataProfileClient(Dio dio, {String? baseUrl}) = _MetadataProfileClient;
 
   @POST('/api/v1/metadataprofile')
-  Future<MetadataProfileResource> postApiV1Metadataprofile({
+  Future<MetadataProfileResource> postMetadataprofile({
     @Body() MetadataProfileResource? body,
   });
 
   @GET('/api/v1/metadataprofile')
-  Future<List<MetadataProfileResource>> getApiV1Metadataprofile();
+  Future<List<MetadataProfileResource>> getMetadataprofile();
 
   @DELETE('/api/v1/metadataprofile/{id}')
-  Future<void> deleteApiV1MetadataprofileId({
+  Future<void> deleteMetadataprofileId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v1/metadataprofile/{id}')
-  Future<MetadataProfileResource> putApiV1MetadataprofileId({
+  Future<MetadataProfileResource> putMetadataprofileId({
     @Path('id') required String id,
     @Body() MetadataProfileResource? body,
   });
 
   @GET('/api/v1/metadataprofile/{id}')
-  Future<MetadataProfileResource> getApiV1MetadataprofileId({
+  Future<MetadataProfileResource> getMetadataprofileId({
     @Path('id') required int id,
   });
 }

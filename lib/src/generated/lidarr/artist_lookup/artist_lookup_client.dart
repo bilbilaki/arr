@@ -14,7 +14,7 @@ abstract class ArtistLookupClient {
   factory ArtistLookupClient(Dio dio, {String? baseUrl}) = _ArtistLookupClient;
 
   @GET('/api/v1/artist/lookup')
-  Future<List<ArtistResource>> getApiV1ArtistLookup({
+  Future<List<ArtistResource>> getArtistLookup({
     @Query('term') String? term,
   });
 }

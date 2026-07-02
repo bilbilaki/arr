@@ -20,7 +20,7 @@ class _QueueActionClient implements QueueActionClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> postApiV3QueueGrabId({required int id}) async {
+  Future<void> postQueueGrabId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -39,7 +39,7 @@ class _QueueActionClient implements QueueActionClient {
   }
 
   @override
-  Future<void> postApiV3QueueGrabBulk({QueueBulkResource? body}) async {
+  Future<void> postQueueGrabBulk({QueueBulkResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

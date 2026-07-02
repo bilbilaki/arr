@@ -14,7 +14,7 @@ abstract class AlbumStudioClient {
   factory AlbumStudioClient(Dio dio, {String? baseUrl}) = _AlbumStudioClient;
 
   @POST('/api/v1/albumstudio')
-  Future<void> postApiV1Albumstudio({
+  Future<void> postAlbumstudio({
     @Body() AlbumStudioResource? body,
   });
 }

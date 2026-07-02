@@ -20,7 +20,7 @@ class _RetagTrackClient implements RetagTrackClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<RetagTrackResource>> getApiV1Retag({
+  Future<List<RetagTrackResource>> getRetag({
     int? artistId,
     int? albumId,
   }) async {

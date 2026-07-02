@@ -14,7 +14,7 @@ abstract class AlbumLookupClient {
   factory AlbumLookupClient(Dio dio, {String? baseUrl}) = _AlbumLookupClient;
 
   @GET('/api/v1/album/lookup')
-  Future<List<AlbumResource>> getApiV1AlbumLookup({
+  Future<List<AlbumResource>> getAlbumLookup({
     @Query('term') String? term,
   });
 }

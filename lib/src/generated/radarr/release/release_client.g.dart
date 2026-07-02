@@ -20,7 +20,7 @@ class _ReleaseClient implements ReleaseClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> postApiV3Release({ReleaseResource? body}) async {
+  Future<void> postRelease({ReleaseResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -41,7 +41,7 @@ class _ReleaseClient implements ReleaseClient {
   }
 
   @override
-  Future<List<ReleaseResource>> getApiV3Release({int? movieId}) async {
+  Future<List<ReleaseResource>> getRelease({int? movieId}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'movieId': movieId};
     queryParameters.removeWhere((k, v) => v == null);

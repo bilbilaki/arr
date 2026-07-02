@@ -20,7 +20,7 @@ class _MovieLookupClient implements MovieLookupClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<MovieResource> getApiV3MovieLookupTmdb({int? tmdbId}) async {
+  Future<MovieResource> getMovieLookupTmdb({int? tmdbId}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'tmdbId': tmdbId};
     queryParameters.removeWhere((k, v) => v == null);
@@ -48,7 +48,7 @@ class _MovieLookupClient implements MovieLookupClient {
   }
 
   @override
-  Future<MovieResource> getApiV3MovieLookupImdb({String? imdbId}) async {
+  Future<MovieResource> getMovieLookupImdb({String? imdbId}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'imdbId': imdbId};
     queryParameters.removeWhere((k, v) => v == null);
@@ -76,7 +76,7 @@ class _MovieLookupClient implements MovieLookupClient {
   }
 
   @override
-  Future<List<MovieResource>> getApiV3MovieLookup({String? term}) async {
+  Future<List<MovieResource>> getMovieLookup({String? term}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'term': term};
     queryParameters.removeWhere((k, v) => v == null);

@@ -14,10 +14,10 @@ abstract class LanguageClient {
   factory LanguageClient(Dio dio, {String? baseUrl}) = _LanguageClient;
 
   @GET('/api/v1/language')
-  Future<List<LanguageResource>> getApiV1Language();
+  Future<List<LanguageResource>> getLanguage();
 
   @GET('/api/v1/language/{id}')
-  Future<LanguageResource> getApiV1LanguageId({
+  Future<LanguageResource> getLanguageId({
     @Path('id') required int id,
   });
 }

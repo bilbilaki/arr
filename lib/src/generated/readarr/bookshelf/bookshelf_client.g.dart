@@ -20,7 +20,7 @@ class _BookshelfClient implements BookshelfClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> postApiV1Bookshelf({BookshelfResource? body}) async {
+  Future<void> postBookshelf({BookshelfResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

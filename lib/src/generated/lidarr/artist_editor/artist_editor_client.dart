@@ -14,12 +14,12 @@ abstract class ArtistEditorClient {
   factory ArtistEditorClient(Dio dio, {String? baseUrl}) = _ArtistEditorClient;
 
   @PUT('/api/v1/artist/editor')
-  Future<void> putApiV1ArtistEditor({
+  Future<void> putArtistEditor({
     @Body() ArtistEditorResource? body,
   });
 
   @DELETE('/api/v1/artist/editor')
-  Future<void> deleteApiV1ArtistEditor({
+  Future<void> deleteArtistEditor({
     @Body() ArtistEditorResource? body,
   });
 }

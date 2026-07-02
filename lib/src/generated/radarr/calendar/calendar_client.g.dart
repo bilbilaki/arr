@@ -20,7 +20,7 @@ class _CalendarClient implements CalendarClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<MovieResource>> getApiV3Calendar({
+  Future<List<MovieResource>> getCalendar({
     bool? unmonitored = false,
     String? tags = '',
     DateTime? start,

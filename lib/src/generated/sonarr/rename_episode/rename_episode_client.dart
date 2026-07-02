@@ -14,7 +14,7 @@ abstract class RenameEpisodeClient {
   factory RenameEpisodeClient(Dio dio, {String? baseUrl}) = _RenameEpisodeClient;
 
   @GET('/api/v3/rename')
-  Future<List<RenameEpisodeResource>> getApiV3Rename({
+  Future<List<RenameEpisodeResource>> getRename({
     @Query('seriesId') int? seriesId,
     @Query('seasonNumber') int? seasonNumber,
   });

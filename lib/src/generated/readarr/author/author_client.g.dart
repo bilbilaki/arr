@@ -20,7 +20,7 @@ class _AuthorClient implements AuthorClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<AuthorResource>> getApiV1Author() async {
+  Future<List<AuthorResource>> getAuthor() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -51,7 +51,7 @@ class _AuthorClient implements AuthorClient {
   }
 
   @override
-  Future<AuthorResource> postApiV1Author({AuthorResource? body}) async {
+  Future<AuthorResource> postAuthor({AuthorResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -80,7 +80,7 @@ class _AuthorClient implements AuthorClient {
   }
 
   @override
-  Future<AuthorResource> putApiV1AuthorId({
+  Future<AuthorResource> putAuthorId({
     required String id,
     AuthorResource? body,
     bool? moveFiles = false,
@@ -113,7 +113,7 @@ class _AuthorClient implements AuthorClient {
   }
 
   @override
-  Future<void> deleteApiV1AuthorId({
+  Future<void> deleteAuthorId({
     required int id,
     bool? deleteFiles = false,
     bool? addImportListExclusion = false,
@@ -140,7 +140,7 @@ class _AuthorClient implements AuthorClient {
   }
 
   @override
-  Future<AuthorResource> getApiV1AuthorId({required int id}) async {
+  Future<AuthorResource> getAuthorId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

@@ -15,7 +15,7 @@ abstract class MissingClient {
   factory MissingClient(Dio dio, {String? baseUrl}) = _MissingClient;
 
   @GET('/api/v3/wanted/missing')
-  Future<MovieResourcePagingResource> getApiV3WantedMissing({
+  Future<MovieResourcePagingResource> getWantedMissing({
     @Query('sortKey') String? sortKey,
     @Query('sortDirection') SortDirection? sortDirection,
     @Query('page') int? page = 1,

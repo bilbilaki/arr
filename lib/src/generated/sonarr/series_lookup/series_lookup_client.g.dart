@@ -20,7 +20,7 @@ class _SeriesLookupClient implements SeriesLookupClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<SeriesResource>> getApiV3SeriesLookup({String? term}) async {
+  Future<List<SeriesResource>> getSeriesLookup({String? term}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'term': term};
     queryParameters.removeWhere((k, v) => v == null);

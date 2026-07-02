@@ -20,7 +20,7 @@ class _BookClient implements BookClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<BookResource>> getApiV1Book({
+  Future<List<BookResource>> getBook({
     bool? includeAllAuthorBooks = false,
     int? authorId,
     List<int>? bookIds,
@@ -60,7 +60,7 @@ class _BookClient implements BookClient {
   }
 
   @override
-  Future<BookResource> postApiV1Book({BookResource? body}) async {
+  Future<BookResource> postBook({BookResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -89,7 +89,7 @@ class _BookClient implements BookClient {
   }
 
   @override
-  Future<void> getApiV1BookIdOverview({required int id}) async {
+  Future<void> getBookIdOverview({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -108,7 +108,7 @@ class _BookClient implements BookClient {
   }
 
   @override
-  Future<BookResource> putApiV1BookId({
+  Future<BookResource> putBookId({
     required String id,
     BookResource? body,
   }) async {
@@ -140,7 +140,7 @@ class _BookClient implements BookClient {
   }
 
   @override
-  Future<void> deleteApiV1BookId({
+  Future<void> deleteBookId({
     required int id,
     bool? deleteFiles = false,
     bool? addImportListExclusion = false,
@@ -167,7 +167,7 @@ class _BookClient implements BookClient {
   }
 
   @override
-  Future<BookResource> getApiV1BookId({required int id}) async {
+  Future<BookResource> getBookId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -194,7 +194,7 @@ class _BookClient implements BookClient {
   }
 
   @override
-  Future<void> putApiV1BookMonitor({BooksMonitoredResource? body}) async {
+  Future<void> putBookMonitor({BooksMonitoredResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

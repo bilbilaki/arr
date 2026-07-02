@@ -20,7 +20,7 @@ class _CommandClient implements CommandClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<CommandResource> postApiV1Command({CommandResource? body}) async {
+  Future<CommandResource> postCommand({CommandResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -49,7 +49,7 @@ class _CommandClient implements CommandClient {
   }
 
   @override
-  Future<List<CommandResource>> getApiV1Command() async {
+  Future<List<CommandResource>> getCommand() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -80,7 +80,7 @@ class _CommandClient implements CommandClient {
   }
 
   @override
-  Future<void> deleteApiV1CommandId({required int id}) async {
+  Future<void> deleteCommandId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -99,7 +99,7 @@ class _CommandClient implements CommandClient {
   }
 
   @override
-  Future<CommandResource> getApiV1CommandId({required int id}) async {
+  Future<CommandResource> getCommandId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

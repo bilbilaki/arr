@@ -14,7 +14,7 @@ abstract class TrackClient {
   factory TrackClient(Dio dio, {String? baseUrl}) = _TrackClient;
 
   @GET('/api/v1/track')
-  Future<List<TrackResource>> getApiV1Track({
+  Future<List<TrackResource>> getTrack({
     @Query('artistId') int? artistId,
     @Query('albumId') int? albumId,
     @Query('albumReleaseId') int? albumReleaseId,
@@ -22,7 +22,7 @@ abstract class TrackClient {
   });
 
   @GET('/api/v1/track/{id}')
-  Future<TrackResource> getApiV1TrackId({
+  Future<TrackResource> getTrackId({
     @Path('id') required int id,
   });
 }

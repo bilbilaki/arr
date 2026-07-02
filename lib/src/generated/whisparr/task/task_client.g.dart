@@ -20,7 +20,7 @@ class _TaskClient implements TaskClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<TaskResource>> getApiV3SystemTask() async {
+  Future<List<TaskResource>> getSystemTask() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -49,7 +49,7 @@ class _TaskClient implements TaskClient {
   }
 
   @override
-  Future<TaskResource> getApiV3SystemTaskId({required int id}) async {
+  Future<TaskResource> getSystemTaskId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

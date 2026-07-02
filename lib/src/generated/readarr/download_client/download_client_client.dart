@@ -15,55 +15,55 @@ abstract class DownloadClientClient {
   factory DownloadClientClient(Dio dio, {String? baseUrl}) = _DownloadClientClient;
 
   @GET('/api/v1/downloadclient')
-  Future<List<DownloadClientResource>> getApiV1Downloadclient();
+  Future<List<DownloadClientResource>> getDownloadclient();
 
   @POST('/api/v1/downloadclient')
-  Future<DownloadClientResource> postApiV1Downloadclient({
+  Future<DownloadClientResource> postDownloadclient({
     @Body() DownloadClientResource? body,
     @Query('forceSave') bool? forceSave = false,
   });
 
   @PUT('/api/v1/downloadclient/{id}')
-  Future<DownloadClientResource> putApiV1DownloadclientId({
+  Future<DownloadClientResource> putDownloadclientId({
     @Path('id') required String id,
     @Body() DownloadClientResource? body,
     @Query('forceSave') bool? forceSave = false,
   });
 
   @DELETE('/api/v1/downloadclient/{id}')
-  Future<void> deleteApiV1DownloadclientId({
+  Future<void> deleteDownloadclientId({
     @Path('id') required int id,
   });
 
   @GET('/api/v1/downloadclient/{id}')
-  Future<DownloadClientResource> getApiV1DownloadclientId({
+  Future<DownloadClientResource> getDownloadclientId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v1/downloadclient/bulk')
-  Future<DownloadClientResource> putApiV1DownloadclientBulk({
+  Future<DownloadClientResource> putDownloadclientBulk({
     @Body() DownloadClientBulkResource? body,
   });
 
   @DELETE('/api/v1/downloadclient/bulk')
-  Future<void> deleteApiV1DownloadclientBulk({
+  Future<void> deleteDownloadclientBulk({
     @Body() DownloadClientBulkResource? body,
   });
 
   @GET('/api/v1/downloadclient/schema')
-  Future<List<DownloadClientResource>> getApiV1DownloadclientSchema();
+  Future<List<DownloadClientResource>> getDownloadclientSchema();
 
   @POST('/api/v1/downloadclient/test')
-  Future<void> postApiV1DownloadclientTest({
+  Future<void> postDownloadclientTest({
     @Body() DownloadClientResource? body,
     @Query('forceTest') bool? forceTest = false,
   });
 
   @POST('/api/v1/downloadclient/testall')
-  Future<void> postApiV1DownloadclientTestall();
+  Future<void> postDownloadclientTestall();
 
   @POST('/api/v1/downloadclient/action/{name}')
-  Future<void> postApiV1DownloadclientActionName({
+  Future<void> postDownloadclientActionName({
     @Path('name') required String name,
     @Body() DownloadClientResource? body,
   });

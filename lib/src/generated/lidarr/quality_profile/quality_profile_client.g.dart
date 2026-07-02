@@ -20,7 +20,7 @@ class _QualityProfileClient implements QualityProfileClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<QualityProfileResource> postApiV1Qualityprofile({
+  Future<QualityProfileResource> postQualityprofile({
     QualityProfileResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -51,7 +51,7 @@ class _QualityProfileClient implements QualityProfileClient {
   }
 
   @override
-  Future<List<QualityProfileResource>> getApiV1Qualityprofile() async {
+  Future<List<QualityProfileResource>> getQualityprofile() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -83,7 +83,7 @@ class _QualityProfileClient implements QualityProfileClient {
   }
 
   @override
-  Future<void> deleteApiV1QualityprofileId({required int id}) async {
+  Future<void> deleteQualityprofileId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -102,7 +102,7 @@ class _QualityProfileClient implements QualityProfileClient {
   }
 
   @override
-  Future<QualityProfileResource> putApiV1QualityprofileId({
+  Future<QualityProfileResource> putQualityprofileId({
     required String id,
     QualityProfileResource? body,
   }) async {
@@ -134,7 +134,7 @@ class _QualityProfileClient implements QualityProfileClient {
   }
 
   @override
-  Future<QualityProfileResource> getApiV1QualityprofileId({
+  Future<QualityProfileResource> getQualityprofileId({
     required int id,
   }) async {
     final _extra = <String, dynamic>{};

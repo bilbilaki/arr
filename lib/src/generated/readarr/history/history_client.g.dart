@@ -20,7 +20,7 @@ class _HistoryClient implements HistoryClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<HistoryResourcePagingResource> getApiV1History({
+  Future<HistoryResourcePagingResource> getHistory({
     String? sortKey,
     SortDirection? sortDirection,
     bool? includeAuthor,
@@ -68,7 +68,7 @@ class _HistoryClient implements HistoryClient {
   }
 
   @override
-  Future<List<HistoryResource>> getApiV1HistorySince({
+  Future<List<HistoryResource>> getHistorySince({
     bool? includeAuthor = false,
     bool? includeBook = false,
     DateTime? date,
@@ -110,7 +110,7 @@ class _HistoryClient implements HistoryClient {
   }
 
   @override
-  Future<List<HistoryResource>> getApiV1HistoryAuthor({
+  Future<List<HistoryResource>> getHistoryAuthor({
     bool? includeAuthor = false,
     bool? includeBook = false,
     int? authorId,
@@ -154,7 +154,7 @@ class _HistoryClient implements HistoryClient {
   }
 
   @override
-  Future<void> postApiV1HistoryFailedId({required int id}) async {
+  Future<void> postHistoryFailedId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

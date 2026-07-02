@@ -20,7 +20,7 @@ class _CutoffClient implements CutoffClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<MovieResourcePagingResource> getApiV3WantedCutoff({
+  Future<MovieResourcePagingResource> getWantedCutoff({
     String? sortKey,
     SortDirection? sortDirection,
     int? page = 1,

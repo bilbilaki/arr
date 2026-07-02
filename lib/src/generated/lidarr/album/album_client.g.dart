@@ -20,7 +20,7 @@ class _AlbumClient implements AlbumClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<AlbumResource>> getApiV1Album({
+  Future<List<AlbumResource>> getAlbum({
     bool? includeAllArtistAlbums = false,
     int? artistId,
     List<int>? albumIds,
@@ -60,7 +60,7 @@ class _AlbumClient implements AlbumClient {
   }
 
   @override
-  Future<AlbumResource> postApiV1Album({AlbumResource? body}) async {
+  Future<AlbumResource> postAlbum({AlbumResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -89,7 +89,7 @@ class _AlbumClient implements AlbumClient {
   }
 
   @override
-  Future<AlbumResource> putApiV1AlbumId({
+  Future<AlbumResource> putAlbumId({
     required String id,
     AlbumResource? body,
   }) async {
@@ -121,7 +121,7 @@ class _AlbumClient implements AlbumClient {
   }
 
   @override
-  Future<void> deleteApiV1AlbumId({
+  Future<void> deleteAlbumId({
     required int id,
     bool? deleteFiles = false,
     bool? addImportListExclusion = false,
@@ -148,7 +148,7 @@ class _AlbumClient implements AlbumClient {
   }
 
   @override
-  Future<AlbumResource> getApiV1AlbumId({required int id}) async {
+  Future<AlbumResource> getAlbumId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -175,7 +175,7 @@ class _AlbumClient implements AlbumClient {
   }
 
   @override
-  Future<void> putApiV1AlbumMonitor({AlbumsMonitoredResource? body}) async {
+  Future<void> putAlbumMonitor({AlbumsMonitoredResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

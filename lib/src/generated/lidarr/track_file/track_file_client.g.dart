@@ -20,7 +20,7 @@ class _TrackFileClient implements TrackFileClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<TrackFileResource> getApiV1TrackfileId({required int id}) async {
+  Future<TrackFileResource> getTrackfileId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -47,7 +47,7 @@ class _TrackFileClient implements TrackFileClient {
   }
 
   @override
-  Future<TrackFileResource> putApiV1TrackfileId({
+  Future<TrackFileResource> putTrackfileId({
     required String id,
     TrackFileResource? body,
   }) async {
@@ -79,7 +79,7 @@ class _TrackFileClient implements TrackFileClient {
   }
 
   @override
-  Future<void> deleteApiV1TrackfileId({required int id}) async {
+  Future<void> deleteTrackfileId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -98,7 +98,7 @@ class _TrackFileClient implements TrackFileClient {
   }
 
   @override
-  Future<List<TrackFileResource>> getApiV1Trackfile({
+  Future<List<TrackFileResource>> getTrackfile({
     int? artistId,
     List<int>? trackFileIds,
     List<int>? albumId,
@@ -141,7 +141,7 @@ class _TrackFileClient implements TrackFileClient {
   }
 
   @override
-  Future<void> putApiV1TrackfileEditor({TrackFileListResource? body}) async {
+  Future<void> putTrackfileEditor({TrackFileListResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -162,7 +162,7 @@ class _TrackFileClient implements TrackFileClient {
   }
 
   @override
-  Future<void> deleteApiV1TrackfileBulk({TrackFileListResource? body}) async {
+  Future<void> deleteTrackfileBulk({TrackFileListResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

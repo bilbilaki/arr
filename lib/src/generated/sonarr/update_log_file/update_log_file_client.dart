@@ -14,10 +14,10 @@ abstract class UpdateLogFileClient {
   factory UpdateLogFileClient(Dio dio, {String? baseUrl}) = _UpdateLogFileClient;
 
   @GET('/api/v3/log/file/update')
-  Future<List<LogFileResource>> getApiV3LogFileUpdate();
+  Future<List<LogFileResource>> getLogFileUpdate();
 
   @GET('/api/v3/log/file/update/{filename}')
-  Future<void> getApiV3LogFileUpdateFilename({
+  Future<void> getLogFileUpdateFilename({
     @Path('filename') required String filename,
   });
 }

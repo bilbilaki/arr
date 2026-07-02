@@ -14,12 +14,12 @@ abstract class QueueActionClient {
   factory QueueActionClient(Dio dio, {String? baseUrl}) = _QueueActionClient;
 
   @POST('/api/v1/queue/grab/{id}')
-  Future<void> postApiV1QueueGrabId({
+  Future<void> postQueueGrabId({
     @Path('id') required int id,
   });
 
   @POST('/api/v1/queue/grab/bulk')
-  Future<void> postApiV1QueueGrabBulk({
+  Future<void> postQueueGrabBulk({
     @Body() QueueBulkResource? body,
   });
 }

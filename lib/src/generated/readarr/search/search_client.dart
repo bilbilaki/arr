@@ -12,7 +12,7 @@ abstract class SearchClient {
   factory SearchClient(Dio dio, {String? baseUrl}) = _SearchClient;
 
   @GET('/api/v1/search')
-  Future<void> getApiV1Search({
+  Future<void> getSearch({
     @Query('term') String? term,
   });
 }

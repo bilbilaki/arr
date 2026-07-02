@@ -14,26 +14,26 @@ abstract class ImportListExclusionClient {
   factory ImportListExclusionClient(Dio dio, {String? baseUrl}) = _ImportListExclusionClient;
 
   @GET('/api/v3/importlistexclusion')
-  Future<List<ImportListExclusionResource>> getApiV3Importlistexclusion();
+  Future<List<ImportListExclusionResource>> getImportlistexclusion();
 
   @POST('/api/v3/importlistexclusion')
-  Future<ImportListExclusionResource> postApiV3Importlistexclusion({
+  Future<ImportListExclusionResource> postImportlistexclusion({
     @Body() ImportListExclusionResource? body,
   });
 
   @PUT('/api/v3/importlistexclusion/{id}')
-  Future<ImportListExclusionResource> putApiV3ImportlistexclusionId({
+  Future<ImportListExclusionResource> putImportlistexclusionId({
     @Path('id') required String id,
     @Body() ImportListExclusionResource? body,
   });
 
   @DELETE('/api/v3/importlistexclusion/{id}')
-  Future<void> deleteApiV3ImportlistexclusionId({
+  Future<void> deleteImportlistexclusionId({
     @Path('id') required int id,
   });
 
   @GET('/api/v3/importlistexclusion/{id}')
-  Future<ImportListExclusionResource> getApiV3ImportlistexclusionId({
+  Future<ImportListExclusionResource> getImportlistexclusionId({
     @Path('id') required int id,
   });
 }

@@ -15,7 +15,7 @@ abstract class BookFileClient {
   factory BookFileClient(Dio dio, {String? baseUrl}) = _BookFileClient;
 
   @GET('/api/v1/bookfile')
-  Future<List<BookFileResource>> getApiV1Bookfile({
+  Future<List<BookFileResource>> getBookfile({
     @Query('authorId') int? authorId,
     @Query('bookFileIds') List<int>? bookFileIds,
     @Query('bookId') List<int>? bookId,
@@ -23,28 +23,28 @@ abstract class BookFileClient {
   });
 
   @PUT('/api/v1/bookfile/{id}')
-  Future<BookFileResource> putApiV1BookfileId({
+  Future<BookFileResource> putBookfileId({
     @Path('id') required String id,
     @Body() BookFileResource? body,
   });
 
   @DELETE('/api/v1/bookfile/{id}')
-  Future<void> deleteApiV1BookfileId({
+  Future<void> deleteBookfileId({
     @Path('id') required int id,
   });
 
   @GET('/api/v1/bookfile/{id}')
-  Future<BookFileResource> getApiV1BookfileId({
+  Future<BookFileResource> getBookfileId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v1/bookfile/editor')
-  Future<void> putApiV1BookfileEditor({
+  Future<void> putBookfileEditor({
     @Body() BookFileListResource? body,
   });
 
   @DELETE('/api/v1/bookfile/bulk')
-  Future<void> deleteApiV1BookfileBulk({
+  Future<void> deleteBookfileBulk({
     @Body() BookFileListResource? body,
   });
 }

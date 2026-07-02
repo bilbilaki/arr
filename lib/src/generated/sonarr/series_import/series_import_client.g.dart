@@ -20,7 +20,7 @@ class _SeriesImportClient implements SeriesImportClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> postApiV3SeriesImport({List<SeriesResource>? body}) async {
+  Future<void> postSeriesImport({List<SeriesResource>? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

@@ -14,12 +14,12 @@ abstract class BookEditorClient {
   factory BookEditorClient(Dio dio, {String? baseUrl}) = _BookEditorClient;
 
   @PUT('/api/v1/book/editor')
-  Future<void> putApiV1BookEditor({
+  Future<void> putBookEditor({
     @Body() BookEditorResource? body,
   });
 
   @DELETE('/api/v1/book/editor')
-  Future<void> deleteApiV1BookEditor({
+  Future<void> deleteBookEditor({
     @Body() BookEditorResource? body,
   });
 }

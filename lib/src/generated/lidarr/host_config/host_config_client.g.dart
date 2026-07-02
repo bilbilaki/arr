@@ -20,7 +20,7 @@ class _HostConfigClient implements HostConfigClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<HostConfigResource> getApiV1ConfigHostId({required int id}) async {
+  Future<HostConfigResource> getConfigHostId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -47,7 +47,7 @@ class _HostConfigClient implements HostConfigClient {
   }
 
   @override
-  Future<HostConfigResource> putApiV1ConfigHostId({
+  Future<HostConfigResource> putConfigHostId({
     required String id,
     HostConfigResource? body,
   }) async {
@@ -79,7 +79,7 @@ class _HostConfigClient implements HostConfigClient {
   }
 
   @override
-  Future<HostConfigResource> getApiV1ConfigHost() async {
+  Future<HostConfigResource> getConfigHost() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

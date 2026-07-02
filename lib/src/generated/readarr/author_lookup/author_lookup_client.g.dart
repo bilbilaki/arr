@@ -20,7 +20,7 @@ class _AuthorLookupClient implements AuthorLookupClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> getApiV1AuthorLookup({String? term}) async {
+  Future<void> getAuthorLookup({String? term}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'term': term};
     queryParameters.removeWhere((k, v) => v == null);

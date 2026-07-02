@@ -20,7 +20,7 @@ class _CalendarClient implements CalendarClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<EpisodeResource>> getApiV3Calendar({
+  Future<List<EpisodeResource>> getCalendar({
     bool? unmonitored = false,
     bool? includeSeries = false,
     bool? includeEpisodeFile = false,
@@ -68,7 +68,7 @@ class _CalendarClient implements CalendarClient {
   }
 
   @override
-  Future<EpisodeResource> getApiV3CalendarId({required int id}) async {
+  Future<EpisodeResource> getCalendarId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

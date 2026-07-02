@@ -17,7 +17,7 @@ abstract class HistoryClient {
   factory HistoryClient(Dio dio, {String? baseUrl}) = _HistoryClient;
 
   @GET('/api/v1/history')
-  Future<HistoryResourcePagingResource> getApiV1History({
+  Future<HistoryResourcePagingResource> getHistory({
     @Query('sortKey') String? sortKey,
     @Query('sortDirection') SortDirection? sortDirection,
     @Query('includeArtist') bool? includeArtist,
@@ -33,7 +33,7 @@ abstract class HistoryClient {
   });
 
   @GET('/api/v1/history/since')
-  Future<List<HistoryResource>> getApiV1HistorySince({
+  Future<List<HistoryResource>> getHistorySince({
     @Query('includeArtist') bool? includeArtist = false,
     @Query('includeAlbum') bool? includeAlbum = false,
     @Query('includeTrack') bool? includeTrack = false,
@@ -42,7 +42,7 @@ abstract class HistoryClient {
   });
 
   @GET('/api/v1/history/artist')
-  Future<List<HistoryResource>> getApiV1HistoryArtist({
+  Future<List<HistoryResource>> getHistoryArtist({
     @Query('includeArtist') bool? includeArtist = false,
     @Query('includeAlbum') bool? includeAlbum = false,
     @Query('includeTrack') bool? includeTrack = false,
@@ -52,7 +52,7 @@ abstract class HistoryClient {
   });
 
   @POST('/api/v1/history/failed/{id}')
-  Future<void> postApiV1HistoryFailedId({
+  Future<void> postHistoryFailedId({
     @Path('id') required int id,
   });
 }

@@ -20,7 +20,7 @@ class _MovieEditorClient implements MovieEditorClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> putApiV3MovieEditor({MovieEditorResource? body}) async {
+  Future<void> putMovieEditor({MovieEditorResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -41,7 +41,7 @@ class _MovieEditorClient implements MovieEditorClient {
   }
 
   @override
-  Future<void> deleteApiV3MovieEditor({MovieEditorResource? body}) async {
+  Future<void> deleteMovieEditor({MovieEditorResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

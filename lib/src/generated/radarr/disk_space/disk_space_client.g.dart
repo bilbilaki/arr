@@ -20,7 +20,7 @@ class _DiskSpaceClient implements DiskSpaceClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<DiskSpaceResource>> getApiV3Diskspace() async {
+  Future<List<DiskSpaceResource>> getDiskspace() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

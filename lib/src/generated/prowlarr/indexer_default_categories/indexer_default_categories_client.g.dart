@@ -21,7 +21,7 @@ class _IndexerDefaultCategoriesClient
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<IndexerCategory>> getApiV1IndexerCategories() async {
+  Future<List<IndexerCategory>> getIndexerCategories() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

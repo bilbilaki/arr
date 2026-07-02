@@ -8,9 +8,9 @@ Future<void> main(List<String>? args)async{
  final ProwlarrRestClient prowlarr = client(ClientType.prowlarr, "http://localhost:9696", "7073864da8e84b0795f33d5336494d70");
  final info = await prowlarr.apiInfo.getApi();
  print(info.current);
- final appProfile= await prowlarr.appProfile.getApiV1Appprofile();
+ final appProfile= await prowlarr.appProfile.getAppprofile();
  print(appProfile.first.name);
- final indexer= await prowlarr.indexer.getApiV1Indexer();
+ final indexer= await prowlarr.indexer.getIndexer();
 
  for (final ind in indexer){
   print(ind.name);

@@ -20,7 +20,7 @@ class _IndexerClient implements IndexerClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<IndexerResource>> getApiV3Indexer() async {
+  Future<List<IndexerResource>> getIndexer() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -51,7 +51,7 @@ class _IndexerClient implements IndexerClient {
   }
 
   @override
-  Future<IndexerResource> postApiV3Indexer({
+  Future<IndexerResource> postIndexer({
     IndexerResource? body,
     bool? forceSave = false,
   }) async {
@@ -83,7 +83,7 @@ class _IndexerClient implements IndexerClient {
   }
 
   @override
-  Future<IndexerResource> putApiV3IndexerId({
+  Future<IndexerResource> putIndexerId({
     required String id,
     IndexerResource? body,
     bool? forceSave = false,
@@ -116,7 +116,7 @@ class _IndexerClient implements IndexerClient {
   }
 
   @override
-  Future<void> deleteApiV3IndexerId({required int id}) async {
+  Future<void> deleteIndexerId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -135,7 +135,7 @@ class _IndexerClient implements IndexerClient {
   }
 
   @override
-  Future<IndexerResource> getApiV3IndexerId({required int id}) async {
+  Future<IndexerResource> getIndexerId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -162,7 +162,7 @@ class _IndexerClient implements IndexerClient {
   }
 
   @override
-  Future<IndexerResource> putApiV3IndexerBulk({
+  Future<IndexerResource> putIndexerBulk({
     IndexerBulkResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -193,7 +193,7 @@ class _IndexerClient implements IndexerClient {
   }
 
   @override
-  Future<void> deleteApiV3IndexerBulk({IndexerBulkResource? body}) async {
+  Future<void> deleteIndexerBulk({IndexerBulkResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -214,7 +214,7 @@ class _IndexerClient implements IndexerClient {
   }
 
   @override
-  Future<List<IndexerResource>> getApiV3IndexerSchema() async {
+  Future<List<IndexerResource>> getIndexerSchema() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -245,7 +245,7 @@ class _IndexerClient implements IndexerClient {
   }
 
   @override
-  Future<void> postApiV3IndexerTest({IndexerResource? body}) async {
+  Future<void> postIndexerTest({IndexerResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -266,7 +266,7 @@ class _IndexerClient implements IndexerClient {
   }
 
   @override
-  Future<void> postApiV3IndexerTestall() async {
+  Future<void> postIndexerTestall() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -285,7 +285,7 @@ class _IndexerClient implements IndexerClient {
   }
 
   @override
-  Future<void> postApiV3IndexerActionName({
+  Future<void> postIndexerActionName({
     required String name,
     IndexerResource? body,
   }) async {

@@ -15,54 +15,54 @@ abstract class IndexerClient {
   factory IndexerClient(Dio dio, {String? baseUrl}) = _IndexerClient;
 
   @GET('/api/v3/indexer')
-  Future<List<IndexerResource>> getApiV3Indexer();
+  Future<List<IndexerResource>> getIndexer();
 
   @POST('/api/v3/indexer')
-  Future<IndexerResource> postApiV3Indexer({
+  Future<IndexerResource> postIndexer({
     @Body() IndexerResource? body,
     @Query('forceSave') bool? forceSave = false,
   });
 
   @PUT('/api/v3/indexer/{id}')
-  Future<IndexerResource> putApiV3IndexerId({
+  Future<IndexerResource> putIndexerId({
     @Path('id') required String id,
     @Body() IndexerResource? body,
     @Query('forceSave') bool? forceSave = false,
   });
 
   @DELETE('/api/v3/indexer/{id}')
-  Future<void> deleteApiV3IndexerId({
+  Future<void> deleteIndexerId({
     @Path('id') required int id,
   });
 
   @GET('/api/v3/indexer/{id}')
-  Future<IndexerResource> getApiV3IndexerId({
+  Future<IndexerResource> getIndexerId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v3/indexer/bulk')
-  Future<IndexerResource> putApiV3IndexerBulk({
+  Future<IndexerResource> putIndexerBulk({
     @Body() IndexerBulkResource? body,
   });
 
   @DELETE('/api/v3/indexer/bulk')
-  Future<void> deleteApiV3IndexerBulk({
+  Future<void> deleteIndexerBulk({
     @Body() IndexerBulkResource? body,
   });
 
   @GET('/api/v3/indexer/schema')
-  Future<List<IndexerResource>> getApiV3IndexerSchema();
+  Future<List<IndexerResource>> getIndexerSchema();
 
   @POST('/api/v3/indexer/test')
-  Future<void> postApiV3IndexerTest({
+  Future<void> postIndexerTest({
     @Body() IndexerResource? body,
   });
 
   @POST('/api/v3/indexer/testall')
-  Future<void> postApiV3IndexerTestall();
+  Future<void> postIndexerTestall();
 
   @POST('/api/v3/indexer/action/{name}')
-  Future<void> postApiV3IndexerActionName({
+  Future<void> postIndexerActionName({
     @Path('name') required String name,
     @Body() IndexerResource? body,
   });

@@ -20,7 +20,7 @@ class _IndexerProxyClient implements IndexerProxyClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<IndexerProxyResource> getApiV1IndexerproxyId({required int id}) async {
+  Future<IndexerProxyResource> getIndexerproxyId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -47,7 +47,7 @@ class _IndexerProxyClient implements IndexerProxyClient {
   }
 
   @override
-  Future<IndexerProxyResource> putApiV1IndexerproxyId({
+  Future<IndexerProxyResource> putIndexerproxyId({
     required String id,
     IndexerProxyResource? body,
     bool? forceSave = false,
@@ -80,7 +80,7 @@ class _IndexerProxyClient implements IndexerProxyClient {
   }
 
   @override
-  Future<void> deleteApiV1IndexerproxyId({required int id}) async {
+  Future<void> deleteIndexerproxyId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -99,7 +99,7 @@ class _IndexerProxyClient implements IndexerProxyClient {
   }
 
   @override
-  Future<List<IndexerProxyResource>> getApiV1Indexerproxy() async {
+  Future<List<IndexerProxyResource>> getIndexerproxy() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -131,7 +131,7 @@ class _IndexerProxyClient implements IndexerProxyClient {
   }
 
   @override
-  Future<IndexerProxyResource> postApiV1Indexerproxy({
+  Future<IndexerProxyResource> postIndexerproxy({
     IndexerProxyResource? body,
     bool? forceSave = false,
   }) async {
@@ -163,7 +163,7 @@ class _IndexerProxyClient implements IndexerProxyClient {
   }
 
   @override
-  Future<List<IndexerProxyResource>> getApiV1IndexerproxySchema() async {
+  Future<List<IndexerProxyResource>> getIndexerproxySchema() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -195,7 +195,7 @@ class _IndexerProxyClient implements IndexerProxyClient {
   }
 
   @override
-  Future<void> postApiV1IndexerproxyTest({
+  Future<void> postIndexerproxyTest({
     IndexerProxyResource? body,
     bool? forceTest = false,
   }) async {
@@ -219,7 +219,7 @@ class _IndexerProxyClient implements IndexerProxyClient {
   }
 
   @override
-  Future<void> postApiV1IndexerproxyTestall() async {
+  Future<void> postIndexerproxyTestall() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -238,7 +238,7 @@ class _IndexerProxyClient implements IndexerProxyClient {
   }
 
   @override
-  Future<void> postApiV1IndexerproxyActionName({
+  Future<void> postIndexerproxyActionName({
     required String name,
     IndexerProxyResource? body,
   }) async {

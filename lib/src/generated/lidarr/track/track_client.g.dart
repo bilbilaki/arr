@@ -20,7 +20,7 @@ class _TrackClient implements TrackClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<TrackResource>> getApiV1Track({
+  Future<List<TrackResource>> getTrack({
     int? artistId,
     int? albumId,
     int? albumReleaseId,
@@ -60,7 +60,7 @@ class _TrackClient implements TrackClient {
   }
 
   @override
-  Future<TrackResource> getApiV1TrackId({required int id}) async {
+  Future<TrackResource> getTrackId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

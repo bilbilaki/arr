@@ -14,16 +14,16 @@ abstract class UiConfigClient {
   factory UiConfigClient(Dio dio, {String? baseUrl}) = _UiConfigClient;
 
   @PUT('/api/v1/config/ui/{id}')
-  Future<UiConfigResource> putApiV1ConfigUiId({
+  Future<UiConfigResource> putConfigUiId({
     @Path('id') required String id,
     @Body() UiConfigResource? body,
   });
 
   @GET('/api/v1/config/ui/{id}')
-  Future<UiConfigResource> getApiV1ConfigUiId({
+  Future<UiConfigResource> getConfigUiId({
     @Path('id') required int id,
   });
 
   @GET('/api/v1/config/ui')
-  Future<UiConfigResource> getApiV1ConfigUi();
+  Future<UiConfigResource> getConfigUi();
 }

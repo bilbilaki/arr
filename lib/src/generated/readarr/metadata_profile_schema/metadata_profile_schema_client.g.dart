@@ -20,7 +20,7 @@ class _MetadataProfileSchemaClient implements MetadataProfileSchemaClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<MetadataProfileResource> getApiV1MetadataprofileSchema() async {
+  Future<MetadataProfileResource> getMetadataprofileSchema() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

@@ -14,45 +14,45 @@ abstract class NotificationClient {
   factory NotificationClient(Dio dio, {String? baseUrl}) = _NotificationClient;
 
   @GET('/api/v1/notification/{id}')
-  Future<NotificationResource> getApiV1NotificationId({
+  Future<NotificationResource> getNotificationId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v1/notification/{id}')
-  Future<NotificationResource> putApiV1NotificationId({
+  Future<NotificationResource> putNotificationId({
     @Path('id') required String id,
     @Body() NotificationResource? body,
     @Query('forceSave') bool? forceSave = false,
   });
 
   @DELETE('/api/v1/notification/{id}')
-  Future<void> deleteApiV1NotificationId({
+  Future<void> deleteNotificationId({
     @Path('id') required int id,
   });
 
   @GET('/api/v1/notification')
-  Future<List<NotificationResource>> getApiV1Notification();
+  Future<List<NotificationResource>> getNotification();
 
   @POST('/api/v1/notification')
-  Future<NotificationResource> postApiV1Notification({
+  Future<NotificationResource> postNotification({
     @Body() NotificationResource? body,
     @Query('forceSave') bool? forceSave = false,
   });
 
   @GET('/api/v1/notification/schema')
-  Future<List<NotificationResource>> getApiV1NotificationSchema();
+  Future<List<NotificationResource>> getNotificationSchema();
 
   @POST('/api/v1/notification/test')
-  Future<void> postApiV1NotificationTest({
+  Future<void> postNotificationTest({
     @Body() NotificationResource? body,
     @Query('forceTest') bool? forceTest = false,
   });
 
   @POST('/api/v1/notification/testall')
-  Future<void> postApiV1NotificationTestall();
+  Future<void> postNotificationTestall();
 
   @POST('/api/v1/notification/action/{name}')
-  Future<void> postApiV1NotificationActionName({
+  Future<void> postNotificationActionName({
     @Path('name') required String name,
     @Body() NotificationResource? body,
   });

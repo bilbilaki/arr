@@ -20,7 +20,7 @@ class _CustomFormatClient implements CustomFormatClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<CustomFormatResource> postApiV3Customformat({
+  Future<CustomFormatResource> postCustomformat({
     CustomFormatResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -51,7 +51,7 @@ class _CustomFormatClient implements CustomFormatClient {
   }
 
   @override
-  Future<List<CustomFormatResource>> getApiV3Customformat() async {
+  Future<List<CustomFormatResource>> getCustomformat() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -83,7 +83,7 @@ class _CustomFormatClient implements CustomFormatClient {
   }
 
   @override
-  Future<CustomFormatResource> putApiV3CustomformatId({
+  Future<CustomFormatResource> putCustomformatId({
     required String id,
     CustomFormatResource? body,
   }) async {
@@ -115,7 +115,7 @@ class _CustomFormatClient implements CustomFormatClient {
   }
 
   @override
-  Future<void> deleteApiV3CustomformatId({required int id}) async {
+  Future<void> deleteCustomformatId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -134,7 +134,7 @@ class _CustomFormatClient implements CustomFormatClient {
   }
 
   @override
-  Future<CustomFormatResource> getApiV3CustomformatId({required int id}) async {
+  Future<CustomFormatResource> getCustomformatId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -161,7 +161,7 @@ class _CustomFormatClient implements CustomFormatClient {
   }
 
   @override
-  Future<void> getApiV3CustomformatSchema() async {
+  Future<void> getCustomformatSchema() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

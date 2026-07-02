@@ -14,7 +14,7 @@ abstract class RetagBookClient {
   factory RetagBookClient(Dio dio, {String? baseUrl}) = _RetagBookClient;
 
   @GET('/api/v1/retag')
-  Future<List<RetagBookResource>> getApiV1Retag({
+  Future<List<RetagBookResource>> getRetag({
     @Query('authorId') int? authorId,
     @Query('bookId') int? bookId,
   });

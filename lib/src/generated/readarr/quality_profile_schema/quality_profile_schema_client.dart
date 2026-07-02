@@ -14,5 +14,5 @@ abstract class QualityProfileSchemaClient {
   factory QualityProfileSchemaClient(Dio dio, {String? baseUrl}) = _QualityProfileSchemaClient;
 
   @GET('/api/v1/qualityprofile/schema')
-  Future<QualityProfileResource> getApiV1QualityprofileSchema();
+  Future<QualityProfileResource> getQualityprofileSchema();
 }

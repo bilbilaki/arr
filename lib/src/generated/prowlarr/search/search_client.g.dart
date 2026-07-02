@@ -20,7 +20,7 @@ class _SearchClient implements SearchClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<ReleaseResource> postApiV1Search({ReleaseResource? body}) async {
+  Future<ReleaseResource> postSearch({ReleaseResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -49,7 +49,7 @@ class _SearchClient implements SearchClient {
   }
 
   @override
-  Future<List<ReleaseResource>> getApiV1Search({
+  Future<List<ReleaseResource>> getSearch({
     String? query,
     String? type,
     List<int>? indexerIds,
@@ -95,7 +95,7 @@ class _SearchClient implements SearchClient {
   }
 
   @override
-  Future<ReleaseResource> postApiV1SearchBulk({
+  Future<ReleaseResource> postSearchBulk({
     List<ReleaseResource>? body,
   }) async {
     final _extra = <String, dynamic>{};

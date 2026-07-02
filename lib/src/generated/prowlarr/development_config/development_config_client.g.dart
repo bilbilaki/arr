@@ -20,7 +20,7 @@ class _DevelopmentConfigClient implements DevelopmentConfigClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<DevelopmentConfigResource> putApiV1ConfigDevelopmentId({
+  Future<DevelopmentConfigResource> putConfigDevelopmentId({
     required String id,
     DevelopmentConfigResource? body,
   }) async {
@@ -52,7 +52,7 @@ class _DevelopmentConfigClient implements DevelopmentConfigClient {
   }
 
   @override
-  Future<DevelopmentConfigResource> getApiV1ConfigDevelopmentId({
+  Future<DevelopmentConfigResource> getConfigDevelopmentId({
     required int id,
   }) async {
     final _extra = <String, dynamic>{};
@@ -81,7 +81,7 @@ class _DevelopmentConfigClient implements DevelopmentConfigClient {
   }
 
   @override
-  Future<DevelopmentConfigResource> getApiV1ConfigDevelopment() async {
+  Future<DevelopmentConfigResource> getConfigDevelopment() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

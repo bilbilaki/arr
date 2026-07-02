@@ -14,7 +14,7 @@ abstract class RetagTrackClient {
   factory RetagTrackClient(Dio dio, {String? baseUrl}) = _RetagTrackClient;
 
   @GET('/api/v1/retag')
-  Future<List<RetagTrackResource>> getApiV1Retag({
+  Future<List<RetagTrackResource>> getRetag({
     @Query('artistId') int? artistId,
     @Query('albumId') int? albumId,
   });

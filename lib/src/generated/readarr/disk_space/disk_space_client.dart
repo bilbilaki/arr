@@ -14,5 +14,5 @@ abstract class DiskSpaceClient {
   factory DiskSpaceClient(Dio dio, {String? baseUrl}) = _DiskSpaceClient;
 
   @GET('/api/v1/diskspace')
-  Future<List<DiskSpaceResource>> getApiV1Diskspace();
+  Future<List<DiskSpaceResource>> getDiskspace();
 }

@@ -14,12 +14,12 @@ abstract class AuthorEditorClient {
   factory AuthorEditorClient(Dio dio, {String? baseUrl}) = _AuthorEditorClient;
 
   @PUT('/api/v1/author/editor')
-  Future<void> putApiV1AuthorEditor({
+  Future<void> putAuthorEditor({
     @Body() AuthorEditorResource? body,
   });
 
   @DELETE('/api/v1/author/editor')
-  Future<void> deleteApiV1AuthorEditor({
+  Future<void> deleteAuthorEditor({
     @Body() AuthorEditorResource? body,
   });
 }

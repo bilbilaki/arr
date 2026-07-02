@@ -15,5 +15,5 @@ abstract class LanguageProfileSchemaClient {
 
   @Deprecated('This method is marked as deprecated')
   @GET('/api/v3/languageprofile/schema')
-  Future<LanguageProfileResource> getApiV3LanguageprofileSchema();
+  Future<LanguageProfileResource> getLanguageprofileSchema();
 }

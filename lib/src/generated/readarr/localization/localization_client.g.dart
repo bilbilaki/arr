@@ -20,7 +20,7 @@ class _LocalizationClient implements LocalizationClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<String> getApiV1Localization() async {
+  Future<String> getLocalization() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

@@ -20,7 +20,7 @@ class _RenameBookClient implements RenameBookClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<RenameBookResource>> getApiV1Rename({
+  Future<List<RenameBookResource>> getRename({
     int? authorId,
     int? bookId,
   }) async {

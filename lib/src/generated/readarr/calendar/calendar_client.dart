@@ -14,7 +14,7 @@ abstract class CalendarClient {
   factory CalendarClient(Dio dio, {String? baseUrl}) = _CalendarClient;
 
   @GET('/api/v1/calendar')
-  Future<List<BookResource>> getApiV1Calendar({
+  Future<List<BookResource>> getCalendar({
     @Query('unmonitored') bool? unmonitored = false,
     @Query('includeAuthor') bool? includeAuthor = false,
     @Query('start') DateTime? start,
@@ -22,7 +22,7 @@ abstract class CalendarClient {
   });
 
   @GET('/api/v1/calendar/{id}')
-  Future<BookResource> getApiV1CalendarId({
+  Future<BookResource> getCalendarId({
     @Path('id') required int id,
   });
 }

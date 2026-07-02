@@ -15,29 +15,29 @@ abstract class LanguageProfileClient {
 
   @Deprecated('This method is marked as deprecated')
   @POST('/api/v3/languageprofile')
-  Future<LanguageProfileResource> postApiV3Languageprofile({
+  Future<LanguageProfileResource> postLanguageprofile({
     @Body() LanguageProfileResource? body,
   });
 
   @Deprecated('This method is marked as deprecated')
   @GET('/api/v3/languageprofile')
-  Future<List<LanguageProfileResource>> getApiV3Languageprofile();
+  Future<List<LanguageProfileResource>> getLanguageprofile();
 
   @Deprecated('This method is marked as deprecated')
   @DELETE('/api/v3/languageprofile/{id}')
-  Future<void> deleteApiV3LanguageprofileId({
+  Future<void> deleteLanguageprofileId({
     @Path('id') required int id,
   });
 
   @Deprecated('This method is marked as deprecated')
   @PUT('/api/v3/languageprofile/{id}')
-  Future<LanguageProfileResource> putApiV3LanguageprofileId({
+  Future<LanguageProfileResource> putLanguageprofileId({
     @Path('id') required String id,
     @Body() LanguageProfileResource? body,
   });
 
   @GET('/api/v3/languageprofile/{id}')
-  Future<LanguageProfileResource> getApiV3LanguageprofileId({
+  Future<LanguageProfileResource> getLanguageprofileId({
     @Path('id') required int id,
   });
 }

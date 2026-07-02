@@ -14,16 +14,16 @@ abstract class MediaManagementConfigClient {
   factory MediaManagementConfigClient(Dio dio, {String? baseUrl}) = _MediaManagementConfigClient;
 
   @GET('/api/v1/config/mediamanagement/{id}')
-  Future<MediaManagementConfigResource> getApiV1ConfigMediamanagementId({
+  Future<MediaManagementConfigResource> getConfigMediamanagementId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v1/config/mediamanagement/{id}')
-  Future<MediaManagementConfigResource> putApiV1ConfigMediamanagementId({
+  Future<MediaManagementConfigResource> putConfigMediamanagementId({
     @Path('id') required String id,
     @Body() MediaManagementConfigResource? body,
   });
 
   @GET('/api/v1/config/mediamanagement')
-  Future<MediaManagementConfigResource> getApiV1ConfigMediamanagement();
+  Future<MediaManagementConfigResource> getConfigMediamanagement();
 }

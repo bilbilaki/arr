@@ -14,29 +14,29 @@ abstract class CustomFormatClient {
   factory CustomFormatClient(Dio dio, {String? baseUrl}) = _CustomFormatClient;
 
   @POST('/api/v3/customformat')
-  Future<CustomFormatResource> postApiV3Customformat({
+  Future<CustomFormatResource> postCustomformat({
     @Body() CustomFormatResource? body,
   });
 
   @GET('/api/v3/customformat')
-  Future<List<CustomFormatResource>> getApiV3Customformat();
+  Future<List<CustomFormatResource>> getCustomformat();
 
   @PUT('/api/v3/customformat/{id}')
-  Future<CustomFormatResource> putApiV3CustomformatId({
+  Future<CustomFormatResource> putCustomformatId({
     @Path('id') required String id,
     @Body() CustomFormatResource? body,
   });
 
   @DELETE('/api/v3/customformat/{id}')
-  Future<void> deleteApiV3CustomformatId({
+  Future<void> deleteCustomformatId({
     @Path('id') required int id,
   });
 
   @GET('/api/v3/customformat/{id}')
-  Future<CustomFormatResource> getApiV3CustomformatId({
+  Future<CustomFormatResource> getCustomformatId({
     @Path('id') required int id,
   });
 
   @GET('/api/v3/customformat/schema')
-  Future<void> getApiV3CustomformatSchema();
+  Future<void> getCustomformatSchema();
 }

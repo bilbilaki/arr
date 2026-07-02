@@ -14,8 +14,8 @@ abstract class LocalizationClient {
   factory LocalizationClient(Dio dio, {String? baseUrl}) = _LocalizationClient;
 
   @GET('/api/v1/localization')
-  Future<void> getApiV1Localization();
+  Future<void> getLocalization();
 
   @GET('/api/v1/localization/options')
-  Future<List<LocalizationOption>> getApiV1LocalizationOptions();
+  Future<List<LocalizationOption>> getLocalizationOptions();
 }

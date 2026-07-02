@@ -14,13 +14,13 @@ abstract class CreditClient {
   factory CreditClient(Dio dio, {String? baseUrl}) = _CreditClient;
 
   @GET('/api/v3/credit')
-  Future<void> getApiV3Credit({
+  Future<void> getCredit({
     @Query('movieId') int? movieId,
     @Query('movieMetadataId') int? movieMetadataId,
   });
 
   @GET('/api/v3/credit/{id}')
-  Future<CreditResource> getApiV3CreditId({
+  Future<CreditResource> getCreditId({
     @Path('id') required int id,
   });
 }

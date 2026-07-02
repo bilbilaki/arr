@@ -15,7 +15,7 @@ abstract class BookClient {
   factory BookClient(Dio dio, {String? baseUrl}) = _BookClient;
 
   @GET('/api/v1/book')
-  Future<List<BookResource>> getApiV1Book({
+  Future<List<BookResource>> getBook({
     @Query('includeAllAuthorBooks') bool? includeAllAuthorBooks = false,
     @Query('authorId') int? authorId,
     @Query('bookIds') List<int>? bookIds,
@@ -23,35 +23,35 @@ abstract class BookClient {
   });
 
   @POST('/api/v1/book')
-  Future<BookResource> postApiV1Book({
+  Future<BookResource> postBook({
     @Body() BookResource? body,
   });
 
   @GET('/api/v1/book/{id}/overview')
-  Future<void> getApiV1BookIdOverview({
+  Future<void> getBookIdOverview({
     @Path('id') required int id,
   });
 
   @PUT('/api/v1/book/{id}')
-  Future<BookResource> putApiV1BookId({
+  Future<BookResource> putBookId({
     @Path('id') required String id,
     @Body() BookResource? body,
   });
 
   @DELETE('/api/v1/book/{id}')
-  Future<void> deleteApiV1BookId({
+  Future<void> deleteBookId({
     @Path('id') required int id,
     @Query('deleteFiles') bool? deleteFiles = false,
     @Query('addImportListExclusion') bool? addImportListExclusion = false,
   });
 
   @GET('/api/v1/book/{id}')
-  Future<BookResource> getApiV1BookId({
+  Future<BookResource> getBookId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v1/book/monitor')
-  Future<void> putApiV1BookMonitor({
+  Future<void> putBookMonitor({
     @Body() BooksMonitoredResource? body,
   });
 }

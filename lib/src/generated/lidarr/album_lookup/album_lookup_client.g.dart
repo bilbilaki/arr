@@ -20,7 +20,7 @@ class _AlbumLookupClient implements AlbumLookupClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<AlbumResource>> getApiV1AlbumLookup({String? term}) async {
+  Future<List<AlbumResource>> getAlbumLookup({String? term}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'term': term};
     queryParameters.removeWhere((k, v) => v == null);

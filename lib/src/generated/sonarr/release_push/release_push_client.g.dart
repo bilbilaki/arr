@@ -20,7 +20,7 @@ class _ReleasePushClient implements ReleasePushClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<ReleaseResource>> postApiV3ReleasePush({
+  Future<List<ReleaseResource>> postReleasePush({
     ReleaseResource? body,
   }) async {
     final _extra = <String, dynamic>{};

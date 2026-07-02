@@ -14,5 +14,5 @@ abstract class IndexerStatusClient {
   factory IndexerStatusClient(Dio dio, {String? baseUrl}) = _IndexerStatusClient;
 
   @GET('/api/v1/indexerstatus')
-  Future<List<IndexerStatusResource>> getApiV1Indexerstatus();
+  Future<List<IndexerStatusResource>> getIndexerstatus();
 }

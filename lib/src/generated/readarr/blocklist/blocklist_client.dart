@@ -16,7 +16,7 @@ abstract class BlocklistClient {
   factory BlocklistClient(Dio dio, {String? baseUrl}) = _BlocklistClient;
 
   @GET('/api/v1/blocklist')
-  Future<BlocklistResourcePagingResource> getApiV1Blocklist({
+  Future<BlocklistResourcePagingResource> getBlocklist({
     @Query('sortKey') String? sortKey,
     @Query('sortDirection') SortDirection? sortDirection,
     @Query('page') int? page = 1,
@@ -24,12 +24,12 @@ abstract class BlocklistClient {
   });
 
   @DELETE('/api/v1/blocklist/{id}')
-  Future<void> deleteApiV1BlocklistId({
+  Future<void> deleteBlocklistId({
     @Path('id') required int id,
   });
 
   @DELETE('/api/v1/blocklist/bulk')
-  Future<void> deleteApiV1BlocklistBulk({
+  Future<void> deleteBlocklistBulk({
     @Body() BlocklistBulkResource? body,
   });
 }

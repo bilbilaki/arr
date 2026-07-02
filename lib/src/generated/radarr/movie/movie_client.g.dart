@@ -20,7 +20,7 @@ class _MovieClient implements MovieClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<MovieResource>> getApiV3Movie({
+  Future<List<MovieResource>> getMovie({
     bool? excludeLocalCovers = false,
     int? tmdbId,
     int? languageId,
@@ -58,7 +58,7 @@ class _MovieClient implements MovieClient {
   }
 
   @override
-  Future<MovieResource> postApiV3Movie({MovieResource? body}) async {
+  Future<MovieResource> postMovie({MovieResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -87,7 +87,7 @@ class _MovieClient implements MovieClient {
   }
 
   @override
-  Future<MovieResource> putApiV3MovieId({
+  Future<MovieResource> putMovieId({
     required String id,
     MovieResource? body,
     bool? moveFiles = false,
@@ -120,7 +120,7 @@ class _MovieClient implements MovieClient {
   }
 
   @override
-  Future<void> deleteApiV3MovieId({
+  Future<void> deleteMovieId({
     required int id,
     bool? deleteFiles = false,
     bool? addImportExclusion = false,
@@ -147,7 +147,7 @@ class _MovieClient implements MovieClient {
   }
 
   @override
-  Future<MovieResource> getApiV3MovieId({required int id}) async {
+  Future<MovieResource> getMovieId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

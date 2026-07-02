@@ -20,7 +20,7 @@ class _RemotePathMappingClient implements RemotePathMappingClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<RemotePathMappingResource> getApiV1RemotepathmappingId({
+  Future<RemotePathMappingResource> getRemotepathmappingId({
     required int id,
   }) async {
     final _extra = <String, dynamic>{};
@@ -49,7 +49,7 @@ class _RemotePathMappingClient implements RemotePathMappingClient {
   }
 
   @override
-  Future<void> deleteApiV1RemotepathmappingId({required int id}) async {
+  Future<void> deleteRemotepathmappingId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -68,7 +68,7 @@ class _RemotePathMappingClient implements RemotePathMappingClient {
   }
 
   @override
-  Future<RemotePathMappingResource> putApiV1RemotepathmappingId({
+  Future<RemotePathMappingResource> putRemotepathmappingId({
     required String id,
     RemotePathMappingResource? body,
   }) async {
@@ -100,7 +100,7 @@ class _RemotePathMappingClient implements RemotePathMappingClient {
   }
 
   @override
-  Future<RemotePathMappingResource> postApiV1Remotepathmapping({
+  Future<RemotePathMappingResource> postRemotepathmapping({
     RemotePathMappingResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -131,7 +131,7 @@ class _RemotePathMappingClient implements RemotePathMappingClient {
   }
 
   @override
-  Future<List<RemotePathMappingResource>> getApiV1Remotepathmapping() async {
+  Future<List<RemotePathMappingResource>> getRemotepathmapping() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

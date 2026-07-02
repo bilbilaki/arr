@@ -14,12 +14,12 @@ abstract class SeriesEditorClient {
   factory SeriesEditorClient(Dio dio, {String? baseUrl}) = _SeriesEditorClient;
 
   @PUT('/api/v3/series/editor')
-  Future<void> putApiV3SeriesEditor({
+  Future<void> putSeriesEditor({
     @Body() SeriesEditorResource? body,
   });
 
   @DELETE('/api/v3/series/editor')
-  Future<void> deleteApiV3SeriesEditor({
+  Future<void> deleteSeriesEditor({
     @Body() SeriesEditorResource? body,
   });
 }

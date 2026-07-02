@@ -17,7 +17,7 @@ abstract class HistoryClient {
   factory HistoryClient(Dio dio, {String? baseUrl}) = _HistoryClient;
 
   @GET('/api/v3/history')
-  Future<HistoryResourcePagingResource> getApiV3History({
+  Future<HistoryResourcePagingResource> getHistory({
     @Query('sortKey') String? sortKey,
     @Query('sortDirection') SortDirection? sortDirection,
     @Query('includeMovie') bool? includeMovie,
@@ -31,21 +31,21 @@ abstract class HistoryClient {
   });
 
   @GET('/api/v3/history/since')
-  Future<List<HistoryResource>> getApiV3HistorySince({
+  Future<List<HistoryResource>> getHistorySince({
     @Query('includeMovie') bool? includeMovie = false,
     @Query('date') DateTime? date,
     @Query('eventType') MovieHistoryEventType? eventType,
   });
 
   @GET('/api/v3/history/movie')
-  Future<List<HistoryResource>> getApiV3HistoryMovie({
+  Future<List<HistoryResource>> getHistoryMovie({
     @Query('includeMovie') bool? includeMovie = false,
     @Query('movieId') int? movieId,
     @Query('eventType') MovieHistoryEventType? eventType,
   });
 
   @POST('/api/v3/history/failed/{id}')
-  Future<void> postApiV3HistoryFailedId({
+  Future<void> postHistoryFailedId({
     @Path('id') required int id,
   });
 }

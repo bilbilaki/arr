@@ -12,7 +12,7 @@ abstract class SeriesLookupClient {
   factory SeriesLookupClient(Dio dio, {String? baseUrl}) = _SeriesLookupClient;
 
   @GET('/api/v3/series/lookup')
-  Future<void> getApiV3SeriesLookup({
+  Future<void> getSeriesLookup({
     @Query('term') String? term,
   });
 }

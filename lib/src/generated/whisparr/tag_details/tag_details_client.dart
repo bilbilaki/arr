@@ -14,10 +14,10 @@ abstract class TagDetailsClient {
   factory TagDetailsClient(Dio dio, {String? baseUrl}) = _TagDetailsClient;
 
   @GET('/api/v3/tag/detail')
-  Future<List<TagDetailsResource>> getApiV3TagDetail();
+  Future<List<TagDetailsResource>> getTagDetail();
 
   @GET('/api/v3/tag/detail/{id}')
-  Future<TagDetailsResource> getApiV3TagDetailId({
+  Future<TagDetailsResource> getTagDetailId({
     @Path('id') required int id,
   });
 }

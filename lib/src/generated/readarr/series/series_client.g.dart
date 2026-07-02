@@ -20,7 +20,7 @@ class _SeriesClient implements SeriesClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<SeriesResource>> getApiV1Series({int? authorId}) async {
+  Future<List<SeriesResource>> getSeries({int? authorId}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'authorId': authorId};
     queryParameters.removeWhere((k, v) => v == null);

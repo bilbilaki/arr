@@ -20,7 +20,7 @@ class _MovieFolderClient implements MovieFolderClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> getApiV3MovieIdFolder({required int id}) async {
+  Future<void> getMovieIdFolder({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

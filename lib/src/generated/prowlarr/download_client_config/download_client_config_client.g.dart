@@ -20,7 +20,7 @@ class _DownloadClientConfigClient implements DownloadClientConfigClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<DownloadClientConfigResource> getApiV1ConfigDownloadclientId({
+  Future<DownloadClientConfigResource> getConfigDownloadclientId({
     required int id,
   }) async {
     final _extra = <String, dynamic>{};
@@ -49,7 +49,7 @@ class _DownloadClientConfigClient implements DownloadClientConfigClient {
   }
 
   @override
-  Future<DownloadClientConfigResource> putApiV1ConfigDownloadclientId({
+  Future<DownloadClientConfigResource> putConfigDownloadclientId({
     required String id,
     DownloadClientConfigResource? body,
   }) async {
@@ -81,7 +81,7 @@ class _DownloadClientConfigClient implements DownloadClientConfigClient {
   }
 
   @override
-  Future<DownloadClientConfigResource> getApiV1ConfigDownloadclient() async {
+  Future<DownloadClientConfigResource> getConfigDownloadclient() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

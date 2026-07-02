@@ -14,5 +14,5 @@ abstract class QueueStatusClient {
   factory QueueStatusClient(Dio dio, {String? baseUrl}) = _QueueStatusClient;
 
   @GET('/api/v1/queue/status')
-  Future<QueueStatusResource> getApiV1QueueStatus();
+  Future<QueueStatusResource> getQueueStatus();
 }

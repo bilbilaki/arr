@@ -20,7 +20,7 @@ class _DelayProfileClient implements DelayProfileClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<DelayProfileResource> postApiV3Delayprofile({
+  Future<DelayProfileResource> postDelayprofile({
     DelayProfileResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -51,7 +51,7 @@ class _DelayProfileClient implements DelayProfileClient {
   }
 
   @override
-  Future<List<DelayProfileResource>> getApiV3Delayprofile() async {
+  Future<List<DelayProfileResource>> getDelayprofile() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -83,7 +83,7 @@ class _DelayProfileClient implements DelayProfileClient {
   }
 
   @override
-  Future<void> deleteApiV3DelayprofileId({required int id}) async {
+  Future<void> deleteDelayprofileId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -102,7 +102,7 @@ class _DelayProfileClient implements DelayProfileClient {
   }
 
   @override
-  Future<DelayProfileResource> putApiV3DelayprofileId({
+  Future<DelayProfileResource> putDelayprofileId({
     required String id,
     DelayProfileResource? body,
   }) async {
@@ -134,7 +134,7 @@ class _DelayProfileClient implements DelayProfileClient {
   }
 
   @override
-  Future<DelayProfileResource> getApiV3DelayprofileId({required int id}) async {
+  Future<DelayProfileResource> getDelayprofileId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -161,7 +161,7 @@ class _DelayProfileClient implements DelayProfileClient {
   }
 
   @override
-  Future<List<DelayProfileResource>> putApiV3DelayprofileReorderId({
+  Future<List<DelayProfileResource>> putDelayprofileReorderId({
     required int id,
     int? after,
   }) async {

@@ -15,55 +15,55 @@ abstract class ImportListClient {
   factory ImportListClient(Dio dio, {String? baseUrl}) = _ImportListClient;
 
   @GET('/api/v1/importlist/{id}')
-  Future<ImportListResource> getApiV1ImportlistId({
+  Future<ImportListResource> getImportlistId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v1/importlist/{id}')
-  Future<ImportListResource> putApiV1ImportlistId({
+  Future<ImportListResource> putImportlistId({
     @Path('id') required int id,
     @Body() ImportListResource? body,
     @Query('forceSave') bool? forceSave = false,
   });
 
   @DELETE('/api/v1/importlist/{id}')
-  Future<void> deleteApiV1ImportlistId({
+  Future<void> deleteImportlistId({
     @Path('id') required int id,
   });
 
   @GET('/api/v1/importlist')
-  Future<List<ImportListResource>> getApiV1Importlist();
+  Future<List<ImportListResource>> getImportlist();
 
   @POST('/api/v1/importlist')
-  Future<ImportListResource> postApiV1Importlist({
+  Future<ImportListResource> postImportlist({
     @Body() ImportListResource? body,
     @Query('forceSave') bool? forceSave = false,
   });
 
   @PUT('/api/v1/importlist/bulk')
-  Future<ImportListResource> putApiV1ImportlistBulk({
+  Future<ImportListResource> putImportlistBulk({
     @Body() ImportListBulkResource? body,
   });
 
   @DELETE('/api/v1/importlist/bulk')
-  Future<void> deleteApiV1ImportlistBulk({
+  Future<void> deleteImportlistBulk({
     @Body() ImportListBulkResource? body,
   });
 
   @GET('/api/v1/importlist/schema')
-  Future<List<ImportListResource>> getApiV1ImportlistSchema();
+  Future<List<ImportListResource>> getImportlistSchema();
 
   @POST('/api/v1/importlist/test')
-  Future<void> postApiV1ImportlistTest({
+  Future<void> postImportlistTest({
     @Body() ImportListResource? body,
     @Query('forceTest') bool? forceTest = false,
   });
 
   @POST('/api/v1/importlist/testall')
-  Future<void> postApiV1ImportlistTestall();
+  Future<void> postImportlistTestall();
 
   @POST('/api/v1/importlist/action/{name}')
-  Future<void> postApiV1ImportlistActionName({
+  Future<void> postImportlistActionName({
     @Path('name') required String name,
     @Body() ImportListResource? body,
   });

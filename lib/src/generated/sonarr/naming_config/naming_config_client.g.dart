@@ -20,7 +20,7 @@ class _NamingConfigClient implements NamingConfigClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<NamingConfigResource> getApiV3ConfigNaming() async {
+  Future<NamingConfigResource> getConfigNaming() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -47,7 +47,7 @@ class _NamingConfigClient implements NamingConfigClient {
   }
 
   @override
-  Future<NamingConfigResource> putApiV3ConfigNamingId({
+  Future<NamingConfigResource> putConfigNamingId({
     required String id,
     NamingConfigResource? body,
   }) async {
@@ -79,7 +79,7 @@ class _NamingConfigClient implements NamingConfigClient {
   }
 
   @override
-  Future<NamingConfigResource> getApiV3ConfigNamingId({required int id}) async {
+  Future<NamingConfigResource> getConfigNamingId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -106,7 +106,7 @@ class _NamingConfigClient implements NamingConfigClient {
   }
 
   @override
-  Future<void> getApiV3ConfigNamingExamples({
+  Future<void> getConfigNamingExamples({
     bool? renameEpisodes,
     bool? replaceIllegalCharacters,
     int? colonReplacementFormat,

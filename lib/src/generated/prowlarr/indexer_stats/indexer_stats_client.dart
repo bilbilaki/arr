@@ -14,7 +14,7 @@ abstract class IndexerStatsClient {
   factory IndexerStatsClient(Dio dio, {String? baseUrl}) = _IndexerStatsClient;
 
   @GET('/api/v1/indexerstats')
-  Future<IndexerStatsResource> getApiV1Indexerstats({
+  Future<IndexerStatsResource> getIndexerstats({
     @Query('startDate') DateTime? startDate,
     @Query('endDate') DateTime? endDate,
     @Query('indexers') String? indexers,

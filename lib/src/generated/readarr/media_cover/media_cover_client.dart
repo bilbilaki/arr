@@ -12,13 +12,13 @@ abstract class MediaCoverClient {
   factory MediaCoverClient(Dio dio, {String? baseUrl}) = _MediaCoverClient;
 
   @GET('/api/v1/mediacover/author/{authorId}/{filename}')
-  Future<void> getApiV1MediacoverAuthorAuthorIdFilename({
+  Future<void> getMediacoverAuthorAuthorIdFilename({
     @Path('authorId') required int authorId,
     @Path('filename') required String filename,
   });
 
   @GET('/api/v1/mediacover/book/{bookId}/{filename}')
-  Future<void> getApiV1MediacoverBookBookIdFilename({
+  Future<void> getMediacoverBookBookIdFilename({
     @Path('bookId') required int bookId,
     @Path('filename') required String filename,
   });

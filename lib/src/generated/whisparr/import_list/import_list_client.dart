@@ -15,54 +15,54 @@ abstract class ImportListClient {
   factory ImportListClient(Dio dio, {String? baseUrl}) = _ImportListClient;
 
   @GET('/api/v3/importlist')
-  Future<List<ImportListResource>> getApiV3Importlist();
+  Future<List<ImportListResource>> getImportlist();
 
   @POST('/api/v3/importlist')
-  Future<ImportListResource> postApiV3Importlist({
+  Future<ImportListResource> postImportlist({
     @Body() ImportListResource? body,
     @Query('forceSave') bool? forceSave = false,
   });
 
   @PUT('/api/v3/importlist/{id}')
-  Future<ImportListResource> putApiV3ImportlistId({
+  Future<ImportListResource> putImportlistId({
     @Path('id') required String id,
     @Body() ImportListResource? body,
     @Query('forceSave') bool? forceSave = false,
   });
 
   @DELETE('/api/v3/importlist/{id}')
-  Future<void> deleteApiV3ImportlistId({
+  Future<void> deleteImportlistId({
     @Path('id') required int id,
   });
 
   @GET('/api/v3/importlist/{id}')
-  Future<ImportListResource> getApiV3ImportlistId({
+  Future<ImportListResource> getImportlistId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v3/importlist/bulk')
-  Future<ImportListResource> putApiV3ImportlistBulk({
+  Future<ImportListResource> putImportlistBulk({
     @Body() ImportListBulkResource? body,
   });
 
   @DELETE('/api/v3/importlist/bulk')
-  Future<void> deleteApiV3ImportlistBulk({
+  Future<void> deleteImportlistBulk({
     @Body() ImportListBulkResource? body,
   });
 
   @GET('/api/v3/importlist/schema')
-  Future<List<ImportListResource>> getApiV3ImportlistSchema();
+  Future<List<ImportListResource>> getImportlistSchema();
 
   @POST('/api/v3/importlist/test')
-  Future<void> postApiV3ImportlistTest({
+  Future<void> postImportlistTest({
     @Body() ImportListResource? body,
   });
 
   @POST('/api/v3/importlist/testall')
-  Future<void> postApiV3ImportlistTestall();
+  Future<void> postImportlistTestall();
 
   @POST('/api/v3/importlist/action/{name}')
-  Future<void> postApiV3ImportlistActionName({
+  Future<void> postImportlistActionName({
     @Path('name') required String name,
     @Body() ImportListResource? body,
   });

@@ -14,18 +14,18 @@ abstract class BackupClient {
   factory BackupClient(Dio dio, {String? baseUrl}) = _BackupClient;
 
   @GET('/api/v3/system/backup')
-  Future<List<BackupResource>> getApiV3SystemBackup();
+  Future<List<BackupResource>> getSystemBackup();
 
   @DELETE('/api/v3/system/backup/{id}')
-  Future<void> deleteApiV3SystemBackupId({
+  Future<void> deleteSystemBackupId({
     @Path('id') required int id,
   });
 
   @POST('/api/v3/system/backup/restore/{id}')
-  Future<void> postApiV3SystemBackupRestoreId({
+  Future<void> postSystemBackupRestoreId({
     @Path('id') required int id,
   });
 
   @POST('/api/v3/system/backup/restore/upload')
-  Future<void> postApiV3SystemBackupRestoreUpload();
+  Future<void> postSystemBackupRestoreUpload();
 }

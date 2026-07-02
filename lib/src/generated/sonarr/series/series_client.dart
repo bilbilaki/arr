@@ -14,31 +14,31 @@ abstract class SeriesClient {
   factory SeriesClient(Dio dio, {String? baseUrl}) = _SeriesClient;
 
   @GET('/api/v3/series')
-  Future<List<SeriesResource>> getApiV3Series({
+  Future<List<SeriesResource>> getSeries({
     @Query('includeSeasonImages') bool? includeSeasonImages = false,
     @Query('tvdbId') int? tvdbId,
   });
 
   @POST('/api/v3/series')
-  Future<SeriesResource> postApiV3Series({
+  Future<SeriesResource> postSeries({
     @Body() SeriesResource? body,
   });
 
   @GET('/api/v3/series/{id}')
-  Future<SeriesResource> getApiV3SeriesId({
+  Future<SeriesResource> getSeriesId({
     @Path('id') required int id,
     @Query('includeSeasonImages') bool? includeSeasonImages = false,
   });
 
   @PUT('/api/v3/series/{id}')
-  Future<SeriesResource> putApiV3SeriesId({
+  Future<SeriesResource> putSeriesId({
     @Path('id') required String id,
     @Body() SeriesResource? body,
     @Query('moveFiles') bool? moveFiles = false,
   });
 
   @DELETE('/api/v3/series/{id}')
-  Future<void> deleteApiV3SeriesId({
+  Future<void> deleteSeriesId({
     @Path('id') required int id,
     @Query('deleteFiles') bool? deleteFiles = false,
     @Query('addImportListExclusion') bool? addImportListExclusion = false,

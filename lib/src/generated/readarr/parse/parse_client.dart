@@ -14,7 +14,7 @@ abstract class ParseClient {
   factory ParseClient(Dio dio, {String? baseUrl}) = _ParseClient;
 
   @GET('/api/v1/parse')
-  Future<ParseResource> getApiV1Parse({
+  Future<ParseResource> getParse({
     @Query('title') String? title,
   });
 }

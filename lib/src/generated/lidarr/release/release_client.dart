@@ -14,12 +14,12 @@ abstract class ReleaseClient {
   factory ReleaseClient(Dio dio, {String? baseUrl}) = _ReleaseClient;
 
   @POST('/api/v1/release')
-  Future<ReleaseResource> postApiV1Release({
+  Future<ReleaseResource> postRelease({
     @Body() ReleaseResource? body,
   });
 
   @GET('/api/v1/release')
-  Future<List<ReleaseResource>> getApiV1Release({
+  Future<List<ReleaseResource>> getRelease({
     @Query('albumId') int? albumId,
     @Query('artistId') int? artistId,
   });

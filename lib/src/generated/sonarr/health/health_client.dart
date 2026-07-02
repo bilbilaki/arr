@@ -14,5 +14,5 @@ abstract class HealthClient {
   factory HealthClient(Dio dio, {String? baseUrl}) = _HealthClient;
 
   @GET('/api/v3/health')
-  Future<List<HealthResource>> getApiV3Health();
+  Future<List<HealthResource>> getHealth();
 }

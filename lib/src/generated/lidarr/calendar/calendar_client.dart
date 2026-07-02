@@ -14,7 +14,7 @@ abstract class CalendarClient {
   factory CalendarClient(Dio dio, {String? baseUrl}) = _CalendarClient;
 
   @GET('/api/v1/calendar')
-  Future<List<AlbumResource>> getApiV1Calendar({
+  Future<List<AlbumResource>> getCalendar({
     @Query('unmonitored') bool? unmonitored = false,
     @Query('includeArtist') bool? includeArtist = false,
     @Query('tags') String? tags = '',
@@ -23,7 +23,7 @@ abstract class CalendarClient {
   });
 
   @GET('/api/v1/calendar/{id}')
-  Future<AlbumResource> getApiV1CalendarId({
+  Future<AlbumResource> getCalendarId({
     @Path('id') required int id,
   });
 }

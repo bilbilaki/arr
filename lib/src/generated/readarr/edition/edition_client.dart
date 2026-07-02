@@ -14,7 +14,7 @@ abstract class EditionClient {
   factory EditionClient(Dio dio, {String? baseUrl}) = _EditionClient;
 
   @GET('/api/v1/edition')
-  Future<List<EditionResource>> getApiV1Edition({
+  Future<List<EditionResource>> getEdition({
     @Query('bookId') List<int>? bookId,
   });
 }

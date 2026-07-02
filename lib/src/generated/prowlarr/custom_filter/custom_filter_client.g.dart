@@ -20,7 +20,7 @@ class _CustomFilterClient implements CustomFilterClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<CustomFilterResource> getApiV1CustomfilterId({required int id}) async {
+  Future<CustomFilterResource> getCustomfilterId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -47,7 +47,7 @@ class _CustomFilterClient implements CustomFilterClient {
   }
 
   @override
-  Future<CustomFilterResource> putApiV1CustomfilterId({
+  Future<CustomFilterResource> putCustomfilterId({
     required String id,
     CustomFilterResource? body,
   }) async {
@@ -79,7 +79,7 @@ class _CustomFilterClient implements CustomFilterClient {
   }
 
   @override
-  Future<void> deleteApiV1CustomfilterId({required int id}) async {
+  Future<void> deleteCustomfilterId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -98,7 +98,7 @@ class _CustomFilterClient implements CustomFilterClient {
   }
 
   @override
-  Future<List<CustomFilterResource>> getApiV1Customfilter() async {
+  Future<List<CustomFilterResource>> getCustomfilter() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -130,7 +130,7 @@ class _CustomFilterClient implements CustomFilterClient {
   }
 
   @override
-  Future<CustomFilterResource> postApiV1Customfilter({
+  Future<CustomFilterResource> postCustomfilter({
     CustomFilterResource? body,
   }) async {
     final _extra = <String, dynamic>{};

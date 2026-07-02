@@ -20,7 +20,7 @@ class _QueueDetailsClient implements QueueDetailsClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<QueueResource>> getApiV1QueueDetails({
+  Future<List<QueueResource>> getQueueDetails({
     bool? includeAuthor = false,
     bool? includeBook = true,
     int? authorId,

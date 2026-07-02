@@ -14,7 +14,7 @@ abstract class BookshelfClient {
   factory BookshelfClient(Dio dio, {String? baseUrl}) = _BookshelfClient;
 
   @POST('/api/v1/bookshelf')
-  Future<void> postApiV1Bookshelf({
+  Future<void> postBookshelf({
     @Body() BookshelfResource? body,
   });
 }

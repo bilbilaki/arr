@@ -20,7 +20,7 @@ class _IndexerStatsClient implements IndexerStatsClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<IndexerStatsResource> getApiV1Indexerstats({
+  Future<IndexerStatsResource> getIndexerstats({
     DateTime? startDate,
     DateTime? endDate,
     String? indexers,

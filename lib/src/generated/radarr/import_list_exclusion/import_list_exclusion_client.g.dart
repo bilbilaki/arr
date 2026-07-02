@@ -20,7 +20,7 @@ class _ImportListExclusionClient implements ImportListExclusionClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<ImportListExclusionResource>> getApiV3Exclusions() async {
+  Future<List<ImportListExclusionResource>> getExclusions() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -52,7 +52,7 @@ class _ImportListExclusionClient implements ImportListExclusionClient {
   }
 
   @override
-  Future<ImportListExclusionResource> postApiV3Exclusions({
+  Future<ImportListExclusionResource> postExclusions({
     ImportListExclusionResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -83,7 +83,7 @@ class _ImportListExclusionClient implements ImportListExclusionClient {
   }
 
   @override
-  Future<ImportListExclusionResourcePagingResource> getApiV3ExclusionsPaged({
+  Future<ImportListExclusionResourcePagingResource> getExclusionsPaged({
     String? sortKey,
     SortDirection? sortDirection,
     int? page = 1,
@@ -123,7 +123,7 @@ class _ImportListExclusionClient implements ImportListExclusionClient {
   }
 
   @override
-  Future<ImportListExclusionResource> putApiV3ExclusionsId({
+  Future<ImportListExclusionResource> putExclusionsId({
     required String id,
     ImportListExclusionResource? body,
   }) async {
@@ -155,7 +155,7 @@ class _ImportListExclusionClient implements ImportListExclusionClient {
   }
 
   @override
-  Future<void> deleteApiV3ExclusionsId({required int id}) async {
+  Future<void> deleteExclusionsId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -174,7 +174,7 @@ class _ImportListExclusionClient implements ImportListExclusionClient {
   }
 
   @override
-  Future<ImportListExclusionResource> getApiV3ExclusionsId({
+  Future<ImportListExclusionResource> getExclusionsId({
     required int id,
   }) async {
     final _extra = <String, dynamic>{};
@@ -203,7 +203,7 @@ class _ImportListExclusionClient implements ImportListExclusionClient {
   }
 
   @override
-  Future<void> postApiV3ExclusionsBulk({
+  Future<void> postExclusionsBulk({
     List<ImportListExclusionResource>? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -225,7 +225,7 @@ class _ImportListExclusionClient implements ImportListExclusionClient {
   }
 
   @override
-  Future<void> deleteApiV3ExclusionsBulk({
+  Future<void> deleteExclusionsBulk({
     ImportListExclusionBulkResource? body,
   }) async {
     final _extra = <String, dynamic>{};

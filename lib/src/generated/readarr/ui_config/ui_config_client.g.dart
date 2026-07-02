@@ -20,7 +20,7 @@ class _UiConfigClient implements UiConfigClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<UiConfigResource> putApiV1ConfigUiId({
+  Future<UiConfigResource> putConfigUiId({
     required String id,
     UiConfigResource? body,
   }) async {
@@ -52,7 +52,7 @@ class _UiConfigClient implements UiConfigClient {
   }
 
   @override
-  Future<UiConfigResource> getApiV1ConfigUiId({required int id}) async {
+  Future<UiConfigResource> getConfigUiId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -79,7 +79,7 @@ class _UiConfigClient implements UiConfigClient {
   }
 
   @override
-  Future<UiConfigResource> getApiV1ConfigUi() async {
+  Future<UiConfigResource> getConfigUi() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

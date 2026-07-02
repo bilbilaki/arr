@@ -14,26 +14,26 @@ abstract class TagClient {
   factory TagClient(Dio dio, {String? baseUrl}) = _TagClient;
 
   @GET('/api/v1/tag')
-  Future<List<TagResource>> getApiV1Tag();
+  Future<List<TagResource>> getTag();
 
   @POST('/api/v1/tag')
-  Future<TagResource> postApiV1Tag({
+  Future<TagResource> postTag({
     @Body() TagResource? body,
   });
 
   @PUT('/api/v1/tag/{id}')
-  Future<TagResource> putApiV1TagId({
+  Future<TagResource> putTagId({
     @Path('id') required String id,
     @Body() TagResource? body,
   });
 
   @DELETE('/api/v1/tag/{id}')
-  Future<void> deleteApiV1TagId({
+  Future<void> deleteTagId({
     @Path('id') required int id,
   });
 
   @GET('/api/v1/tag/{id}')
-  Future<TagResource> getApiV1TagId({
+  Future<TagResource> getTagId({
     @Path('id') required int id,
   });
 }

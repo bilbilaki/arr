@@ -14,7 +14,7 @@ abstract class RenameBookClient {
   factory RenameBookClient(Dio dio, {String? baseUrl}) = _RenameBookClient;
 
   @GET('/api/v1/rename')
-  Future<List<RenameBookResource>> getApiV1Rename({
+  Future<List<RenameBookResource>> getRename({
     @Query('authorId') int? authorId,
     @Query('bookId') int? bookId,
   });

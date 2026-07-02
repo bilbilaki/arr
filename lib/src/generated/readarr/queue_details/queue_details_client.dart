@@ -14,7 +14,7 @@ abstract class QueueDetailsClient {
   factory QueueDetailsClient(Dio dio, {String? baseUrl}) = _QueueDetailsClient;
 
   @GET('/api/v1/queue/details')
-  Future<List<QueueResource>> getApiV1QueueDetails({
+  Future<List<QueueResource>> getQueueDetails({
     @Query('includeAuthor') bool? includeAuthor = false,
     @Query('includeBook') bool? includeBook = true,
     @Query('authorId') int? authorId,

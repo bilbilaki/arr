@@ -20,7 +20,7 @@ class _RenameTrackClient implements RenameTrackClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<RenameTrackResource>> getApiV1Rename({
+  Future<List<RenameTrackResource>> getRename({
     int? artistId,
     int? albumId,
   }) async {

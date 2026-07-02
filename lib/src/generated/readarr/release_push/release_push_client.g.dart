@@ -20,7 +20,7 @@ class _ReleasePushClient implements ReleasePushClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<ReleaseResource> postApiV1ReleasePush({ReleaseResource? body}) async {
+  Future<ReleaseResource> postReleasePush({ReleaseResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

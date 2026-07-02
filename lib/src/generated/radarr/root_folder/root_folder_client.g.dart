@@ -20,7 +20,7 @@ class _RootFolderClient implements RootFolderClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<RootFolderResource> postApiV3Rootfolder({
+  Future<RootFolderResource> postRootfolder({
     RootFolderResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -51,7 +51,7 @@ class _RootFolderClient implements RootFolderClient {
   }
 
   @override
-  Future<List<RootFolderResource>> getApiV3Rootfolder() async {
+  Future<List<RootFolderResource>> getRootfolder() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -83,7 +83,7 @@ class _RootFolderClient implements RootFolderClient {
   }
 
   @override
-  Future<void> deleteApiV3RootfolderId({required int id}) async {
+  Future<void> deleteRootfolderId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -102,7 +102,7 @@ class _RootFolderClient implements RootFolderClient {
   }
 
   @override
-  Future<RootFolderResource> getApiV3RootfolderId({required int id}) async {
+  Future<RootFolderResource> getRootfolderId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

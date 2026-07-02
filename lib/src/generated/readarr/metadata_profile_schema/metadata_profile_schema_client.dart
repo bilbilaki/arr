@@ -14,5 +14,5 @@ abstract class MetadataProfileSchemaClient {
   factory MetadataProfileSchemaClient(Dio dio, {String? baseUrl}) = _MetadataProfileSchemaClient;
 
   @GET('/api/v1/metadataprofile/schema')
-  Future<MetadataProfileResource> getApiV1MetadataprofileSchema();
+  Future<MetadataProfileResource> getMetadataprofileSchema();
 }

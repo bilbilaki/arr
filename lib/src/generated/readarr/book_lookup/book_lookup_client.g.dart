@@ -20,7 +20,7 @@ class _BookLookupClient implements BookLookupClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<void> getApiV1BookLookup({String? term}) async {
+  Future<void> getBookLookup({String? term}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'term': term};
     queryParameters.removeWhere((k, v) => v == null);

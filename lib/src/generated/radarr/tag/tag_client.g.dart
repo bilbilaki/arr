@@ -20,7 +20,7 @@ class _TagClient implements TagClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<TagResource>> getApiV3Tag() async {
+  Future<List<TagResource>> getTag() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -49,7 +49,7 @@ class _TagClient implements TagClient {
   }
 
   @override
-  Future<TagResource> postApiV3Tag({TagResource? body}) async {
+  Future<TagResource> postTag({TagResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -78,7 +78,7 @@ class _TagClient implements TagClient {
   }
 
   @override
-  Future<TagResource> putApiV3TagId({
+  Future<TagResource> putTagId({
     required String id,
     TagResource? body,
   }) async {
@@ -110,7 +110,7 @@ class _TagClient implements TagClient {
   }
 
   @override
-  Future<void> deleteApiV3TagId({required int id}) async {
+  Future<void> deleteTagId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -129,7 +129,7 @@ class _TagClient implements TagClient {
   }
 
   @override
-  Future<TagResource> getApiV3TagId({required int id}) async {
+  Future<TagResource> getTagId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

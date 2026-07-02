@@ -20,7 +20,7 @@ class _UpdateClient implements UpdateClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<UpdateResource>> getApiV3Update() async {
+  Future<List<UpdateResource>> getUpdate() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

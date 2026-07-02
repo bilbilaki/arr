@@ -12,7 +12,7 @@ abstract class NewznabClient {
   factory NewznabClient(Dio dio, {String? baseUrl}) = _NewznabClient;
 
   @GET('/api/v1/indexer/{id}/newznab')
-  Future<void> getApiV1IndexerIdNewznab({
+  Future<void> getIndexerIdNewznab({
     @Path('id') required int id,
     @Query('t') String? t,
     @Query('q') String? q,
@@ -86,7 +86,7 @@ abstract class NewznabClient {
   });
 
   @GET('/api/v1/indexer/{id}/download')
-  Future<void> getApiV1IndexerIdDownload({
+  Future<void> getIndexerIdDownload({
     @Path('id') required int id,
     @Query('link') String? link,
     @Query('file') String? file,

@@ -20,7 +20,7 @@ class _MetadataProfileClient implements MetadataProfileClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<MetadataProfileResource> postApiV1Metadataprofile({
+  Future<MetadataProfileResource> postMetadataprofile({
     MetadataProfileResource? body,
   }) async {
     final _extra = <String, dynamic>{};
@@ -51,7 +51,7 @@ class _MetadataProfileClient implements MetadataProfileClient {
   }
 
   @override
-  Future<List<MetadataProfileResource>> getApiV1Metadataprofile() async {
+  Future<List<MetadataProfileResource>> getMetadataprofile() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -83,7 +83,7 @@ class _MetadataProfileClient implements MetadataProfileClient {
   }
 
   @override
-  Future<void> deleteApiV1MetadataprofileId({required int id}) async {
+  Future<void> deleteMetadataprofileId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -102,7 +102,7 @@ class _MetadataProfileClient implements MetadataProfileClient {
   }
 
   @override
-  Future<MetadataProfileResource> putApiV1MetadataprofileId({
+  Future<MetadataProfileResource> putMetadataprofileId({
     required String id,
     MetadataProfileResource? body,
   }) async {
@@ -134,7 +134,7 @@ class _MetadataProfileClient implements MetadataProfileClient {
   }
 
   @override
-  Future<MetadataProfileResource> getApiV1MetadataprofileId({
+  Future<MetadataProfileResource> getMetadataprofileId({
     required int id,
   }) async {
     final _extra = <String, dynamic>{};

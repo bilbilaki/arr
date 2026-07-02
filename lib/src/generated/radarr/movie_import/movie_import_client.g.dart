@@ -20,7 +20,7 @@ class _MovieImportClient implements MovieImportClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<MovieResource>> postApiV3MovieImport({
+  Future<List<MovieResource>> postMovieImport({
     List<MovieResource>? body,
   }) async {
     final _extra = <String, dynamic>{};

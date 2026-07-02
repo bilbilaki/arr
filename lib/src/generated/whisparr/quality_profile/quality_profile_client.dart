@@ -14,26 +14,26 @@ abstract class QualityProfileClient {
   factory QualityProfileClient(Dio dio, {String? baseUrl}) = _QualityProfileClient;
 
   @POST('/api/v3/qualityprofile')
-  Future<QualityProfileResource> postApiV3Qualityprofile({
+  Future<QualityProfileResource> postQualityprofile({
     @Body() QualityProfileResource? body,
   });
 
   @GET('/api/v3/qualityprofile')
-  Future<List<QualityProfileResource>> getApiV3Qualityprofile();
+  Future<List<QualityProfileResource>> getQualityprofile();
 
   @DELETE('/api/v3/qualityprofile/{id}')
-  Future<void> deleteApiV3QualityprofileId({
+  Future<void> deleteQualityprofileId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v3/qualityprofile/{id}')
-  Future<QualityProfileResource> putApiV3QualityprofileId({
+  Future<QualityProfileResource> putQualityprofileId({
     @Path('id') required String id,
     @Body() QualityProfileResource? body,
   });
 
   @GET('/api/v3/qualityprofile/{id}')
-  Future<QualityProfileResource> getApiV3QualityprofileId({
+  Future<QualityProfileResource> getQualityprofileId({
     @Path('id') required int id,
   });
 }

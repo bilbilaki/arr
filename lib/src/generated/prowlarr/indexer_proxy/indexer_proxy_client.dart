@@ -14,45 +14,45 @@ abstract class IndexerProxyClient {
   factory IndexerProxyClient(Dio dio, {String? baseUrl}) = _IndexerProxyClient;
 
   @GET('/api/v1/indexerproxy/{id}')
-  Future<IndexerProxyResource> getApiV1IndexerproxyId({
+  Future<IndexerProxyResource> getIndexerproxyId({
     @Path('id') required int id,
   });
 
   @PUT('/api/v1/indexerproxy/{id}')
-  Future<IndexerProxyResource> putApiV1IndexerproxyId({
+  Future<IndexerProxyResource> putIndexerproxyId({
     @Path('id') required String id,
     @Body() IndexerProxyResource? body,
     @Query('forceSave') bool? forceSave = false,
   });
 
   @DELETE('/api/v1/indexerproxy/{id}')
-  Future<void> deleteApiV1IndexerproxyId({
+  Future<void> deleteIndexerproxyId({
     @Path('id') required int id,
   });
 
   @GET('/api/v1/indexerproxy')
-  Future<List<IndexerProxyResource>> getApiV1Indexerproxy();
+  Future<List<IndexerProxyResource>> getIndexerproxy();
 
   @POST('/api/v1/indexerproxy')
-  Future<IndexerProxyResource> postApiV1Indexerproxy({
+  Future<IndexerProxyResource> postIndexerproxy({
     @Body() IndexerProxyResource? body,
     @Query('forceSave') bool? forceSave = false,
   });
 
   @GET('/api/v1/indexerproxy/schema')
-  Future<List<IndexerProxyResource>> getApiV1IndexerproxySchema();
+  Future<List<IndexerProxyResource>> getIndexerproxySchema();
 
   @POST('/api/v1/indexerproxy/test')
-  Future<void> postApiV1IndexerproxyTest({
+  Future<void> postIndexerproxyTest({
     @Body() IndexerProxyResource? body,
     @Query('forceTest') bool? forceTest = false,
   });
 
   @POST('/api/v1/indexerproxy/testall')
-  Future<void> postApiV1IndexerproxyTestall();
+  Future<void> postIndexerproxyTestall();
 
   @POST('/api/v1/indexerproxy/action/{name}')
-  Future<void> postApiV1IndexerproxyActionName({
+  Future<void> postIndexerproxyActionName({
     @Path('name') required String name,
     @Body() IndexerProxyResource? body,
   });
