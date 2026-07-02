@@ -13,7 +13,7 @@ part 'notification_resource.g.dart';
 @JsonSerializable()
 class NotificationResource {
   const NotificationResource({
-    required this.id,
+     this.id,
     required this.message,
     required this.onGrab,
     required this.onHealthIssue,
@@ -39,7 +39,7 @@ class NotificationResource {
   
   factory NotificationResource.fromJson(Map<String, Object?> json) => _$NotificationResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final String? name;
   final List<Field>? fields;
   final String? implementationName;

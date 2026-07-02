@@ -78,10 +78,7 @@ class _TagClient implements TagClient {
   }
 
   @override
-  Future<TagResource> putTagId({
-    required String id,
-    TagResource? body,
-  }) async {
+  Future<TagResource> putTagId({required String id, TagResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

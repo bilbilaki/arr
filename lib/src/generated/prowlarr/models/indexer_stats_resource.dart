@@ -13,7 +13,7 @@ part 'indexer_stats_resource.g.dart';
 @JsonSerializable()
 class IndexerStatsResource {
   const IndexerStatsResource({
-    required this.id,
+     this.id,
     this.indexers,
     this.userAgents,
     this.hosts,
@@ -21,7 +21,7 @@ class IndexerStatsResource {
   
   factory IndexerStatsResource.fromJson(Map<String, Object?> json) => _$IndexerStatsResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final List<IndexerStatistics>? indexers;
   final List<UserAgentStatistics>? userAgents;
   final List<HostStatistics>? hosts;

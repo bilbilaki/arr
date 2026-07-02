@@ -20,9 +20,7 @@ class _ReleaseProfileClient implements ReleaseProfileClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<ReleaseProfileResource> getReleaseprofileId({
-    required int id,
-  }) async {
+  Future<ReleaseProfileResource> getReleaseprofileId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

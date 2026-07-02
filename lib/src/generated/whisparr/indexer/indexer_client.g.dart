@@ -162,9 +162,7 @@ class _IndexerClient implements IndexerClient {
   }
 
   @override
-  Future<IndexerResource> putIndexerBulk({
-    IndexerBulkResource? body,
-  }) async {
+  Future<IndexerResource> putIndexerBulk({IndexerBulkResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

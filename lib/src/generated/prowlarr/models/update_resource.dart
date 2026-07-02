@@ -11,7 +11,7 @@ part 'update_resource.g.dart';
 @JsonSerializable()
 class UpdateResource {
   const UpdateResource({
-    required this.id,
+     this.id,
     required this.releaseDate,
     required this.installed,
     required this.installable,
@@ -27,7 +27,7 @@ class UpdateResource {
   
   factory UpdateResource.fromJson(Map<String, Object?> json) => _$UpdateResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final String? version;
   final String? branch;
   final DateTime releaseDate;

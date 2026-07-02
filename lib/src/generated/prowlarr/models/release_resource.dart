@@ -12,7 +12,7 @@ part 'release_resource.g.dart';
 @JsonSerializable()
 class ReleaseResource {
   const ReleaseResource({
-    required this.id,
+     this.id,
     required this.age,
     required this.ageHours,
     required this.ageMinutes,
@@ -48,7 +48,7 @@ class ReleaseResource {
   
   factory ReleaseResource.fromJson(Map<String, Object?> json) => _$ReleaseResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final String? guid;
   final int age;
   final double ageHours;

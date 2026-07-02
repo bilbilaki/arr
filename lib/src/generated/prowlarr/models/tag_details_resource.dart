@@ -9,7 +9,7 @@ part 'tag_details_resource.g.dart';
 @JsonSerializable()
 class TagDetailsResource {
   const TagDetailsResource({
-    required this.id,
+     this.id,
     this.label,
     this.notificationIds,
     this.indexerIds,
@@ -19,7 +19,7 @@ class TagDetailsResource {
   
   factory TagDetailsResource.fromJson(Map<String, Object?> json) => _$TagDetailsResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final String? label;
   final List<int>? notificationIds;
   final List<int>? indexerIds;

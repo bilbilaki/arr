@@ -192,9 +192,7 @@ class _CustomFormatClient implements CustomFormatClient {
   }
 
   @override
-  Future<void> deleteCustomformatBulk({
-    CustomFormatBulkResource? body,
-  }) async {
+  Future<void> deleteCustomformatBulk({CustomFormatBulkResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

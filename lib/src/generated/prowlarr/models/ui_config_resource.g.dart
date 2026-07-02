@@ -11,7 +11,7 @@ UiConfigResource _$UiConfigResourceFromJson(Map json) => $checkedCreate(
   json,
   ($checkedConvert) {
     final val = UiConfigResource(
-      id: $checkedConvert('id', (v) => (v as num).toInt()),
+      id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
       firstDayOfWeek: $checkedConvert(
         'firstDayOfWeek',
         (v) => (v as num).toInt(),

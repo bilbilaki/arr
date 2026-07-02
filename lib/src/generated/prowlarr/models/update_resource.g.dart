@@ -9,7 +9,7 @@ part of 'update_resource.dart';
 UpdateResource _$UpdateResourceFromJson(Map json) =>
     $checkedCreate('UpdateResource', json, ($checkedConvert) {
       final val = UpdateResource(
-        id: $checkedConvert('id', (v) => (v as num).toInt()),
+        id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
         releaseDate: $checkedConvert(
           'releaseDate',
           (v) => DateTime.parse(v as String),

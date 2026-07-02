@@ -11,7 +11,7 @@ part 'history_resource.g.dart';
 @JsonSerializable()
 class HistoryResource {
   const HistoryResource({
-    required this.id,
+     this.id,
     required this.indexerId,
     required this.date,
     required this.successful,
@@ -22,7 +22,7 @@ class HistoryResource {
   
   factory HistoryResource.fromJson(Map<String, Object?> json) => _$HistoryResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final int indexerId;
   final DateTime date;
   final String? downloadId;

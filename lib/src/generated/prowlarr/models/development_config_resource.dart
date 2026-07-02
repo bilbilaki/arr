@@ -9,7 +9,7 @@ part 'development_config_resource.g.dart';
 @JsonSerializable()
 class DevelopmentConfigResource {
   const DevelopmentConfigResource({
-    required this.id,
+     this.id,
     required this.logSql,
     required this.logIndexerResponse,
     required this.logRotate,
@@ -19,7 +19,7 @@ class DevelopmentConfigResource {
   
   factory DevelopmentConfigResource.fromJson(Map<String, Object?> json) => _$DevelopmentConfigResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final String? consoleLogLevel;
   final bool logSql;
   final bool logIndexerResponse;

@@ -2,6 +2,7 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // ignore_for_file: type=lint, unused_import, invalid_annotation_target, unnecessary_import
 
+import 'package:arr/src/generated/prowlarr/models/indexer_test.dart';
 import 'package:dio/dio.dart';
 import 'package:retrofit/retrofit.dart';
 
@@ -54,13 +55,13 @@ abstract class IndexerClient {
   Future<List<IndexerResource>> getIndexerSchema();
 
   @POST('/api/v1/indexer/test')
-  Future<void> postIndexerTest({
+  Future<IndexerTest> postIndexerTest({
     @Body() IndexerResource? body,
     @Query('forceTest') bool? forceTest = false,
   });
 
   @POST('/api/v1/indexer/testall')
-  Future<void> postIndexerTestall();
+  Future<List<IndexerTest>> postIndexerTestall();
 
   @POST('/api/v1/indexer/action/{name}')
   Future<void> postIndexerActionName({

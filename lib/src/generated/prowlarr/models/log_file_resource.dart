@@ -9,7 +9,7 @@ part 'log_file_resource.g.dart';
 @JsonSerializable()
 class LogFileResource {
   const LogFileResource({
-    required this.id,
+     this.id,
     required this.lastWriteTime,
     this.filename,
     this.contentsUrl,
@@ -18,7 +18,7 @@ class LogFileResource {
   
   factory LogFileResource.fromJson(Map<String, Object?> json) => _$LogFileResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final String? filename;
   final DateTime lastWriteTime;
   final String? contentsUrl;

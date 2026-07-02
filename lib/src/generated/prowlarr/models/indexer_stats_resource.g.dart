@@ -10,7 +10,7 @@ IndexerStatsResource _$IndexerStatsResourceFromJson(
   Map json,
 ) => $checkedCreate('IndexerStatsResource', json, ($checkedConvert) {
   final val = IndexerStatsResource(
-    id: $checkedConvert('id', (v) => (v as num).toInt()),
+    id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
     indexers: $checkedConvert(
       'indexers',
       (v) => (v as List<dynamic>?)

@@ -11,7 +11,7 @@ part 'backup_resource.g.dart';
 @JsonSerializable()
 class BackupResource {
   const BackupResource({
-    required this.id,
+     this.id,
     required this.type,
     required this.size,
     required this.time,
@@ -21,7 +21,7 @@ class BackupResource {
   
   factory BackupResource.fromJson(Map<String, Object?> json) => _$BackupResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final String? name;
   final String? path;
   final BackupType type;

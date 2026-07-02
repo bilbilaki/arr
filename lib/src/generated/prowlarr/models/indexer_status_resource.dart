@@ -9,7 +9,7 @@ part 'indexer_status_resource.g.dart';
 @JsonSerializable()
 class IndexerStatusResource {
   const IndexerStatusResource({
-    required this.id,
+     this.id,
     required this.indexerId,
     this.disabledTill,
     this.mostRecentFailure,
@@ -18,7 +18,7 @@ class IndexerStatusResource {
   
   factory IndexerStatusResource.fromJson(Map<String, Object?> json) => _$IndexerStatusResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final int indexerId;
   final DateTime? disabledTill;
   final DateTime? mostRecentFailure;

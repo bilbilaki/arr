@@ -9,7 +9,7 @@ part 'app_profile_resource.g.dart';
 @JsonSerializable()
 class AppProfileResource {
   const AppProfileResource({
-    required this.id,
+     this.id,
     required this.enableRss,
     required this.enableAutomaticSearch,
     required this.enableInteractiveSearch,
@@ -19,7 +19,7 @@ class AppProfileResource {
   
   factory AppProfileResource.fromJson(Map<String, Object?> json) => _$AppProfileResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final String? name;
   final bool enableRss;
   final bool enableAutomaticSearch;

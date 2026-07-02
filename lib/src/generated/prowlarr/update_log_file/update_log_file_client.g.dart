@@ -51,9 +51,7 @@ class _UpdateLogFileClient implements UpdateLogFileClient {
   }
 
   @override
-  Future<dynamic> getLogFileUpdateFilename({
-    required String filename,
-  }) async {
+  Future<dynamic> getLogFileUpdateFilename({required String filename}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

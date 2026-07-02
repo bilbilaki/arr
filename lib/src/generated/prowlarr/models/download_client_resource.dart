@@ -15,7 +15,7 @@ part 'download_client_resource.g.dart';
 @JsonSerializable()
 class DownloadClientResource {
   const DownloadClientResource({
-    required this.id,
+     this.id,
     required this.message,
     required this.enable,
     required this.protocol,
@@ -34,7 +34,7 @@ class DownloadClientResource {
   
   factory DownloadClientResource.fromJson(Map<String, Object?> json) => _$DownloadClientResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final String? name;
   final List<Field>? fields;
   final String? implementationName;

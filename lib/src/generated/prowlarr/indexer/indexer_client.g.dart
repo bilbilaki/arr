@@ -162,9 +162,7 @@ class _IndexerClient implements IndexerClient {
   }
 
   @override
-  Future<IndexerResource> putIndexerBulk({
-    IndexerBulkResource? body,
-  }) async {
+  Future<IndexerResource> putIndexerBulk({IndexerBulkResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -245,7 +243,7 @@ class _IndexerClient implements IndexerClient {
   }
 
   @override
-  Future<void> postIndexerTest({
+  Future<IndexerTest> postIndexerTest({
     IndexerResource? body,
     bool? forceTest = false,
   }) async {
@@ -255,7 +253,7 @@ class _IndexerClient implements IndexerClient {
     final _headers = <String, dynamic>{};
     final _data = <String, dynamic>{};
     _data.addAll(body?.toJson() ?? <String, dynamic>{});
-    final _options = _setStreamType<void>(
+    final _options = _setStreamType<IndexerTest>(
       Options(method: 'POST', headers: _headers, extra: _extra)
           .compose(
             _dio.options,
@@ -265,16 +263,24 @@ class _IndexerClient implements IndexerClient {
           )
           .copyWith(baseUrl: _combineBaseUrls(_dio.options.baseUrl, baseUrl)),
     );
-    await _dio.fetch<void>(_options);
+    final _result = await _dio.fetch<Map<String, Object?>>(_options);
+    late IndexerTest _value;
+    try {
+      _value = IndexerTest.fromJson(_result.data!);
+    } on Object catch (e, s) {
+      errorLogger?.logError(e, s, _options, response: _result);
+      rethrow;
+    }
+    return _value;
   }
 
   @override
-  Future<void> postIndexerTestall() async {
+  Future<List<IndexerTest>> postIndexerTestall() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
     const Map<String, dynamic>? _data = null;
-    final _options = _setStreamType<void>(
+    final _options = _setStreamType<List<IndexerTest>>(
       Options(method: 'POST', headers: _headers, extra: _extra)
           .compose(
             _dio.options,
@@ -284,7 +290,17 @@ class _IndexerClient implements IndexerClient {
           )
           .copyWith(baseUrl: _combineBaseUrls(_dio.options.baseUrl, baseUrl)),
     );
-    await _dio.fetch<void>(_options);
+    final _result = await _dio.fetch<List<dynamic>>(_options);
+    late List<IndexerTest> _value;
+    try {
+      _value = _result.data!
+          .map((dynamic i) => IndexerTest.fromJson(i as Map<String, dynamic>))
+          .toList();
+    } on Object catch (e, s) {
+      errorLogger?.logError(e, s, _options, response: _result);
+      rethrow;
+    }
+    return _value;
   }
 
   @override

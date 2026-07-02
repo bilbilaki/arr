@@ -14,7 +14,7 @@ part 'command_resource.g.dart';
 @JsonSerializable()
 class CommandResource {
   const CommandResource({
-    required this.id,
+     this.id,
     required this.body,
     required this.priority,
     required this.status,
@@ -36,7 +36,7 @@ class CommandResource {
   
   factory CommandResource.fromJson(Map<String, Object?> json) => _$CommandResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final String? name;
   final String? commandName;
   final String? message;

@@ -79,9 +79,7 @@ class _MetadataConfigClient implements MetadataConfigClient {
   }
 
   @override
-  Future<MetadataConfigResource> getConfigMetadataId({
-    required int id,
-  }) async {
+  Future<MetadataConfigResource> getConfigMetadataId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

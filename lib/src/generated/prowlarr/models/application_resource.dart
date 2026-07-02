@@ -14,7 +14,7 @@ part 'application_resource.g.dart';
 @JsonSerializable()
 class ApplicationResource {
   const ApplicationResource({
-    required this.id,
+     this.id,
     required this.message,
     required this.syncLevel,
     this.name,
@@ -30,7 +30,7 @@ class ApplicationResource {
   
   factory ApplicationResource.fromJson(Map<String, Object?> json) => _$ApplicationResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final String? name;
   final List<Field>? fields;
   final String? implementationName;

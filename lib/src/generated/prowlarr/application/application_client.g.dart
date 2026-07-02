@@ -194,9 +194,7 @@ class _ApplicationClient implements ApplicationClient {
   }
 
   @override
-  Future<void> deleteApplicationsBulk({
-    ApplicationBulkResource? body,
-  }) async {
+  Future<void> deleteApplicationsBulk({ApplicationBulkResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

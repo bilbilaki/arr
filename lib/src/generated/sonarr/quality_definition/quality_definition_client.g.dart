@@ -135,8 +135,7 @@ class _QualityDefinitionClient implements QualityDefinitionClient {
   }
 
   @override
-  Future<QualityDefinitionLimitsResource>
-  getQualitydefinitionLimits() async {
+  Future<QualityDefinitionLimitsResource> getQualitydefinitionLimits() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

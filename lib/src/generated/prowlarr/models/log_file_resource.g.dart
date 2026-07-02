@@ -9,7 +9,7 @@ part of 'log_file_resource.dart';
 LogFileResource _$LogFileResourceFromJson(Map json) =>
     $checkedCreate('LogFileResource', json, ($checkedConvert) {
       final val = LogFileResource(
-        id: $checkedConvert('id', (v) => (v as num).toInt()),
+        id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
         lastWriteTime: $checkedConvert(
           'lastWriteTime',
           (v) => DateTime.parse(v as String),

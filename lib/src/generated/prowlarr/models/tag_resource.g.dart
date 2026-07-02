@@ -9,7 +9,7 @@ part of 'tag_resource.dart';
 TagResource _$TagResourceFromJson(Map json) =>
     $checkedCreate('TagResource', json, ($checkedConvert) {
       final val = TagResource(
-        id: $checkedConvert('id', (v) => (v as num).toInt()),
+        id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
         label: $checkedConvert('label', (v) => v as String?),
       );
       return val;

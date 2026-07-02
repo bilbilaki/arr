@@ -9,7 +9,7 @@ part of 'app_profile_resource.dart';
 AppProfileResource _$AppProfileResourceFromJson(Map json) =>
     $checkedCreate('AppProfileResource', json, ($checkedConvert) {
       final val = AppProfileResource(
-        id: $checkedConvert('id', (v) => (v as num).toInt()),
+        id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
         enableRss: $checkedConvert('enableRss', (v) => v as bool),
         enableAutomaticSearch: $checkedConvert(
           'enableAutomaticSearch',

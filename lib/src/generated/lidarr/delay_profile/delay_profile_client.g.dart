@@ -161,10 +161,7 @@ class _DelayProfileClient implements DelayProfileClient {
   }
 
   @override
-  Future<void> putDelayprofileReorderId({
-    required int id,
-    int? afterId,
-  }) async {
+  Future<void> putDelayprofileReorderId({required int id, int? afterId}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{r'afterId': afterId};
     queryParameters.removeWhere((k, v) => v == null);

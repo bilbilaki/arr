@@ -13,7 +13,7 @@ part 'indexer_proxy_resource.g.dart';
 @JsonSerializable()
 class IndexerProxyResource {
   const IndexerProxyResource({
-    required this.id,
+     this.id,
     required this.message,
     required this.onHealthIssue,
     required this.supportsOnHealthIssue,
@@ -32,7 +32,7 @@ class IndexerProxyResource {
   
   factory IndexerProxyResource.fromJson(Map<String, Object?> json) => _$IndexerProxyResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final String? name;
   final List<Field>? fields;
   final String? implementationName;

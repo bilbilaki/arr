@@ -49,10 +49,7 @@ class _ReleaseClient implements ReleaseClient {
   }
 
   @override
-  Future<List<ReleaseResource>> getRelease({
-    int? bookId,
-    int? authorId,
-  }) async {
+  Future<List<ReleaseResource>> getRelease({int? bookId, int? authorId}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{
       r'bookId': bookId,

@@ -9,7 +9,7 @@ part of 'indexer_statistics.dart';
 IndexerStatistics _$IndexerStatisticsFromJson(Map json) =>
     $checkedCreate('IndexerStatistics', json, ($checkedConvert) {
       final val = IndexerStatistics(
-        indexerId: $checkedConvert('indexerId', (v) => (v as num).toInt()),
+        indexerId: $checkedConvert('indexerId', (v) => (v as num?)?.toInt()),
         averageResponseTime: $checkedConvert(
           'averageResponseTime',
           (v) => (v as num).toInt(),

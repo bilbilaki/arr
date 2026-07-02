@@ -10,7 +10,7 @@ DownloadClientResource _$DownloadClientResourceFromJson(
   Map json,
 ) => $checkedCreate('DownloadClientResource', json, ($checkedConvert) {
   final val = DownloadClientResource(
-    id: $checkedConvert('id', (v) => (v as num).toInt()),
+    id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
     message: $checkedConvert(
       'message',
       (v) => ProviderMessage.fromJson(Map<String, Object?>.from(v as Map)),

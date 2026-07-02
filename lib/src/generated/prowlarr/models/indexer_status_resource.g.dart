@@ -9,7 +9,7 @@ part of 'indexer_status_resource.dart';
 IndexerStatusResource _$IndexerStatusResourceFromJson(Map json) =>
     $checkedCreate('IndexerStatusResource', json, ($checkedConvert) {
       final val = IndexerStatusResource(
-        id: $checkedConvert('id', (v) => (v as num).toInt()),
+        id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
         indexerId: $checkedConvert('indexerId', (v) => (v as num).toInt()),
         disabledTill: $checkedConvert(
           'disabledTill',

@@ -9,7 +9,7 @@ part 'log_resource.g.dart';
 @JsonSerializable()
 class LogResource {
   const LogResource({
-    required this.id,
+     this.id,
     required this.time,
     this.exception,
     this.exceptionType,
@@ -21,7 +21,7 @@ class LogResource {
   
   factory LogResource.fromJson(Map<String, Object?> json) => _$LogResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final DateTime time;
   final String? exception;
   final String? exceptionType;

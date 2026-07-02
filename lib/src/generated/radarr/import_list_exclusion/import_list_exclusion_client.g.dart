@@ -174,9 +174,7 @@ class _ImportListExclusionClient implements ImportListExclusionClient {
   }
 
   @override
-  Future<ImportListExclusionResource> getExclusionsId({
-    required int id,
-  }) async {
+  Future<ImportListExclusionResource> getExclusionsId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

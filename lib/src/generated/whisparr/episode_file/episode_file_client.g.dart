@@ -137,9 +137,7 @@ class _EpisodeFileClient implements EpisodeFileClient {
   }
 
   @override
-  Future<void> putEpisodefileEditor({
-    EpisodeFileListResource? body,
-  }) async {
+  Future<void> putEpisodefileEditor({EpisodeFileListResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -160,9 +158,7 @@ class _EpisodeFileClient implements EpisodeFileClient {
   }
 
   @override
-  Future<void> deleteEpisodefileBulk({
-    EpisodeFileListResource? body,
-  }) async {
+  Future<void> deleteEpisodefileBulk({EpisodeFileListResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
@@ -183,9 +179,7 @@ class _EpisodeFileClient implements EpisodeFileClient {
   }
 
   @override
-  Future<void> putEpisodefileBulk({
-    List<EpisodeFileResource>? body,
-  }) async {
+  Future<void> putEpisodefileBulk({List<EpisodeFileResource>? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

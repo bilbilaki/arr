@@ -20,9 +20,7 @@ class _RootFolderClient implements RootFolderClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<RootFolderResource> postRootfolder({
-    RootFolderResource? body,
-  }) async {
+  Future<RootFolderResource> postRootfolder({RootFolderResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

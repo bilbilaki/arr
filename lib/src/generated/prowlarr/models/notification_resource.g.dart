@@ -10,7 +10,7 @@ NotificationResource _$NotificationResourceFromJson(
   Map json,
 ) => $checkedCreate('NotificationResource', json, ($checkedConvert) {
   final val = NotificationResource(
-    id: $checkedConvert('id', (v) => (v as num).toInt()),
+    id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
     message: $checkedConvert(
       'message',
       (v) => ProviderMessage.fromJson(Map<String, Object?>.from(v as Map)),

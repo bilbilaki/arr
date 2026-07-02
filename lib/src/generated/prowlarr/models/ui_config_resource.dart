@@ -9,7 +9,7 @@ part 'ui_config_resource.g.dart';
 @JsonSerializable()
 class UiConfigResource {
   const UiConfigResource({
-    required this.id,
+     this.id,
     required this.firstDayOfWeek,
     required this.showRelativeDates,
     required this.enableColorImpairedMode,
@@ -23,7 +23,7 @@ class UiConfigResource {
   
   factory UiConfigResource.fromJson(Map<String, Object?> json) => _$UiConfigResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final int firstDayOfWeek;
   final String? calendarWeekColumnHeader;
   final String? shortDateFormat;

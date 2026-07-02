@@ -11,7 +11,7 @@ CommandResource _$CommandResourceFromJson(Map json) => $checkedCreate(
   json,
   ($checkedConvert) {
     final val = CommandResource(
-      id: $checkedConvert('id', (v) => (v as num).toInt()),
+      id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
       body: $checkedConvert(
         'body',
         (v) => Command.fromJson(Map<String, Object?>.from(v as Map)),

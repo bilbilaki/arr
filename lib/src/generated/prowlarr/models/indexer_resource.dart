@@ -17,8 +17,8 @@ part 'indexer_resource.g.dart';
 @JsonSerializable()
 class IndexerResource {
   const IndexerResource({
-    required this.id,
-    required this.message,
+     this.id,
+    this.message,
     required this.enable,
     required this.redirect,
     required this.supportsRss,
@@ -32,7 +32,7 @@ class IndexerResource {
     required this.priority,
     required this.downloadClientId,
     required this.added,
-    required this.status,
+    this.status,
     this.name,
     this.fields,
     this.implementationName,
@@ -52,14 +52,14 @@ class IndexerResource {
   
   factory IndexerResource.fromJson(Map<String, Object?> json) => _$IndexerResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final String? name;
   final List<Field>? fields;
   final String? implementationName;
   final String? implementation;
   final String? configContract;
   final String? infoLink;
-  final ProviderMessage message;
+  final ProviderMessage? message;
   final List<int>? tags;
   final List<IndexerResource>? presets;
   final List<String>? indexerUrls;
@@ -81,7 +81,7 @@ class IndexerResource {
   final int priority;
   final int downloadClientId;
   final DateTime added;
-  final IndexerStatusResource status;
+  final IndexerStatusResource? status;
   final String? sortName;
 
   Map<String, Object?> toJson() => _$IndexerResourceToJson(this);

@@ -16,7 +16,7 @@ part 'indexer_capability_resource.g.dart';
 @JsonSerializable()
 class IndexerCapabilityResource {
   const IndexerCapabilityResource({
-    required this.id,
+    this.id,
     required this.supportsRawSearch,
     this.limitsMax,
     this.limitsDefault,
@@ -30,7 +30,7 @@ class IndexerCapabilityResource {
   
   factory IndexerCapabilityResource.fromJson(Map<String, Object?> json) => _$IndexerCapabilityResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final int? limitsMax;
   final int? limitsDefault;
   final List<IndexerCategory>? categories;

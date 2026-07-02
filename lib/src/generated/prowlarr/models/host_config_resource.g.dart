@@ -41,7 +41,7 @@ HostConfigResource _$HostConfigResourceFromJson(
       (v) => CertificateValidationType.fromJson(v as String),
     ),
     proxyPort: $checkedConvert('proxyPort', (v) => (v as num).toInt()),
-    id: $checkedConvert('id', (v) => (v as num).toInt()),
+    id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
     proxyType: $checkedConvert(
       'proxyType',
       (v) => ProxyType.fromJson(v as String),

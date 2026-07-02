@@ -9,7 +9,7 @@ part of 'backup_resource.dart';
 BackupResource _$BackupResourceFromJson(Map json) =>
     $checkedCreate('BackupResource', json, ($checkedConvert) {
       final val = BackupResource(
-        id: $checkedConvert('id', (v) => (v as num).toInt()),
+        id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
         type: $checkedConvert('type', (v) => BackupType.fromJson(v as String)),
         size: $checkedConvert('size', (v) => (v as num).toInt()),
         time: $checkedConvert('time', (v) => DateTime.parse(v as String)),

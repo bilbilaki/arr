@@ -9,7 +9,7 @@ part of 'download_client_config_resource.dart';
 DownloadClientConfigResource _$DownloadClientConfigResourceFromJson(Map json) =>
     $checkedCreate('DownloadClientConfigResource', json, ($checkedConvert) {
       final val = DownloadClientConfigResource(
-        id: $checkedConvert('id', (v) => (v as num).toInt()),
+        id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
       );
       return val;
     });

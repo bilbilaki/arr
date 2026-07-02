@@ -9,7 +9,7 @@ part 'task_resource.g.dart';
 @JsonSerializable()
 class TaskResource {
   const TaskResource({
-    required this.id,
+     this.id,
     required this.interval,
     required this.lastExecution,
     required this.lastStartTime,
@@ -21,7 +21,7 @@ class TaskResource {
   
   factory TaskResource.fromJson(Map<String, Object?> json) => _$TaskResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final String? name;
   final String? taskName;
   final int interval;

@@ -134,9 +134,7 @@ class _QualityProfileClient implements QualityProfileClient {
   }
 
   @override
-  Future<QualityProfileResource> getQualityprofileId({
-    required int id,
-  }) async {
+  Future<QualityProfileResource> getQualityprofileId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

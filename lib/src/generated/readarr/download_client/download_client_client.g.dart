@@ -136,9 +136,7 @@ class _DownloadClientClient implements DownloadClientClient {
   }
 
   @override
-  Future<DownloadClientResource> getDownloadclientId({
-    required int id,
-  }) async {
+  Future<DownloadClientResource> getDownloadclientId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

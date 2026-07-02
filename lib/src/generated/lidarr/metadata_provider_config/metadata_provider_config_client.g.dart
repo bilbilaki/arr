@@ -81,8 +81,7 @@ class _MetadataProviderConfigClient implements MetadataProviderConfigClient {
   }
 
   @override
-  Future<MetadataProviderConfigResource>
-  getConfigMetadataprovider() async {
+  Future<MetadataProviderConfigResource> getConfigMetadataprovider() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

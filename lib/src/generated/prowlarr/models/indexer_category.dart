@@ -11,7 +11,7 @@ part 'indexer_category.g.dart';
 @JsonSerializable()
 class IndexerCategory {
   const IndexerCategory({
-    required this.id,
+     this.id,
     this.name,
     this.description,
     this.subCategories,
@@ -19,7 +19,7 @@ class IndexerCategory {
   
   factory IndexerCategory.fromJson(Map<String, Object?> json) => _$IndexerCategoryFromJson(json);
   
-  final int id;
+  final int? id;
   final String? name;
   final String? description;
   final List<IndexerCategory>? subCategories;

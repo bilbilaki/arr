@@ -28,7 +28,7 @@ class HostConfigResource {
     required this.backupInterval,
     required this.certificateValidation,
     required this.proxyPort,
-    required this.id,
+     this.id,
     required this.proxyType,
     required this.trustCgnatIpAddresses,
     required this.updateMechanism,
@@ -58,7 +58,7 @@ class HostConfigResource {
   
   factory HostConfigResource.fromJson(Map<String, Object?> json) => _$HostConfigResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final String? bindAddress;
   final int port;
   final int sslPort;

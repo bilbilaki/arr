@@ -20,8 +20,7 @@ class _MetadataProviderConfigClient implements MetadataProviderConfigClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<MetadataProviderConfigResource>
-  getConfigMetadataprovider() async {
+  Future<MetadataProviderConfigResource> getConfigMetadataprovider() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

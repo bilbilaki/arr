@@ -9,7 +9,7 @@ part of 'log_resource.dart';
 LogResource _$LogResourceFromJson(Map json) =>
     $checkedCreate('LogResource', json, ($checkedConvert) {
       final val = LogResource(
-        id: $checkedConvert('id', (v) => (v as num).toInt()),
+        id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
         time: $checkedConvert('time', (v) => DateTime.parse(v as String)),
         exception: $checkedConvert('exception', (v) => v as String?),
         exceptionType: $checkedConvert('exceptionType', (v) => v as String?),

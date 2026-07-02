@@ -9,7 +9,7 @@ part 'indexer_statistics.g.dart';
 @JsonSerializable()
 class IndexerStatistics {
   const IndexerStatistics({
-    required this.indexerId,
+     this.indexerId,
     required this.averageResponseTime,
     required this.averageGrabResponseTime,
     required this.numberOfQueries,
@@ -25,7 +25,7 @@ class IndexerStatistics {
   
   factory IndexerStatistics.fromJson(Map<String, Object?> json) => _$IndexerStatisticsFromJson(json);
   
-  final int indexerId;
+  final int? indexerId;
   final String? indexerName;
   final int averageResponseTime;
   final int averageGrabResponseTime;

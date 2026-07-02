@@ -10,10 +10,12 @@ IndexerResource _$IndexerResourceFromJson(
   Map json,
 ) => $checkedCreate('IndexerResource', json, ($checkedConvert) {
   final val = IndexerResource(
-    id: $checkedConvert('id', (v) => (v as num).toInt()),
+    id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
     message: $checkedConvert(
       'message',
-      (v) => ProviderMessage.fromJson(Map<String, Object?>.from(v as Map)),
+      (v) => v == null
+          ? null
+          : ProviderMessage.fromJson(Map<String, Object?>.from(v as Map)),
     ),
     enable: $checkedConvert('enable', (v) => v as bool),
     redirect: $checkedConvert('redirect', (v) => v as bool),
@@ -44,8 +46,9 @@ IndexerResource _$IndexerResourceFromJson(
     added: $checkedConvert('added', (v) => DateTime.parse(v as String)),
     status: $checkedConvert(
       'status',
-      (v) =>
-          IndexerStatusResource.fromJson(Map<String, Object?>.from(v as Map)),
+      (v) => v == null
+          ? null
+          : IndexerStatusResource.fromJson(Map<String, Object?>.from(v as Map)),
     ),
     name: $checkedConvert('name', (v) => v as String?),
     fields: $checkedConvert(

@@ -9,7 +9,7 @@ part of 'task_resource.dart';
 TaskResource _$TaskResourceFromJson(Map json) =>
     $checkedCreate('TaskResource', json, ($checkedConvert) {
       final val = TaskResource(
-        id: $checkedConvert('id', (v) => (v as num).toInt()),
+        id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
         interval: $checkedConvert('interval', (v) => (v as num).toInt()),
         lastExecution: $checkedConvert(
           'lastExecution',

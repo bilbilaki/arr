@@ -11,7 +11,7 @@ IndexerCategory _$IndexerCategoryFromJson(Map json) => $checkedCreate(
   json,
   ($checkedConvert) {
     final val = IndexerCategory(
-      id: $checkedConvert('id', (v) => (v as num).toInt()),
+      id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
       name: $checkedConvert('name', (v) => v as String?),
       description: $checkedConvert('description', (v) => v as String?),
       subCategories: $checkedConvert(

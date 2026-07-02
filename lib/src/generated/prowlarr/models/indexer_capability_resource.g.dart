@@ -10,7 +10,7 @@ IndexerCapabilityResource _$IndexerCapabilityResourceFromJson(
   Map json,
 ) => $checkedCreate('IndexerCapabilityResource', json, ($checkedConvert) {
   final val = IndexerCapabilityResource(
-    id: $checkedConvert('id', (v) => (v as num).toInt()),
+    id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
     supportsRawSearch: $checkedConvert('supportsRawSearch', (v) => v as bool),
     limitsMax: $checkedConvert('limitsMax', (v) => (v as num?)?.toInt()),
     limitsDefault: $checkedConvert(

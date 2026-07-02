@@ -9,7 +9,7 @@ part of 'history_resource.dart';
 HistoryResource _$HistoryResourceFromJson(Map json) =>
     $checkedCreate('HistoryResource', json, ($checkedConvert) {
       final val = HistoryResource(
-        id: $checkedConvert('id', (v) => (v as num).toInt()),
+        id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
         indexerId: $checkedConvert('indexerId', (v) => (v as num).toInt()),
         date: $checkedConvert('date', (v) => DateTime.parse(v as String)),
         successful: $checkedConvert('successful', (v) => v as bool),

@@ -11,7 +11,7 @@ ApplicationResource _$ApplicationResourceFromJson(Map json) => $checkedCreate(
   json,
   ($checkedConvert) {
     final val = ApplicationResource(
-      id: $checkedConvert('id', (v) => (v as num).toInt()),
+      id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
       message: $checkedConvert(
         'message',
         (v) => ProviderMessage.fromJson(Map<String, Object?>.from(v as Map)),

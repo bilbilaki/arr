@@ -11,7 +11,7 @@ part 'health_resource.g.dart';
 @JsonSerializable()
 class HealthResource {
   const HealthResource({
-    required this.id,
+     this.id,
     required this.type,
     this.source,
     this.message,
@@ -20,7 +20,7 @@ class HealthResource {
   
   factory HealthResource.fromJson(Map<String, Object?> json) => _$HealthResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final String? source;
   final HealthCheckResult type;
   final String? message;

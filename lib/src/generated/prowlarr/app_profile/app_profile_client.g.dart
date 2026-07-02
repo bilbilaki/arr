@@ -20,9 +20,7 @@ class _AppProfileClient implements AppProfileClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<AppProfileResource> postAppprofile({
-    AppProfileResource? body,
-  }) async {
+  Future<AppProfileResource> postAppprofile({AppProfileResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);

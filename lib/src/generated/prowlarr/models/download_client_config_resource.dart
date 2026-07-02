@@ -9,12 +9,12 @@ part 'download_client_config_resource.g.dart';
 @JsonSerializable()
 class DownloadClientConfigResource {
   const DownloadClientConfigResource({
-    required this.id,
+     this.id,
   });
   
   factory DownloadClientConfigResource.fromJson(Map<String, Object?> json) => _$DownloadClientConfigResourceFromJson(json);
   
-  final int id;
+  final int? id;
 
   Map<String, Object?> toJson() => _$DownloadClientConfigResourceToJson(this);
 }

@@ -9,7 +9,7 @@ part of 'custom_filter_resource.dart';
 CustomFilterResource _$CustomFilterResourceFromJson(Map json) =>
     $checkedCreate('CustomFilterResource', json, ($checkedConvert) {
       final val = CustomFilterResource(
-        id: $checkedConvert('id', (v) => (v as num).toInt()),
+        id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
         type: $checkedConvert('type', (v) => v as String?),
         label: $checkedConvert('label', (v) => v as String?),
         filters: $checkedConvert(

@@ -9,7 +9,7 @@ part of 'health_resource.dart';
 HealthResource _$HealthResourceFromJson(Map json) =>
     $checkedCreate('HealthResource', json, ($checkedConvert) {
       final val = HealthResource(
-        id: $checkedConvert('id', (v) => (v as num).toInt()),
+        id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
         type: $checkedConvert(
           'type',
           (v) => HealthCheckResult.fromJson(v as String),

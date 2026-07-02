@@ -20,9 +20,7 @@ class _IndexerConfigClient implements IndexerConfigClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<IndexerConfigResource> getConfigIndexerId({
-    required int id,
-  }) async {
+  Future<IndexerConfigResource> getConfigIndexerId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};

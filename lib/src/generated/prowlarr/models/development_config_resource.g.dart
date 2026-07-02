@@ -10,7 +10,7 @@ DevelopmentConfigResource _$DevelopmentConfigResourceFromJson(
   Map json,
 ) => $checkedCreate('DevelopmentConfigResource', json, ($checkedConvert) {
   final val = DevelopmentConfigResource(
-    id: $checkedConvert('id', (v) => (v as num).toInt()),
+    id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
     logSql: $checkedConvert('logSql', (v) => v as bool),
     logIndexerResponse: $checkedConvert('logIndexerResponse', (v) => v as bool),
     logRotate: $checkedConvert('logRotate', (v) => (v as num).toInt()),

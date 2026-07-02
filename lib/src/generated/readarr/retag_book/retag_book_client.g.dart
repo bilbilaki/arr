@@ -20,10 +20,7 @@ class _RetagBookClient implements RetagBookClient {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<List<RetagBookResource>> getRetag({
-    int? authorId,
-    int? bookId,
-  }) async {
+  Future<List<RetagBookResource>> getRetag({int? authorId, int? bookId}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{
       r'authorId': authorId,

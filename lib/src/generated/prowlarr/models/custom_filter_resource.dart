@@ -9,7 +9,7 @@ part 'custom_filter_resource.g.dart';
 @JsonSerializable()
 class CustomFilterResource {
   const CustomFilterResource({
-    required this.id,
+     this.id,
     this.type,
     this.label,
     this.filters,
@@ -17,7 +17,7 @@ class CustomFilterResource {
   
   factory CustomFilterResource.fromJson(Map<String, Object?> json) => _$CustomFilterResourceFromJson(json);
   
-  final int id;
+  final int? id;
   final String? type;
   final String? label;
   final List<Map<String, dynamic>>? filters;

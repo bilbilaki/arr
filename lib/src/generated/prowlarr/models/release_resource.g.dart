@@ -11,7 +11,7 @@ ReleaseResource _$ReleaseResourceFromJson(Map json) => $checkedCreate(
   json,
   ($checkedConvert) {
     final val = ReleaseResource(
-      id: $checkedConvert('id', (v) => (v as num).toInt()),
+      id: $checkedConvert('id', (v) => (v as num?)?.toInt()),
       age: $checkedConvert('age', (v) => (v as num).toInt()),
       ageHours: $checkedConvert('ageHours', (v) => (v as num).toDouble()),
       ageMinutes: $checkedConvert('ageMinutes', (v) => (v as num).toDouble()),

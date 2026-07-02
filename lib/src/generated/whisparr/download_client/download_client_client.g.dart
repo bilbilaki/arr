@@ -136,9 +136,7 @@ class _DownloadClientClient implements DownloadClientClient {
   }
 
   @override
-  Future<DownloadClientResource> getDownloadclientId({
-    required int id,
-  }) async {
+  Future<DownloadClientResource> getDownloadclientId({required int id}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
@@ -251,9 +249,7 @@ class _DownloadClientClient implements DownloadClientClient {
   }
 
   @override
-  Future<void> postDownloadclientTest({
-    DownloadClientResource? body,
-  }) async {
+  Future<void> postDownloadclientTest({DownloadClientResource? body}) async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     queryParameters.removeWhere((k, v) => v == null);
